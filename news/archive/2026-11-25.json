@@ -1,0 +1,634 @@
+{
+ "date": "2026-11-25",
+ "headline": "Packaged bread may count as ultra-processed; Finsbury £30m sourdough push; Barry Callebaut Asia",
+ "summary": [
+  "Emerging US ultra-processed food definitions could class most packaged bread as UPF, so Puratos should prepare clean-label and sourdough reformulation offers for industrial bread customers.",
+  "Finsbury Food Group is investing £30m in sourdough and snacking cake capacity, including £10m at Lightbody's tied to a Mars cake deal, a clear sales opening for sourdoughs, cake mixes and chocolate fillings in the UK.",
+  "Barry Callebaut is building a chocolate plant in Indonesia, raising competition for Belcolade in Southeast Asia.",
+  "Fermentation start-up Fooditive, which makes casein and sweetener from side streams, is moving its HQ to the US and is a possible partner for dairy replacement and sugar reduction in patisserie.",
+  "GLP-1 users are buying less chocolate and fewer sweet treats, supporting Puratos work on portion control, protein and sugar reduction."
+ ],
+ "scanned": 83,
+ "items": [
+  {
+   "id": "48ff24a3eadca3a7",
+   "title": "Most packaged bread could soon count as ultra-processed",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2NadUtjU0R1aXFtcjF0TFdOdGJzY21WWm0zTWdWTmpPakFaYm50UC1SeXNXZERTbUg5WC1RamVNbVE4TlE5dXA3Sk94bHJweUpZVXFZazdFNmNPZ2hGVHJGRkNNeFVXV2hZamkzMDJRWGY4MWd2UEdSMWFXUVRaWGdKbm93QUtIZDVfMA?oc=5",
+   "source": "https://www.celinegounder.com/",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Report that under emerging US ultra-processed food definitions most packaged bread could be classed as ultra-processed.",
+   "why": "A US UPF definition would hit industrial bread customers directly; Puratos should prepare clean-label and sourdough reformulation offers for packaged bread.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "3f10a48d1f7611ff",
+   "title": "Barry Callebaut constructing chocolate facility in Indonesia",
+   "url": "https://www.bakingbusiness.com/articles/67296-barry-callebaut-constructing-chocolate-facility-in-indonesia",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Barry Callebaut is building a chocolate facility in Indonesia to serve Southeast Asia.",
+   "why": "Main Belcolade competitor is expanding capacity in Southeast Asia, increasing regional competition.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/11/25/112526_AdobeStock_Barry-Callebaut.webp?t=1795626850",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "64c14ff06b08dd8c",
+   "title": "Finsbury Food Group invests £30m in snacking cake and sourdough production",
+   "url": "https://www.foodbev.com/post301/finsbury-food-group-invests-30m-in-snacking-cake-and-sourdough-production",
+   "source": "FoodBev Media",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "UK bakery group Finsbury Food Group is investing GBP 30m in snacking cake and sourdough production.",
+   "why": "A major UK customer is expanding sourdough and cake capacity, a sales opening for Puratos sourdoughs and cake mixes.",
+   "image": "https://static.wixstatic.com/media/ddab84_8e32a11a59f0496e8a809f6742cd2197~mv2.jpg/v1/fill/w_3000,h_2250,al_c,q_90/ddab84_8e32a11a59f0496e8a809f6742cd2197~mv2.jpg",
+   "entities": [
+    "Finsbury Food Group"
+   ]
+  },
+  {
+   "id": "acebc02a1c12ad59",
+   "title": "Finsbury Food Group invests £30m into sourdough and snacking cake sites",
+   "url": "https://bakeryinfo.co.uk/finance/finsbury-food-group-invests-30m-into-sourdough-and-snacking-cake-sites/726309.article",
+   "source": "British Baker",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "British Baker reports Finsbury Food Group's GBP 30m investment in sourdough and snacking cake sites.",
+   "why": "Same Finsbury expansion: sourdough and cake capacity growth at a large UK bakery customer.",
+   "image": "https://d3rctclhuobtt7.cloudfront.net/Pictures/1024x536/3/9/9/412399_finsburyfoodgroupnicholasharrissourdough22100x_303470.jpg",
+   "entities": [
+    "Finsbury Food Group"
+   ]
+  },
+  {
+   "id": "c81b102456a505f7",
+   "title": "Finsbury Food Group invests £30m in cake bars and sourdough",
+   "url": "https://www.grocerygazette.co.uk/2026/11/25/finsbury-food-group-invests-30m-in-cake-bars-and-sourdough/",
+   "source": "Grocery Gazette",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Grocery Gazette covers Finsbury's GBP 30m investment in cake bars and sourdough.",
+   "why": "Same Finsbury expansion, relevant to Puratos sourdough and cake mixes.",
+   "image": "",
+   "entities": [
+    "Finsbury Food Group"
+   ]
+  },
+  {
+   "id": "dd0907df0294f31a",
+   "title": "THE ARCHITECTURE OF FAT · Oleogels, Structured Emulsions and the Reinvention of Food Texture",
+   "url": "https://doi.org/10.5281/zenodo.24462611",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-23",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Global / Unknown",
+   "summary": "Critical review of oleogels, structured emulsions and bigels to replace saturated fats, with focus on confectionery fillings and chocolate spreads and their legal status.",
+   "why": "Relevant to saturated-fat reduction in fillings, creams and chocolate spreads; flags labelling limits on claims.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "f698ea9c5be9457f",
+   "title": "Puratos tips decadent fillings and sourdough innovation for 2027",
+   "url": "https://www.foodingredientsfirst.com/news/puratos-2027-bakery-chocolate-trends.html",
+   "source": "Food Ingredients First",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 5
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Food Ingredients First reports Puratos's 2027 trend picks: decadent fillings and sourdough innovation.",
+   "why": "Puratos's own trend message for 2027; useful for customer communication.",
+   "image": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/jpg/639311963598375281Decadent_cakes_bakery.jpg",
+   "entities": [
+    "Puratos"
+   ]
+  },
+  {
+   "id": "f89693218f3ad78a",
+   "title": "Lightbody’s of Hamilton: Record £10m investment at cake firm making 55 million products a year",
+   "url": "http://scotlandonsunday.scotsman.com/business/lightbodys-of-hamilton-record-ps10m-investment-at-cake-firm-making-55-million-products-a-year-9373510",
+   "source": "The Scotsman",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Lightbody's of Hamilton makes a record GBP 10m investment in a cake firm producing 55 million products a year.",
+   "why": "A large UK cake producer is expanding, a lead for Puratos cake mixes and fillings.",
+   "image": "https://www.scotsman.com/webimg/b25lY21zOmU4ZTkxMGJmLTIzMmQtNGJiMS05NzYwLTBmNTJlOGE5Yjc2MDpiODUyY2FiNi0zOTY4LTRmNzUtYjkxMC1hN2QxYjk0YTY1Y2E=.jpg?width=1200&auto=webp&quality=75&crop=3:2,smart&trim=",
+   "entities": [
+    "Lightbody's",
+    "Finsbury Food Group"
+   ]
+  },
+  {
+   "id": "5ea798b747e8db91",
+   "title": "Finsbury invests £10m in cake production line at Lightbody’s of Hamilton",
+   "url": "https://www.thebusinessdesk.com/scotland/news/9425-finsbury-invests-10m-in-cake-production-line-at-lightbody%E2%80%99s-of-hamilton",
+   "source": "TheBusinessDesk.com",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Finsbury invests GBP 10m in a cake production line at Lightbody's of Hamilton.",
+   "why": "Same Lightbody's expansion, relevant to cake mixes and fillings.",
+   "image": "https://www.thebusinessdesk.com/_files/images/nov_26/Lightbodys-of-Hamilton-production-line-scaled-e1795611831497.jpg",
+   "entities": [
+    "Finsbury Food Group",
+    "Lightbody's"
+   ]
+  },
+  {
+   "id": "e9f9c8a4b880ff81",
+   "title": "Bakery near Glasgow lands huge £10m investment and major Mars deal",
+   "url": "https://www.glasgowtimes.co.uk/news/26763736.hamilton-bakery-lands-10m-investment-major-mars-contract/",
+   "source": "Glasgow Times",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 3
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Glasgow-area bakery Lightbody's lands GBP 10m investment and a major Mars deal.",
+   "why": "A Mars-branded cake deal at a UK producer points to chocolate-branded cake growth, relevant to fillings and chocolate inclusions.",
+   "image": "https://www.glasgowtimes.co.uk/resources/images/21765365.jpg?type=og-image",
+   "entities": [
+    "Lightbody's",
+    "Mars"
+   ]
+  },
+  {
+   "id": "70e98ee28696532b",
+   "title": "Bright colors, growing concerns: Food dyes under scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ2dqdTVxZl9PcHNxVWJzZXNvMU1BNUN5WkFuRE5jeHJ6RWJJcmllY3FlS3pfcnMyMTF5d2JHVlhNN0xTMDN4T3ZyMUkzRzJlUnhwdk9UdkhWc25nQ0k3ZzN1VTVfb3NaR2t3VUNjbFdWX2JBWUY3TE5IeEVNNXpQWWx2bXBVNXhiTlE?oc=5",
+   "source": "ECB Publishing, Inc.",
+   "kind": "regulation",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 5
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Local news piece on growing scrutiny of synthetic food dyes.",
+   "why": "Continued US dye pressure keeps natural colour reformulation of icings, decorations and coatings on the agenda.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "d6c21429e35c6d83",
+   "title": "Physical properties and Sensory acceptability of dark chocolate from Allanblackia floribunda fat as substitute for cocoa butter",
+   "url": "https://doi.org/10.56201/rjfsqc.v10.no6.2024.pg119.126",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-11-24",
+   "day": "2026-11-25",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Nigerian study made dark chocolate with Allanblackia floribunda fat fully replacing cocoa butter and compared melting, hardness and sensory acceptance.",
+   "why": "Allanblackia fat is a possible African cocoa butter equivalent for Belcolade compound or CBE coatings as cocoa butter prices stay high.",
+   "image": "",
+   "entities": [
+    "Rivers State University"
+   ]
+  },
+  {
+   "id": "c852595cff6700ee",
+   "title": "QUALITY AND FUNCTIONAL EVALUATION OF GLUTEN-FREE BREAD FORMULATED WITH BUCKWHEAT AND RICE FLOURS",
+   "url": "https://doi.org/10.34302/crpjfst/yigj6719",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-23",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 1,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Health & Nutrition",
+   "region": "Europe",
+   "summary": "Evaluation of quality and functional properties of gluten-free bread made from buckwheat and rice flours.",
+   "why": "Adds formulation data for gluten-free bread mixes in Bakery.",
+   "image": "",
+   "entities": [
+    "Kaunas University of Technology",
+    "Lucian Blaga University of Sibiu"
+   ]
+  },
+  {
+   "id": "6b977e2cc54c6b7f",
+   "title": "Pro Tip: How sugar influences dough behavior in enriched bakery formulations",
+   "url": "https://www.bakingbusiness.com/articles/67300-pro-tip-how-sugar-influences-dough-behavior-in-enriched-bakery-formulations",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 4,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "North America",
+   "summary": "Baking Business technical tip on how sugar affects dough rheology, crust colour, fermentation, moisture and shelf life in enriched doughs.",
+   "why": "Useful framing for customer conversations on sugar reduction in sweet doughs, where Puratos enzymes and improvers can compensate.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2025/03/26/PTSS2025.webp?t=1743020310",
+   "entities": [
+    "Baking Business"
+   ]
+  },
+  {
+   "id": "e8b2cb1b45254a01",
+   "title": "Puratos Spots Cream, Chocolate, Sourdough Opportunities",
+   "url": "https://wisevoter.com/world/2026/11/25/puratos-cream-chocolate-sourdough-trends-2027",
+   "source": "Wisevoter",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Article on Puratos highlighting trend opportunities in cream, chocolate and sourdough.",
+   "why": "Coverage of Puratos's own trend outlook; useful to track how media frames its 2027 priorities.",
+   "image": "https://images.highwise.com/stories/430860-1795603058005.jpg",
+   "entities": [
+    "Puratos"
+   ]
+  },
+  {
+   "id": "6d33c4da30b4f593",
+   "title": "Optimization of Cocoa liquor, Allanblackia floribunda fat and African elemi oil blend for formulation of chocolate based on physicochemical properties",
+   "url": "https://doi.org/10.56201/rjfsqc.v10.no6.2024.pg48.59",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-11-24",
+   "day": "2026-11-25",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Response-surface optimisation of dark chocolate blending cocoa liquor with Allanblackia fat and African elemi oil to replace cocoa butter and hydrogenated fats.",
+   "why": "Another data point on African fats as cocoa butter alternatives for compound coatings.",
+   "image": "",
+   "entities": [
+    "Rivers State University"
+   ]
+  },
+  {
+   "id": "29ab644c87bfeae3",
+   "title": "Conversation around ultra-processed foods evolving: IFT",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDZYSDZSOEF2dWV3enhFUXI2T2VVaE5Xd0pWcWx3SXRoUzAyNUgzOEFmUTJFbDdlR05tRHc1VjkwaXdwd0xUYkVfUTl1Qjl2cXRYX0xBV2xXd0c5UUFwT0k2eFNoTDlncko4LU5WRUZiWnlQUlFtbE9zY0RJam1lSzROb2xreUdwN09IOHBZaEtiUGhobi1hZTdJQzA0c3dubEFB?oc=5",
+   "source": "Snack Food & Wholesale Bakery",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "IFT says the debate on ultra-processed foods is evolving, covered by Snack Food & Wholesale Bakery.",
+   "why": "The UPF conversation shapes how US bakery customers reformulate; Puratos can position clean-label and fermentation solutions.",
+   "image": "",
+   "entities": [
+    "IFT"
+   ]
+  },
+  {
+   "id": "9c48adfd0aad1706",
+   "title": "The Race to Reinvent Chocolate: What It Means for Kosher Consumers",
+   "url": "https://yeahthatskosher.com/2026/11/the-race-to-reinvent-chocolate-what-it-means-for-kosher-consumers/",
+   "source": "YeahThatsKosher",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 2,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "North America",
+   "summary": "Article on cocoa-free and reinvented chocolate and what it means for kosher consumers.",
+   "why": "Signals cocoa alternatives reaching niche consumer segments, relevant to Belcolade's cocoa-alternative watch.",
+   "image": "https://yeahthatskosher.com/wp-content/uploads/2026/11/1-lab-grown-chocolate-celleste-bio-cell-cultured-cocoa-1.jpg",
+   "entities": []
+  },
+  {
+   "id": "193dccb41034a736",
+   "title": "Angel Yeast Showcases Taste and Protein Innovation at Fi Europe 2026",
+   "url": "https://www.prnewswire.com/news-releases/angel-yeast-showcases-taste-and-protein-innovation-at-fi-europe-2026-302950002.html",
+   "source": "PR Newswire",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 3,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Yeast maker Angel Yeast showcased taste and protein innovations at Fi Europe 2026.",
+   "why": "Angel Yeast is a direct competitor in yeast and bakery ingredients; track its taste and protein launches.",
+   "image": "https://mmx.prnewswire.com/media/MS2042151/20261124045040EST_video_1.mp4?id=OA3099801&p=thumbnail",
+   "entities": [
+    "Angel Yeast"
+   ]
+  },
+  {
+   "id": "23d3f438fa68fc00",
+   "title": "Scottish bakery secures major investment as production expands across the UK",
+   "url": "https://www.heraldscotland.com/news/26761669.finsbury-invests-10-million-hamilton-bakery-site/",
+   "source": "The Herald",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "A Scottish bakery has secured major investment to expand production across the UK.",
+   "why": "UK bakery capacity expansion, a sales lead for cake ingredients.",
+   "image": "https://www.heraldscotland.com/resources/images/21762554.jpg?type=og-image",
+   "entities": [
+    "Lightbody's"
+   ]
+  },
+  {
+   "id": "2e6a1d2d4f449420",
+   "title": "Headquarters of fermentation company coming to America",
+   "url": "https://www.foodbusinessnews.net/articles/31402-headquarters-of-fermentation-company-coming-to-america",
+   "source": "foodbusinessnews.net",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Fermentation & Enzymes",
+   "region": "North America",
+   "summary": "Fermentation start-up Fooditive, which makes sweetener and casein from side streams, is moving its headquarters to the US.",
+   "why": "Fooditive's fermentation-made casein and sweetener could support dairy replacement and sugar reduction in patisserie; a possible partner now based in North America.",
+   "image": "https://www.foodbusinessnews.net/ext/resources/2026/11/25/Untitled-1.webp?t=1795618907",
+   "entities": [
+    "Fooditive"
+   ]
+  },
+  {
+   "id": "c71da39e998f535e",
+   "title": "Rethinking vanilla: From familiar flavor to versatile formulation tool",
+   "url": "https://www.foodingredientsfirst.com/special-reports/vanilla-flavor-innovation-food-beverages.html",
+   "source": "Food Ingredients First",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Flavour, Texture & Sensory",
+   "region": "Global / Unknown",
+   "summary": "Food Ingredients First feature on vanilla as a versatile formulation tool beyond flavour.",
+   "why": "Vanilla innovations matter for patisserie creams, fillings and flavours.",
+   "image": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/jpg/639311994918299756Milkshakes_slider_image.jpg",
+   "entities": []
+  },
+  {
+   "id": "7ec6c05a69ea42e8",
+   "title": "Plant-Based Whipping Systems Market Size, Share & Forecast 2036",
+   "url": "https://www.factmr.com/report/plant-based-whipping-systems-market",
+   "source": "Fact.MR",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 6,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "Global / Unknown",
+   "summary": "Market report on plant-based whipping systems to 2036.",
+   "why": "Demand data for plant-based whipped toppings in patisserie.",
+   "image": "https://www.factmr.com/images/reports/plant-based-whipping-systems-forecast-global.webp",
+   "entities": [
+    "Fact.MR"
+   ]
+  },
+  {
+   "id": "92d83dd00b0c1bcc",
+   "title": "AI-enhanced research for Puratos delivers key as",
+   "url": "https://www.confectioneryproduction.com/news/60420/ai-enhanced-research-for-puratos-delivers-key-as/",
+   "source": "Confectionery Production",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Digital & AI",
+   "region": "Global / Unknown",
+   "summary": "Confectionery Production reports AI-enhanced consumer research for Puratos delivering key insights.",
+   "why": "Covers Puratos's own AI-driven Taste Tomorrow research; relevant for communication.",
+   "image": "https://www.confectioneryproduction.com/wp-content/uploads/cq5dam.web_.600.600.jpeg",
+   "entities": [
+    "Puratos"
+   ]
+  },
+  {
+   "id": "324e83a0ed967724",
+   "title": "5 emerging GLP-1 trends that F&B needs to know about",
+   "url": "https://www.foodnavigator.com/Article/2026/11/25/five-food-and-drink-trends-emerging-from-glp-1-use/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-11-25",
+   "day": "2026-11-25",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "NielsenIQ and Bramble data show how GLP-1 users shift grocery spending, including less chocolate.",
+   "why": "GLP-1 use is cutting chocolate and sweet treat demand in the US; supports portion, protein and sugar-reduction offers.",
+   "image": "https://www.foodnavigator.com/resizer/v2/JO7KKBK2EZGGXEXZ4EAD45JNP4.jpg?auth=558fcc380b76dfc47e03cb5a6a8e645a9824366a8509050ee663da6359804c36&smart=true&width=2122&height=1412",
+   "entities": [
+    "NielsenIQ",
+    "Bramble Intelligence"
+   ]
+  }
+ ]
+}

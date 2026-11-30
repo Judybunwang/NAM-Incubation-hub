@@ -1,0 +1,436 @@
+{
+ "date": "2026-11-24",
+ "headline": "New York vetoes bromate/Red 3 ban; FDA OKs low-FODMAP claims; Barry Callebaut $150M Indonesia plant",
+ "summary": [
+  "New York Governor Hochul vetoed bills that would have banned Red No. 3, potassium bromate and secret GRAS additives and required ingredient disclosure, easing near-term pressure on US bakery customers, though bromate-free and dye-free options should stay ready as other states push similar rules.",
+  "FDA now permits 'low-FODMAP' label claims, opening a gut-health claim where Puratos sourdough and enzyme solutions can help customers' breads and sweet goods qualify.",
+  "A federal definition of ultra-processed food from HHS/FDA appears imminent and could reshape how customers' bakery, patisserie and chocolate products are labelled, so clean-label positioning should be prepared now.",
+  "Barry Callebaut is building a US$150M third chocolate factory in Indonesia, a competitor capacity move that Belcolade should factor into its Asia-Pacific strategy.",
+  "In Patisserie, aquafaba powder performed well as a full egg replacer in plant-based pastry cream, and in Canada an industry panel on baking enzymes is a timely touchpoint for Puratos's improver business."
+ ],
+ "scanned": 66,
+ "items": [
+  {
+   "id": "6b81b7b95a346050",
+   "title": "Barry Callebaut expands global footprint as chocolate demand grows",
+   "url": "https://www.confectionerynews.com/Article/2026/11/24/barry-callebaut-expands-global-footprint-as-chocolate-giant-focuses-on-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Barry Callebaut is investing heavily in Indonesia to expand its Asia-Pacific cocoa processing and chocolate capacity.",
+   "why": "Barry Callebaut, Belcolade's main competitor, is adding Asian capacity, which raises competitive pressure in APAC chocolate supply.",
+   "image": "https://www.foodnavigator.com/resizer/v2/2QPSIBZSLNO5XEVZL7QIH7EPJY.jpg?auth=c6c1ceebc3e4780b4c68b0081d7a645af226b25743af0612400c7e3e0cb3a203&smart=true&width=1700&height=1133",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "c38de22752dbffd7",
+   "title": "New York Governor Vetoes Ban on Red No. 3, Potassium Bromate and Secret GRAS Additives",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdnVEckZudFVpVExsS1FrVnlaTENpWkhSNVpHLUtEVXFxbEQ1NjdIUUFCR2p2Qldhdk1VXzVYVjVyX3pGWS1SVVVsWk5rc1NnVkRpSkVNd3RTLVl0dlotVXNrY3hZRi1RNFBQczgtbnVIVXdqQlN2dWllUVNzM0tlaHMxUXJUTXVvZjlpYUdhempWc2EzdkprN3JXS2FXbHBtWGVDMU5CeDJacDAxX0NONFZtQzBjN0FDc1UxUUwteUVfMjVnMDNxWFpuY0MzTDVIc2drN1RnZnJSQ3Fk?oc=5",
+   "source": "Global Agriculture",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 3
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "New York Governor Hochul vetoed a bill that would have banned Red No. 3, potassium bromate and undisclosed self-affirmed GRAS additives in foods sold in the state.",
+   "why": "Removes a near-term New York bromate/Red 3 ban for Bakery and Patisserie customers, but state-level pressure continues, so keep bromate-free improvers and dye-free colour solutions ready.",
+   "image": "",
+   "entities": [
+    "New York State"
+   ]
+  },
+  {
+   "id": "a543ceae2e30f56f",
+   "title": "Baking Association of Canada Hosts Industry Panel on Enzymes in Canadian Baking",
+   "url": "https://www.courier-journal.com/press-release/story/260094/baking-association-of-canada-hosts-industry-panel-on-enzymes-in-canadian-baking/",
+   "source": "The Courier-Journal",
+   "kind": "news",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 3,
+    "Chocolate": 0
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Fermentation & Enzymes",
+   "region": "North America",
+   "summary": "The Baking Association of Canada hosted an industry panel on enzymes in Canadian baking.",
+   "why": "Direct topic for Puratos Canada's enzyme and bread-improver business; useful for regulatory and customer engagement in Bakery.",
+   "image": "",
+   "entities": [
+    "Baking Association of Canada"
+   ]
+  },
+  {
+   "id": "90e89a49026692e0",
+   "title": "Barry Callebaut to Build Third Chocolate Factory in Indonesia with Greenfield Facility in Karawang",
+   "url": "https://themalaysianreserve.com/2026/11/24/barry-callebaut-to-build-third-chocolate-factory-in-indonesia-with-greenfield-facility-in-karawang/amp/",
+   "source": "The Malaysian Reserve",
+   "kind": "news",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 2,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Barry Callebaut will build its third Indonesian chocolate factory, a greenfield site in Karawang.",
+   "why": "Competitor capacity expansion in Asia; relevant to Belcolade's APAC positioning and pricing.",
+   "image": "",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "a3aeb92afe07dc6f",
+   "title": "Barry Callebaut to build US$150M chocolate factory in Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2tFdGhmUE5nYkd3MGo1aEx6cW1CMzVTMm43OXEtdC1jNXVxazVCMmxfdE51d2VQUlpaWmVkSGNvdzZ2dE03UzRxZWVuZkZlaUJkQVpIRU4taVdNaFktRDc1Q01CMHphRThMOUw1VlMyTjRpMzE3VWpnM3dnVzJNaWVDTkxydm90ZVV5dENRT3N5Ri1vdWF3cS0wVQ?oc=5",
+   "source": "Food Business Middle East & Africa",
+   "kind": "news",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 2,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Barry Callebaut plans a US$150M chocolate factory in Indonesia.",
+   "why": "Large competitor investment in APAC chocolate capacity that Belcolade must factor into regional strategy.",
+   "image": "",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "6961148480a03976",
+   "title": "Aquafaba powder as a functional egg replacer in plant-based pastry creams: Comparative physicochemical, mineral, textural, and rheological properties with conventional cow's milk formulations",
+   "url": "https://doi.org/10.1177/10820132261510808",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "Europe",
+   "summary": "Turkish researchers tested aquafaba powder as a partial or full egg replacer in cow's-milk and almond-milk pastry creams; the fully plant-based almond-aquafaba cream had the highest yield stress and good gel-like structure.",
+   "why": "Supports egg-free, plant-based pastry cream and filling development for Patisserie (e.g. vegan cream fillings).",
+   "image": "",
+   "entities": [
+    "Aksaray University",
+    "Selcuk University"
+   ]
+  },
+  {
+   "id": "e62117bc4f0628f0",
+   "title": "Encapsulation and lyophilization of microbial starters using ionic-gelation beads: a comparative biotechnological strategy to enhance criollo cocoa fermentation",
+   "url": "https://doi.org/10.1016/j.lwt.2026.120257",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12",
+   "day": "2026-11-24",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Study on encapsulating and freeze-drying microbial starter cultures in ionic-gelation beads to improve criollo cocoa fermentation.",
+   "why": "Controlled starter cultures for cocoa fermentation could improve flavour consistency in sourced beans for Belcolade.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "e05948b1f7ebc660",
+   "title": "Hochul vetoes food additive, ingredient disclosure bill",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWdiU2drbjhfWmwtRHVnVHBwNFpVaEIwZzlRS05HMnI1U2RxVzY3RUNBNjVIRlNhUUl1aENQS0huZUZBeVIwYUtRRDlGYlNzZGJwZXNrZmxsZEpNUXI3c1BzbWs4MVJrZm9FanU5aFBzREJMNDVoVk90dmZJakhMNnYxQ0szbm0wazNXM3hEdkVpLXBNakhLaXQyU2RORTRFY0lqSXFZSzlvYkF2WGc?oc=5",
+   "source": "Post Journal",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 6,
+    "Chocolate": 3
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "New York Governor Hochul vetoed a food additive and ingredient disclosure bill.",
+   "why": "Eases immediate New York disclosure and additive rules for Bakery and Patisserie customers, though similar state bills remain likely.",
+   "image": "",
+   "entities": [
+    "New York State"
+   ]
+  },
+  {
+   "id": "6a4df95dcad2944b",
+   "title": "The FDA is redefining 'ultra-processed food.' A doctor explains what that means.",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yb1dUdzdpV0JYWW1vNVpOSlpTektEX2JLb2RGTUZCdlJnMGdGcVRHa3FsRTVFdEppaUtjMUtqaDNsRUVCRjVGWmlFREhnWW1pR1pGcWhKc2ttVWZi0gFcQVVfeXFMTXJvV1R3N2lXQlhZbW81Wk5KWlN6S0RfYktvZEZNRkJ2UmcwZ0ZxVEdrcWxFNUV0SmlpS2MxS2poM2xFRUJGNUZaaUVESGdZbWlHWkZxaEpza21VZmI?oc=5",
+   "source": "Modern Ghana",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Explainer on FDA's move to define 'ultra-processed food'.",
+   "why": "A federal UPF definition could affect how customers' breads, cakes and chocolate products are labelled and perceived; track the definition and prepare clean-label positioning.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "9e07b2314e6348b4",
+   "title": "RFK Jr. is about to issue an edict defining ultra-processed foods. What could go wrong?",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbUgzUkh5Ync3SlpYUHF3WFhyLUtvSzhjY0ppbkVoS1ZtUnh6RmVmRWozWVRXbmY1TmxFUUxOekdQaF9Oc1hwa1VKTDE5eXdUVU1GdE1hWGJ3VF9mWXBhUm1jWUhmdXRvSG10SFRMblBMMjBfVXJjMXpUNkhrd0dDc0ZJNG9JUmdycVNzVzU0WFc5MkJCR0c0RzZxdTFRWVhBc2phbmRFS3JkWFN1dUNZSkhOM21BYmtKRVgxbDdMZEJYRWFWY3VhNmg1NA?oc=5",
+   "source": "Genetic Literacy Project",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "HHS Secretary RFK Jr. is expected to issue a federal definition of ultra-processed foods, with commentary on possible consequences.",
+   "why": "An imminent UPF definition could reshape claims and reformulation priorities for US bakery, patisserie and chocolate customers; monitor and prepare guidance.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "FDA"
+   ]
+  },
+  {
+   "id": "c2a95d5efe70e41a",
+   "title": "Enzymatic susceptibility in natural fermentation governs wheat starch retrogradation: Modulation of saccharification efficiency, structural order, and gel rheology",
+   "url": "https://doi.org/10.1016/j.foodhyd.2026.113616",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2027-05",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 1,
+    "Chocolate": 0
+   },
+   "relevance": 7.0,
+   "horizon": "long",
+   "category": "Fermentation & Enzymes",
+   "region": "Global / Unknown",
+   "summary": "Study showing enzymatic susceptibility during natural fermentation governs wheat starch retrogradation and gel rheology.",
+   "why": "Mechanistic insight into staling control in fermented doughs, relevant to anti-staling enzymes and sourdough in Bakery.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "754dc0a4e46fd358",
+   "title": "Warburtons introduces two new ‘authentic’ sourdough loaves to bread range",
+   "url": "https://bakeryinfo.co.uk/finished-goods/warburtons-introduces-two-new-authentic-sourdough-loaves-to-bread-range/726270.article",
+   "source": "British Baker",
+   "kind": "news",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 1,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "UK baker Warburtons added two 'authentic' sourdough loaves to its bread range.",
+   "why": "Mainstream UK bakers keep expanding authentic sourdough, supporting demand for Sapore sourdough solutions in industrial Bakery.",
+   "image": "https://d3rctclhuobtt7.cloudfront.net/Pictures/1024x536/3/1/8/412318_warburtonswhiteandseededsourdoughloaves2100x1400_786205.jpg",
+   "entities": [
+    "Warburtons"
+   ]
+  },
+  {
+   "id": "53346fed0b0fd23d",
+   "title": "Arginine depletion by lactic acid bacteria drives a save-and-sequester metabolic strategy in competing yeast",
+   "url": "https://doi.org/10.1016/j.celrep.2026.118346",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-23",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 1,
+    "Chocolate": 2
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Fermentation & Enzymes",
+   "region": "Asia-Pacific",
+   "summary": "Weissella confusa depletes arginine and triggers Saccharomyces cerevisiae to produce more volatile fatty acid ethyl esters, a mechanism shaping yeast aroma in mixed fermentations.",
+   "why": "Insight into LAB-yeast interaction relevant to sourdough starter design and flavour control for Bakery.",
+   "image": "",
+   "entities": [
+    "Shanghai Jiao Tong University",
+    "University of Shanghai for Science and Technology"
+   ]
+  },
+  {
+   "id": "2bbac422e7ec7155",
+   "title": "FDA permits ‘low-FODMAP’ labeling",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04b0RWdENxcXNPR3RUZzlsVTJRcTNQTFFJajhBS0ZSZG9wRjUwaU45SG1lTzFkZEU3MU1YbUx0dF9TbFRRMVhGQTFhdzB6SWVOUnVDdnZfVE9mQmFRODFxcm9tbUIzRV80M0FjZ2ZB?oc=5",
+   "source": "Commercial Baking",
+   "kind": "regulation",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA now permits 'low-FODMAP' labelling claims on foods.",
+   "why": "Opens a new on-pack claim for gut-friendly breads and sweet goods; an opportunity for low-FODMAP sourdough and enzyme solutions in Bakery.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "a6a4ed351263878b",
+   "title": "Egg-Free Bakery Glazes Market Size, Share & Forecast 2036",
+   "url": "https://www.factmr.com/report/egg-free-bakery-glazes-market",
+   "source": "Fact.MR",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-24",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 6,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Market research report forecasting the egg-free bakery glazes market to 2036.",
+   "why": "Signals growth in egg-free glazes, an area served by Sunset glaze in Patisserie and sweet goods.",
+   "image": "https://www.factmr.com/images/reports/egg-free-bakery-glazes-forecast-global-1.webp",
+   "entities": [
+    "Fact.MR"
+   ]
+  },
+  {
+   "id": "53810a964659f5c0",
+   "title": "Boosting protein quality in baked goods through protein blends",
+   "url": "https://www.bakingbusiness.com/articles/67282-boosting-protein-quality-in-baked-goods-through-protein-blends",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-11-24",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 3,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Health & Nutrition",
+   "region": "North America",
+   "summary": "Article on improving protein quality (PDCAAS) in baked goods through protein blends.",
+   "why": "Practical guidance for protein-enriched bread and mixes, a growing Bakery demand in North America.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/11/24/1124-Ingredion.webp?t=1795532143",
+   "entities": []
+  },
+  {
+   "id": "96dfd0161129ac1e",
+   "title": "FDA Clears ‘Low-FODMAP’ Label Claims",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlZKN0wzU0pMaEw2QzVUNlNkUmxxc2NzNWVYQlNzR3ZZOHdzTFc4cDVCMWRrNGpKZXFvaHh5T0gxbEYxa2h0LWgwUHliXzlpYndnUTZLVFA4UUJrRnlueXZzZ2c5eEViRUVfMDA1OEM0N2E5WDh1VmI3Y2lNU2xfZEZlY0Z5bnRDSzBjSUJBSnBkb3dyakZWQzNnaGxDdWQzWGhQZG1DYUZwbGY3eGpnWkRzOA?oc=5",
+   "source": "Food Processing",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-24",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA cleared 'low-FODMAP' label claims.",
+   "why": "Gives bakery and sweet goods customers a new gut-health claim; position low-FODMAP sourdough and enzyme solutions.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  }
+ ]
+}

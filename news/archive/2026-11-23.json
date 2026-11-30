@@ -1,0 +1,467 @@
+{
+ "date": "2026-11-23",
+ "headline": "Cocoa could jump 60%; Barry Callebaut India plant; Mush& cocoa alternative; GRAS rule delay sought",
+ "summary": [
+  "Vontobel warns cocoa could rise about 60% to $8,000/t within six months, so Belcolade should revisit hedging and push compound and cocoa-reduced options with customers.",
+  "Barry Callebaut opened a chocolate specialties factory in India while Korea's Mush& moves mycelium ingredients into cacao alternatives, both worth tracking for Belcolade.",
+  "An industry coalition asked FDA for more time on the rule ending self-affirmed GRAS, and New York's governor vetoed a state GRAS disclosure and additive-ban bill, so the federal rule is now the one to prepare for.",
+  "Dunnhumby finds bakery among the categories hit hardest by GLP-1 use, which strengthens the case for protein, fibre and portion-controlled bakery solutions in the US.",
+  "New EU-focused review flags that cadmium in some Latin American beans can push dark chocolate over EU limits, a sourcing check for high-cocoa Belcolade lines."
+ ],
+ "scanned": 58,
+ "items": [
+  {
+   "id": "60aa63199eab9c68",
+   "title": "Cocoa prices could surge by over 50% in six months",
+   "url": "https://www.foodnavigator.com/Article/2026/11/23/cocoa-prices-could-surge-by-over-50-in-six-months-as-supply-risks-mount/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 9
+   },
+   "relevance": 9.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Global / Unknown",
+   "summary": "Vontobel forecasts cocoa prices could rise about 60% to $8,000/t within six months, renewing pressure on chocolate makers' pricing and supply.",
+   "why": "A renewed cocoa spike would hit Belcolade margins and lift customer demand for compound coatings, cocoa-reduced fillings and cocoa alternatives; review hedging and pricing now.",
+   "image": "https://www.foodnavigator.com/resizer/v2/4IM7UZZSKNHYVCCYK7F5UFNURI.jpg?auth=6f6928044ca8c13528c36bd45c3c64dc24b5c3d230c282bc17a32371b05a3bbd&smart=true&width=2120&height=1414",
+   "entities": [
+    "Vontobel"
+   ]
+  },
+  {
+   "id": "4fc4b50b455622cd",
+   "title": "Mush& expands mycelium ingredients business into cacao alternatives",
+   "url": "https://biz.chosun.com/en/en-industry/2026/11/24/CB6JRIVQSBFLXA3MO3DZXBLE24/",
+   "source": "Chosunbiz",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 4,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Asia-Pacific",
+   "summary": "Korean mycelium-ingredient company Mush& is expanding into cacao alternatives.",
+   "why": "Another fermentation-based cocoa alternative start-up to add to Belcolade's watchlist of potential partners as cocoa prices stay volatile.",
+   "image": "https://biz.chosun.com/resizer/v2/MUVA3J3TYFFPJHGYC7SRNE44BY.jpg?auth=487df46a500e5b0da268e63e26dc8b3d748c92350da6e3880dba5f838fc6fc7c&width=1200&height=630&smart=true",
+   "entities": [
+    "Mush&"
+   ]
+  },
+  {
+   "id": "d4477b2c0c139314",
+   "title": "Barry Callebaut Opens Chocolate Specialties Factory in India",
+   "url": "https://www.foodengineeringmag.com/articles/104035-barry-callebaut-opens-chocolate-specialties-factory-in-india",
+   "source": "Food Engineering Magazine",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 3,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Barry Callebaut opened a chocolate specialties factory in India.",
+   "why": "A direct competitor is expanding fillings and specialties capacity in India, a growth market where Belcolade competes.",
+   "image": "https://www.foodengineeringmag.com/ext/resources/2026/11/23/Barry-Callebaut-Baramati-India_1170x658.jpg?height=635&t=1795446261&width=1200",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "72309e0c8105b7a2",
+   "title": "Proteolytic Lactic Acid Bacterial Co-Culture Affects Ehrlich Pathway-Associated Gene Expression and Aroma Formation in Saccharomyces cerevisiae PFC121 During Sourdough Fermentation",
+   "url": "https://doi.org/10.3390/foods15234198",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-11-22",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 2,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "long",
+   "category": "Fermentation & Enzymes",
+   "region": "Europe",
+   "summary": "Yildiz Technical University shows that co-culturing a proteolytic Lactiplantibacillus plantarum strain with S. cerevisiae in sourdough boosts Ehrlich-pathway gene expression and roughly triples 2-phenylethanol (floral/honey aroma).",
+   "why": "Shows how LAB/yeast pairing can be selected to steer bread aroma, useful for Sapore sourdough starter design.",
+   "image": "",
+   "entities": [
+    "Yildiz Technical University"
+   ]
+  },
+  {
+   "id": "0f60e6046d69bb90",
+   "title": "Cadmium in Cocoa: What the Codex and the European Union Require, and Where Colombia Stands Against These Limits",
+   "url": "https://doi.org/10.5281/zenodo.24436531",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-22",
+   "day": "2026-11-23",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Short review explaining EU cadmium limits for chocolate and cocoa powder versus the Codex code of practice, and why Colombian beans near 0.5 mg/kg may exceed limits in dark chocolate.",
+   "why": "Belcolade sourcing teams should check cadmium levels by origin, especially Latin American beans used in high-cocoa dark chocolate for the EU.",
+   "image": "",
+   "entities": [
+    "Codex Alimentarius",
+    "European Union"
+   ]
+  },
+  {
+   "id": "4ca0c5108f89f923",
+   "title": "Food industry coalition seeks more time on GRAS rule",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWU9RV0tpSGo5X2NSMXlTeEc5ZEJESktPYloyV2JGX0d0V0NXLW9IOW5zYmRiV2ZWTDRreDVhcHhiWVBleHdqSUdZaDJ5WUdILXNZYWhPckdTN0hiaDBSSnRXSG5FaUZZQi1UckpVSnRPRlB0MVdTWGtXcXphRWZzZ1YxM2dpUGNMenFjZEpaSUczTDkzZ2RabU9MSQ?oc=5",
+   "source": "meat+poultry",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "A food industry coalition asked FDA for more time to comment on its proposed rule ending self-affirmed GRAS.",
+   "why": "The GRAS rule could require FDA notification for ingredients Puratos and its customers use; track the comment deadline and audit self-affirmed GRAS ingredients.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "7268e15a1349cf13",
+   "title": "European hunger for chocolate is killing West African rainforests",
+   "url": "https://www.theafricareport.com/437190/european-hunger-for-chocolate-is-killing-west-african-rainforests/",
+   "source": "The Africa Report",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Report on how European chocolate demand is driving rainforest loss in West Africa.",
+   "why": "Adds pressure ahead of EU deforestation rules; Belcolade should be ready to evidence deforestation-free cocoa sourcing (Cacao-Trace).",
+   "image": "https://prod.cdn-medias.theafricareport.com/cdn-cgi/image/q=auto,f=auto,metadata=none,width=2560,height=1707,fit=cover/https://prod.cdn-medias.theafricareport.com/medias/2026/11/20/afp__20190213__1de14i__v4__highres__liberiaeconomycocoafoodfeature-scaled.jpg",
+   "entities": [
+    "The Africa Report"
+   ]
+  },
+  {
+   "id": "d0176f586bc9a444",
+   "title": "Protein innovations in the baking world",
+   "url": "https://www.bakemag.com/articles/22255-protein-innovations-in-the-baking-world",
+   "source": "bakemag.com",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 5,
+    "Chocolate": 2
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Health & Nutrition",
+   "region": "North America",
+   "summary": "Brands are adding protein to baking mixes, syrups and bakery foods, with several launches in recent months.",
+   "why": "Protein enrichment is moving into mixes and sweet goods; an opening for Tegral mixes and protein-fortified bakery solutions.",
+   "image": "https://www.bakemag.com/ext/resources/2026/11/23/Puratos_IndustrialGlazedBun.webp?t=1795447950",
+   "entities": [
+    "Bake"
+   ]
+  },
+  {
+   "id": "11c21e75fb823b11",
+   "title": "Bakery category among biggest casualties of rising GLP-1 use",
+   "url": "https://www.bakingbusiness.com/articles/67278-bakery-category-among-biggest-casualties-of-rising-glp-1-use",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "A dunnhumby study finds bakery is among the categories hit hardest as GLP-1 use grows, with spending shifting to fresh foods.",
+   "why": "GLP-1 users are cutting bakery purchases; Puratos should push protein, fibre and portion-controlled solutions for US customers.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/11/23/112026_AdobeStock_Grocery-Cart-full.webp?t=1795450809",
+   "entities": [
+    "dunnhumby"
+   ]
+  },
+  {
+   "id": "b28ff666f42f55d6",
+   "title": "Fermented black gram cream targets clean-label functionality",
+   "url": "https://www.foodnavigator.com/Article/2026/11/23/fermented-black-gram-cream-targets-clean-label-functionality/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 7,
+    "Chocolate": 3
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "Asia-Pacific",
+   "summary": "New Zealand food tech Andfoods has made a dairy-free cream from fermented black gram, aimed at clean-label functionality.",
+   "why": "A potential partner or ingredient for plant-based whipped toppings and creams in Patisserie.",
+   "image": "https://www.foodnavigator.com/resizer/v2/Q6ZHWKPFOVGPTJ35RJ3YUP6RRA.jpg?auth=03363158d0a1fe04fe20d7118b4f4cf5b0d36397e7aa138871a0056730df390f&smart=true&width=8192&height=5464",
+   "entities": [
+    "Andfoods"
+   ]
+  },
+  {
+   "id": "4a02cfbd5202478b",
+   "title": "Kennedy Ultra-Processed Food Definition Stalls at White House",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlpjN2EwU0puOW1tWHFPdkZvSG1EcHpFWFZNNzdtN3FmLVQwN1RzX0sydXFaVFpTVGlWX09UQ3JvV2wtdV9vUmlwUEl3VlNWTDNCV0x1UVJwSDc5VlRIS19TSXlTTnFEWjBPazVFY2dVby1QSDlrY0FQQ3FiZm5kenpxNHVxMjZFSmg5U28xQmRlSzA?oc=5",
+   "source": "Wisevoter",
+   "kind": "regulation",
+   "published": "2026-11-22",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "HHS Secretary Kennedy's federal definition of ultra-processed food has stalled at the White House.",
+   "why": "A UPF definition could shape labelling and procurement for packaged bread, cakes and confectionery; the delay buys customers time but reformulation planning should continue.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "White House"
+   ]
+  },
+  {
+   "id": "4063c309c3f59fb0",
+   "title": "2027 flavor watch: Honey butter, maple-date and more",
+   "url": "https://commercialbaking.com/2027-flavor-watch-honey-butter-maple-date-and-more/",
+   "source": "Commercial Baking",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Flavour, Texture & Sensory",
+   "region": "North America",
+   "summary": "Commercial Baking's 2027 flavour outlook highlights honey butter, maple-date and other emerging profiles.",
+   "why": "Useful input for 2027 flavour, filling and glaze pipelines in North American Bakery and Patisserie.",
+   "image": "https://commercialbaking.com/wp-content/uploads/2026/11/112326-edlong-flavor-trends.jpg",
+   "entities": [
+    "Commercial Baking"
+   ]
+  },
+  {
+   "id": "252fc4ea2f72f16e",
+   "title": "Puratos to open new facility in Romania",
+   "url": "https://www.bakingbusiness.com/articles/67276-puratos-to-open-new-facility-in-romania",
+   "source": "Baking Business",
+   "kind": "news",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Puratos plans to open a new facility in Romania.",
+   "why": "Puratos's own expansion in Romania; useful context on regional capacity.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/11/23/112026_Puratos.jpg?height=635&t=1795449751&width=1200",
+   "entities": [
+    "Puratos"
+   ]
+  },
+  {
+   "id": "94f35f69a7f3db2c",
+   "title": "Viewpoint: RFK Jr.’s reckless good intentions: Do we really want to ban whole-wheat bread and yogurt?",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTjF6VTJJMnJSNUlqS1VrX25LNE5rUEZ0dzViYW5HUnBDU25HODdXTVR5R1VPTDFaS3F1cG9YXzU3MWlYNjNBbmpob1lwMVhVZGh0a3dacElYdjJZc1owUV9sV1VJMnhJNjMzY1lBcmlGVkRISlRxNWJvWjFoejhNQ05QRVZ6UUVNUlVFWk9McjU4TEFKUlRycVhZY0kxZTFMeDY3MDdRRGZLdTRrQ3VoZkZsV05NakY2UFVRbFBxdnlhcXV2ZFpHYl9seUxOclp0a2pTZEJMWmdxZ0th?oc=5",
+   "source": "Genetic Literacy Project",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 3,
+    "Chocolate": 2
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Opinion piece arguing that RFK Jr.'s push against ultra-processed foods could sweep in staples such as whole-wheat bread and yogurt.",
+   "why": "Signals that a broad US ultra-processed definition could capture packaged bread; Bakery customers should follow the UPF definition debate.",
+   "image": "",
+   "entities": [
+    "Genetic Literacy Project",
+    "HHS"
+   ]
+  },
+  {
+   "id": "a0e3591014c730ca",
+   "title": "New York Governor Vetoes GRAS Disclosure and Food Additive Ban Bill",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOHpHMXJCQVpVRGd3QkNsbFVLb1BsQ0pOYUlwUWs1OVdabUR5Y25qODFqakhDcUJkNTNHQ0RYZTloZ2luR2IxUUJMYU0zREpYYkRJeHhaSW1xVGNmdXlkS3FubUcydHRzTkEwN3V1Qno3VG4xbkY0dGg5RkVjSDdIeUlGTkdrWDMwYUFCbEVLX2hKMWhFaU1fOWRxWW8wdHJvNk15dFR3?oc=5",
+   "source": "Nutritional Outlook",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "New York Governor Hochul vetoed a bill that would have required GRAS ingredient disclosure and banned certain food additives.",
+   "why": "Removes a near-term New York disclosure and additive-ban obligation for customers selling bakery and sweet goods there, though federal GRAS reform continues.",
+   "image": "",
+   "entities": [
+    "New York State"
+   ]
+  },
+  {
+   "id": "6a23b9dff1a6d117",
+   "title": "Governor Hochul Vetoes New York GRAS Disclosure Bill",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMUNmZ3NzRVhzbnF6S2pJLTZ4TFFnbW94YTF0dk9iVzlDdUtZUlh6LWFUWGtRdUl2VmNIOEFrbzlQaDdEQmk1SGtqZTlqUWt4VVZBQXJsMkk0a19ncWY5S2ZxR2VPVjJXSnl6S256SV9KVGhINVJzY2hlR1lDY0pmVzBQSWRLYU1qZWxZa3hhMmtQcFnSAZMBQVVfeXFMUDFDZmdzc0VYc25xektqSS02eExRZ21veGExdHZPYlc5Q3VLWVJYei1hVFhrUXVJdlZjSDhBa285UGg3REJpNUhramU5alFreFVWQUFybDJJNGtfZ3FmOUtmcUdlT1YyV0p5ektueklfSlRoSDVSc2NoZUdZQ2NKZlcwUElkS2FNamVsWWt4YTJrUHBZ?oc=5",
+   "source": "The National Law Review",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Governor Hochul vetoed New York's GRAS disclosure bill.",
+   "why": "Removes a New York-specific GRAS disclosure duty for customers; federal GRAS reform remains the one to watch.",
+   "image": "",
+   "entities": [
+    "New York State"
+   ]
+  },
+  {
+   "id": "e126a93884367b2d",
+   "title": "NY Governor Vetoes a Bill Requiring GRAS Details",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVMzanFDa1hBT1R2dU8zVDVqZVpYcE1KT2lMM2kxSUdKRk40c1U4VEJjN0pIMzc2S0lLN0p1Sk1vZE9oV1NVVWhiRkxfVkllaDZlMnpDZWlNeDlBb19SRHlFRHU4YU90NHJrN0x5Z0RqNGdPc09VaTRKTk8wS3M4QmpqSnpYTThBblRiRTRBZm5HMmJJcHJxcXpPcFM4TnR5NDlGbmsyT25jVThHakhUajhsWVl4dWdXTHJ5WXNoSzZLUHFDMVE?oc=5",
+   "source": "Food Processing",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "New York's governor vetoed a bill requiring disclosure of GRAS ingredient details.",
+   "why": "Removes a state-level GRAS reporting obligation for bakery and confectionery customers selling in New York.",
+   "image": "",
+   "entities": [
+    "New York State"
+   ]
+  },
+  {
+   "id": "79a041ae518e10c6",
+   "title": "Titanium Free Food Color Market Forecast to 2035, Driven by EU E171 Ban and Clean-Label Reformulation",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXpnY2tHaUVqaE0zWTJGT2c2Q3NkRmdPOUJXWFMzSF83ZDhuTDYwZk9JVkNuZmFkY3VBVVNDWTdjQXI1Q2ZJcXJOd1dqYjdCRUg4ZnF1VHZpYUdzd1k0RmtVdzZDSkloaDJFOGN2Q3BkTHlSUkZLWmlVY3VzR1RWdmkzVVE5dHJRbDdzcHQ4eW5HSFJqMzJTRzJYXzVER2xxaHJibnI2a2hRZG1DYWJNcm9xRWVSRVRzb1RzLTJRYjRUQnF4cjNRdmZn?oc=5",
+   "source": "IndexBox",
+   "kind": "regulation",
+   "published": "2026-11-23",
+   "day": "2026-11-23",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "Europe",
+   "summary": "Market report on titanium dioxide-free food colours, driven by the EU E171 ban and clean-label reformulation.",
+   "why": "Patisserie decorations, icings and coatings need TiO2-free whiteners; confirms demand for alternatives.",
+   "image": "",
+   "entities": [
+    "IndexBox"
+   ]
+  }
+ ]
+}

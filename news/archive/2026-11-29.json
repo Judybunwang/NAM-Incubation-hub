@@ -1,0 +1,138 @@
+{
+ "date": "2026-11-29",
+ "headline": "Kokum-palm cocoa butter equivalent beats bloom; India chocolate exports up 25%; protease improvers",
+ "summary": [
+  "A Korea-Thailand team showed a 50/50 kokum butter and hard palm-mid blend matches cocoa butter and improves bloom resistance in dark chocolate, a CBE route Belcolade could evaluate to hedge cocoa butter costs.",
+  "Ecuadorian trials of mineral amendments and bacterial consortia cut cadmium uptake in cacao, relevant to keeping Latin American cocoa within EU cadmium limits.",
+  "India's chocolate exports rose 25% with start-ups such as camel-milk chocolate makers drawing national attention, signalling a growing Asian chocolate market and scouting pool.",
+  "Monoglyceride-flaxseed oil oleogels worked as a shortening replacement in cakes, a lead for saturated-fat reduction in patisserie mixes.",
+  "US synthetic dye bans continue to drive natural colour demand, so patisserie customers' icings and decorations should keep moving to plant-based colours."
+ ],
+ "scanned": 52,
+ "items": [
+  {
+   "id": "f2b2987e5661f792",
+   "title": "Cocoa Butter Equivalent From Blending of Kokum Butter and Hard Palm‐Mid Fraction",
+   "url": "https://doi.org/10.1002/aocs.70182",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-27",
+   "day": "2026-11-29",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 2,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Asia-Pacific",
+   "summary": "A 50/50 blend of kokum butter and hard palm-mid fraction matched cocoa butter's melting profile and improved bloom resistance at 5% in dark chocolate.",
+   "why": "Chocolate: a ready CBE formulation route that could improve bloom resistance and hedge cocoa butter cost for Belcolade compounds and coatings.",
+   "image": "",
+   "entities": [
+    "Korea University",
+    "Silpakorn University"
+   ]
+  },
+  {
+   "id": "00c5eb225be76ebf",
+   "title": "Protease Flour Improvement Systems Market To 2035: Automation-Enabled Dosing Supports 5–7% Annual Growth - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc3NnNEI4WDltVVBzUDRPT1FHUDRScHpRYUk5TEk2NEJiUDZ5ZnF6aTdXOEk1d0V6UTBVUUVOMExtbDhsY25ab0lmREo1R2g5enJtX3EtdEJHcTUxekdVNjF1eV9TcnlraEJwRDlUZ3dOaGVRNXJ6cXk5UTVXaWZoamNIWmx6WHZYVy1hdDhwTUI4QTBvaHh3Si1kcG9zZ19lVG9NdVM2ejRNSEZSOUFRZnQ2bHc5Y2t4Rk8zaUQ0WlN2cm5nQjlBekIwOFRia3h2TXNsUDJkMzgtUUFPU3c?oc=5",
+   "source": "IndexBox",
+   "kind": "news",
+   "published": "2026-11-29",
+   "day": "2026-11-29",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Fermentation & Enzymes",
+   "region": "Global / Unknown",
+   "summary": "Market report forecasting 5-7% annual growth in protease flour-improvement systems to 2035, driven by automated dosing.",
+   "why": "Bakery: confirms steady demand for protease-based improvers and automated dosing, relevant to S500-type improver positioning.",
+   "image": "",
+   "entities": [
+    "IndexBox"
+   ]
+  },
+  {
+   "id": "b8bae0ec4dcf81f4",
+   "title": "Enmiendas minerales y consorcios bacterianos para la mitigación sostenible de cadmio y la salud edáfica en agroecosistemas alcalinos de cacao en Ecuador",
+   "url": "https://doi.org/10.61286/e-rms.v4i.555",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-27",
+   "day": "2026-11-29",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Ecuadorian field trial of mineral amendments and bacterial consortia to reduce cadmium uptake in cacao beans, motivated by the EU 0.80 mg/kg limit.",
+   "why": "Chocolate: practical cadmium mitigation for Latin American cocoa supply relevant to Belcolade sourcing compliance with EU limits.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "1a7105258178880b",
+   "title": "Investigation of Monoglyceride–Flaxseed Oil Oleogels as a Shortening Replacement in Cake Production",
+   "url": "https://doi.org/10.1002/aocs.70183",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-27",
+   "day": "2026-11-29",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 7,
+    "Chocolate": 0
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Europe",
+   "summary": "Monoglyceride-flaxseed oil oleogels tested as a shortening replacement in cakes, evaluating texture and structure.",
+   "why": "Patisserie: oleogels offer a route to lower saturated fat in cake mixes and creams, worth tracking for Tegral reformulation.",
+   "image": "",
+   "entities": [
+    "Çanakkale Onsekiz Mart Üniversitesi"
+   ]
+  },
+  {
+   "id": "7ed9936675b5d6cf",
+   "title": "Plant Based Food Colors Market To 2035: Clean-Label Demand and Dye Bans Support Growth - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRXBzUzR5cklXUDI3RUl2SVp6bEhjeU9pN2pSWXc1VUt4dXlzX0FIUUQ0b3N6UE1EM1gwLVNXMUU0MnhGV1ZxRkZwWHZYQ2lwSHNDd2I5WGF5MkMtMFNMQlhPYzdNYjRRdFJjd3dqWmVyV3dmRENENkN6azhRTm5PZ1pVWWl5bmtmZG1oU2Y1TXBLcnRJcllyN21MdGlqU1lCb0ZoYU52aVVUc21nb3liUmt6VWxkaFdXVGJpLTQ5MDdlY2k1Zk54TWdSN3hBOG5iYXc?oc=5",
+   "source": "IndexBox",
+   "kind": "regulation",
+   "published": "2026-11-28",
+   "day": "2026-11-29",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Market report says US synthetic dye bans and clean-label demand will drive plant-based food colour growth to 2035.",
+   "why": "Patisserie customers using synthetic colours in icings, decorations and fillings face dye phase-outs; prioritise natural-colour reformulation.",
+   "image": "",
+   "entities": [
+    "IndexBox"
+   ]
+  }
+ ]
+}

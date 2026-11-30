@@ -1,0 +1,165 @@
+{
+ "date": "2026-11-28",
+ "headline": "Brazzein sweet protein from lactose; Ghana cocoa fertiliser aid; apple pomace bread",
+ "summary": [
+  "Harvard, UCL and Cambridge researchers made the sweet protein brazzein from lactose with engineered yeast, a step toward cheaper sugar replacement for fillings, creams and chocolate.",
+  "Ghana's free cocoa fertiliser campaign could support yields from the key origin, worth watching for Belcolade's supply outlook.",
+  "Apple pomace at 5-15% boosts fibre in bread but cuts loaf volume by up to 40%, a clear opening for Puratos improvers in upcycled high-fibre bread.",
+  "US chain Shipley's hot-cocoa and sugar-cookie donuts and banh mi croissants show seasonal and global flavours driving bakery launches, a cue for fillings and savoury viennoiserie.",
+  "No major regulatory change today: FDA's OMB renewals for Reportable Food Registry and canned-food recordkeeping keep existing duties unchanged."
+ ],
+ "scanned": 51,
+ "items": [
+  {
+   "id": "6e788e79726cbc36",
+   "title": "Apple Pomace-Enriched Wheat Bread: Dough Rheology, Functional Properties, and Quality Characteristics",
+   "url": "https://doi.org/10.3390/foods15234276",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-27",
+   "day": "2026-11-28",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 3,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Europe",
+   "summary": "Romanian and Moldovan researchers replaced 5-15% of wheat flour with apple pomace powder; fibre and antioxidants rose but loaf volume fell sharply and crumb became harder above 5%.",
+   "why": "Quantifies the volume penalty of upcycled fruit fibre in bread, a gap Puratos improvers and enzymes could close for high-fibre upcycled loaves.",
+   "image": "",
+   "entities": [
+    "Universitatea de Stat Bogdan Petriceicu Hasdeu din Cahul",
+    "University of Craiova",
+    "Stefan cel Mare University of Suceava"
+   ]
+  },
+  {
+   "id": "ba5b5473fc48e0ed",
+   "title": "Enzyme-Assisted Fermentation of Lactose for the Recombinant Brazzein Production in Pichia pastoris",
+   "url": "https://doi.org/10.21203/rs.3.rs-9847201/v1",
+   "source": "OpenAlex",
+   "kind": "preprint",
+   "published": "2026-11-26",
+   "day": "2026-11-28",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Europe",
+   "summary": "Researchers at Harvard, UCL and Cambridge produced the sweet protein brazzein in engineered Pichia pastoris fed on lactose by adding beta-galactosidase, aiming to cut production cost.",
+   "why": "Cheaper precision-fermented brazzein from dairy side-streams could make heat-stable sweet proteins viable for sugar-reduced fillings, creams and chocolate.",
+   "image": "",
+   "entities": [
+    "Harvard University",
+    "University College London",
+    "University of Cambridge"
+   ]
+  },
+  {
+   "id": "3a84063ce104561e",
+   "title": "Ghana agri group welcomes free cocoa crop fertiliser campaign",
+   "url": "https://www.confectioneryproduction.com/news/60466/ghana-group-welcomes-vital-free-cocoa-crop-fertiliser-campaign/",
+   "source": "Confectionery Production",
+   "kind": "news",
+   "published": "2026-11-28",
+   "day": "2026-11-28",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "A Ghanaian farmers' group welcomed a government campaign giving cocoa farmers free fertiliser.",
+   "why": "Free fertiliser could support Ghanaian cocoa yields and supply for Belcolade's sourcing, worth tracking against current cocoa price pressure.",
+   "image": "https://www.confectioneryproduction.com/wp-content/uploads/FTF_Ghana_0922-0574.jpg",
+   "entities": []
+  },
+  {
+   "id": "f24bee9b7e5dffa9",
+   "title": "Shipley Is Turning Hot Cocoa And Sugar Cookies Into Donuts",
+   "url": "https://sporked.com/article/shipley-is-turning-hot-cocoa-and-sugar-cookies-into-donuts/",
+   "source": "Sporked",
+   "kind": "news",
+   "published": "2026-11-28",
+   "day": "2026-11-28",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "US doughnut chain Shipley Do-Nuts is launching hot-cocoa and sugar-cookie flavoured doughnuts for the holidays.",
+   "why": "Shows US donut chains leaning on seasonal cocoa and cookie flavours, a cue for Puratos fillings, glazes and chocolate toppings aimed at donut customers.",
+   "image": "https://sporked.com/wp-content/uploads/2026/11/shipleys-donuts-hot-cocoa.jpg",
+   "entities": [
+    "Shipley Do-Nuts"
+   ]
+  },
+  {
+   "id": "70f423c2abcae399",
+   "title": "When Bánh Mì Meets Croissant: Why Traditional Vietnamese Flavours Are Finding New Appeal",
+   "url": "https://www.insighttrendsworld.com/post/when-b%C3%A1nh-m%C3%AC-meets-croissant-why-traditional-vietnamese-flavours-are-finding-new-appeal",
+   "source": "InsightTrendsWorld",
+   "kind": "news",
+   "published": "2026-11-28",
+   "day": "2026-11-28",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 3,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Flavour, Texture & Sensory",
+   "region": "Global / Unknown",
+   "summary": "A trend piece on croissants filled with Vietnamese banh mi flavours as traditional Asian flavours gain appeal in bakery.",
+   "why": "Supports Taste Tomorrow-style savoury viennoiserie concepts using global flavours for in-store and foodservice bakery customers.",
+   "image": "https://static.wixstatic.com/media/9d60f9_e995feb0b4d445518d89707c925da7c9~mv2.png/v1/fill/w_640,h_427,al_c,q_85/9d60f9_e995feb0b4d445518d89707c925da7c9~mv2.png",
+   "entities": []
+  },
+  {
+   "id": "5a45f559a87e430b",
+   "title": "Plant-based alternatives to egg",
+   "url": "https://doi.org/10.1016/b978-0-443-45278-9.00003-2",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-27",
+   "day": "2026-11-28",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 6,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "Global / Unknown",
+   "summary": "Book chapter reviewing plant-based egg alternatives.",
+   "why": "A reference overview of egg replacers relevant to Puratos's egg-free cake and patisserie solutions.",
+   "image": "",
+   "entities": [
+    "Wrexham University",
+    "Wollo University"
+   ]
+  }
+ ]
+}

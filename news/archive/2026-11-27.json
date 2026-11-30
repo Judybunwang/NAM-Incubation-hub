@@ -1,0 +1,340 @@
+{
+ "date": "2026-11-27",
+ "headline": "Fooditive brings fermented casein to NY; Finsbury £30m cake push; India junk-food labels",
+ "summary": [
+  "Fooditive, which makes casein and sweetener from food side streams by fermentation, is moving from Europe to New York, making it a near-home partnership target for dairy-free creams and reduced-sugar fillings.",
+  "UK baker Finsbury Food Group is investing £30m in snacking cake and artisan sourdough capacity, a sales opportunity for Puratos mixes, fillings and sourdough solutions.",
+  "India's Supreme Court ordered junk-food warning labels with separate red flags for sugar, salt and fat and asked FSSAI to issue front-of-pack labelling, so Puratos India should prepare customers for reformulation.",
+  "New reviews on allulose production and on sweetener functionality show sugar reduction in cakes and chocolate still depends on bulking agents, and cheaper allulose is worth tracking.",
+  "Market research points to growing demand for clean-label non-chocolate baking chips, an inclusion range Puratos could extend beside Belcolade."
+ ],
+ "scanned": 56,
+ "items": [
+  {
+   "id": "8e4c148fe72f5a98",
+   "title": "Development of Berry-Enriched Sourdough Bread: Effects on Nutritional, Bioactive, and Sensory Quality",
+   "url": "https://doi.org/10.3390/foods15234291",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 2,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Europe",
+   "summary": "Spanish researchers made sourdough breads with whole dried or pomace forms of goji, aronia and haskap berries, raising fibre, phenolics and antioxidant activity with acceptable sensory results.",
+   "why": "Shows berry pomace as an upcycled fibre and colour ingredient for Sapore-based specialty sourdough breads.",
+   "image": "",
+   "entities": [
+    "CICYTEX",
+    "INTAEX"
+   ]
+  },
+  {
+   "id": "905c1f5abaefc65a",
+   "title": "Finsbury Food Group invests £30m into snacking cake and artisan sourdough capabilities",
+   "url": "https://www.fdiforum.net/mag/production/finsbury-food-group-invests-30m-into-snacking-cake-and-artisan-sourdough-capabilities/",
+   "source": "Food and Drink International",
+   "kind": "news",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "UK baker Finsbury Food Group is investing £30m to expand snacking cake and artisan sourdough capacity.",
+   "why": "A major UK customer or competitor is scaling snacking cakes and sourdough, a chance for Puratos to supply fillings, mixes and sourdough solutions.",
+   "image": "https://www.fdiforum.net/mag/wp-content/uploads/2026/11/Nicholas-and-Harris-182-scaled-1.jpg",
+   "entities": [
+    "Finsbury Food Group"
+   ]
+  },
+  {
+   "id": "95c8ef28ffc8ce73",
+   "title": "Major investment for Finsbury Food Group sees snacking cake expansion",
+   "url": "https://www.confectioneryproduction.com/news/60446/major-investment-for-finsbury-food-group-sees-snacking-cake-production-expansion/",
+   "source": "Confectionery Production",
+   "kind": "news",
+   "published": "2026-11-26",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Further coverage of Finsbury Food Group's investment in snacking cake capacity.",
+   "why": "Same opportunity as Finsbury's £30m expansion: supply cake mixes, fillings and toppings for its new lines.",
+   "image": "https://www.confectioneryproduction.com/wp-content/uploads/NH-pre-packed-sourdough.jpg",
+   "entities": [
+    "Finsbury Food Group"
+   ]
+  },
+  {
+   "id": "c5dd044ea1fe7992",
+   "title": "Fermentation technology company moving to NY from Europe",
+   "url": "https://www.bakingbusiness.com/articles/67304-fermentation-technology-company-moving-to-ny-from-europe",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Fermentation & Enzymes",
+   "region": "North America",
+   "summary": "Fooditive, a fermentation company that makes sweetener and casein from food side streams, is moving from Europe to New York.",
+   "why": "A precision-fermentation casein and sweetener start-up coming to Puratos's North American base is a partnership target for dairy-free creams, fillings and reduced-sugar products.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/11/25/112726_Fooditive-Lead.webp?t=1795755727",
+   "entities": [
+    "Fooditive"
+   ]
+  },
+  {
+   "id": "20659c5ee1459e8d",
+   "title": "Bioactivity, Health Benefits and Applications of Cocoa as a Functional Food Ingredient: A Review",
+   "url": "https://doi.org/10.70851/jfines.2026.3(4).289.311",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-26",
+   "day": "2026-11-27",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 3,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Review of cocoa's bioactive compounds (flavanols, methylxanthines, fibre) and their health effects, and how fermentation, roasting and storage degrade them.",
+   "why": "Background for Belcolade's health and high-flavanol chocolate positioning, especially on preserving polyphenols through processing.",
+   "image": "",
+   "entities": [
+    "Federal University of Technology"
+   ]
+  },
+  {
+   "id": "0e4cd736a6122452",
+   "title": "Non-Chocolate Baking Chips Market Forecast to 2035, Driven by Clean-Label Indulgence and Flavor Innovation",
+   "url": "https://www.indexbox.io/blog/non-chocolate-baking-chips-market-forecast-to-2035-driven-by-clean-label-indulgence-and-flavor-innovation/",
+   "source": "IndexBox",
+   "kind": "news",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "Market forecast report on non-chocolate baking chips (e.g. flavoured, fruit or caramel chips) to 2035, citing clean-label indulgence and flavour innovation.",
+   "why": "Points to demand for clean-label flavoured inclusions that Puratos could offer next to Belcolade chips and drops.",
+   "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-non-chocolate-baking-chips-market-analysis-forecast-size-trends-and-insights-1795739797.webp",
+   "entities": [
+    "IndexBox"
+   ]
+  },
+  {
+   "id": "9ae137518bef254f",
+   "title": "Functional analysis of the cocoa (Theobroma cacao L.) value chain in the Tshopo province in Democratic Republic of the Congo, A review",
+   "url": "https://doi.org/10.21203/rs.3.rs-11883086/v1",
+   "source": "Europe PMC",
+   "kind": "preprint",
+   "published": "2026-11-26",
+   "day": "2026-11-27",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Review of the cocoa value chain in Tshopo province, DR Congo, finding weak governance and poor coordination despite good land and breeding material.",
+   "why": "Relevant to Belcolade's cocoa sourcing diversification, since DRC is an underdeveloped origin with potential.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "4dacf0ea5029ee4d",
+   "title": "D‐Allulose Biomanufacturing: Enzyme Engineering, Whole‐Cell Biocatalysis and Process Intensification",
+   "url": "https://doi.org/10.1002/bit.70456",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-25",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Asia-Pacific",
+   "summary": "Review of advances in making D-allulose, a low-calorie rare sugar, through engineered enzymes, whole-cell catalysis and better downstream separation.",
+   "why": "Cheaper allulose would help sugar reduction in cakes, fillings and chocolate, so it is worth tracking suppliers' cost curves.",
+   "image": "",
+   "entities": [
+    "Sejong University",
+    "Saveetha University"
+   ]
+  },
+  {
+   "id": "36776c861bb33420",
+   "title": "Vegan Pastry Demands Technical Mastery, Not Simple Substitution",
+   "url": "https://www.etvbharat.com/en/lifestyle/chef-luv-debove-making-vegan-pastry-enn26112704108",
+   "source": "ETV Bharat",
+   "kind": "news",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 6,
+    "Chocolate": 2
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "Asia-Pacific",
+   "summary": "Article arguing that vegan pastry needs proper technical reformulation, not simple swaps for butter, eggs and cream.",
+   "why": "Supports demand for Puratos's egg and dairy replacement solutions for patisserie.",
+   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/27-11-2026/1200-675-28209069-thumbnail-16x9-pastries.jpg",
+   "entities": []
+  },
+  {
+   "id": "fdcea052ef99374e",
+   "title": "Mycotoxins in cereals and bakery products marketed in the EU: analysis of the most recent RASFF alerts and methods for their detection",
+   "url": "https://doi.org/10.1186/s40550-026-00174-w",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-26",
+   "day": "2026-11-27",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Shelf-life & Food Safety",
+   "region": "Europe",
+   "summary": "Analysis of five years of EU RASFF alerts found 238 mycotoxin alerts in cereals and bakery products, mostly aflatoxin B1 and ochratoxin A, and reviewed detection methods.",
+   "why": "Reminder for Puratos grain and flour sourcing to keep mycotoxin controls tight under the updated EU limits.",
+   "image": "",
+   "entities": [
+    "Universidade de Vigo"
+   ]
+  },
+  {
+   "id": "a66e1ff5a3f3eda2",
+   "title": "Natural vs artificial sweeteners in food manufacturing: a systematic review of technological, sensory, safety, health, nutritional, dextrose-equivalence, and economic importance",
+   "url": "https://doi.org/10.1080/23311932.2026.2766632",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-11-25",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Global / Unknown",
+   "summary": "Systematic review finding high-intensity sweeteners cannot alone replace sugar's bulk, browning and texture, and that rare sugars, polyols and fibres play distinct roles.",
+   "why": "A useful evidence summary for sugar-reduction work in cakes, fillings and chocolate, where bulking agents matter as much as sweetness.",
+   "image": "",
+   "entities": [
+    "Kampala International University",
+    "Lovely Professional University"
+   ]
+  },
+  {
+   "id": "58353955e9d0f036",
+   "title": "SC orders junk food warning labels, with a separate red flag each for sugar, salt and fat",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNS1pFN3BXRlY4aGh4UWNYM2lnYW90TXlFRzdfYVlXaUExVlliWm5Za2F5dHRBRC1YRkUwYjFQQlVPQ0tnY195M1duVGpxdkwtRXRmZWlwUGhuV0wzZy0wS1l1VUNQd292QVB1cG4ySmhzS2pqLWpLZVhpc2pBZm9LR29aVjNfTFZOcVRjM0wwVkZZS09EdjNLYjdiUUZxd1libmRyaGtDcHRuMm9mdkVpV3lENjVqbS03dklRV3RNU0xuN1FxT2FFT1dwbktYV0d6MHdqbnJtc01MUEZMR2IxdWZ4cDhhd05YdWQ5Q0dYSTZHVXJDdV9EcW1RZXVsOWtOZk1YcW03aUJRWktaVzA4SNIBkAJBVV95cUxNS1pFN3BXRlY4aGh4UWNYM2lnYW90TXlFRzdfYVlXaUExVlliWm5Za2F5dHRBRC1YRkUwYjFQQlVPQ0tnY195M1duVGpxdkwtRXRmZWlwUGhuV0wzZy0wS1l1VUNQd292QVB1cG4ySmhzS2pqLWpLZVhpc2pBZm9LR29aVjNfTFZOcVRjM0wwVkZZS09EdjNLYjdiUUZxd1libmRyaGtDcHRuMm9mdkVpV3lENjVqbS03dklRV3RNU0xuN1FxT2FFT1dwbktYV0d6MHdqbnJtc01MUEZMR2IxdWZ4cDhhd05YdWQ5Q0dYSTZHVXJDdV9EcW1RZXVsOWtOZk1YcW03aUJRWktaVzA4SA?oc=5",
+   "source": "ET Retail",
+   "kind": "regulation",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "Asia-Pacific",
+   "summary": "India's Supreme Court ordered warning labels on junk food with separate red flags for high sugar, salt and fat.",
+   "why": "Packaged cakes, biscuits and chocolate in India face red-flag labels, so Puratos India should push sugar, fat and salt reduction solutions to customers now.",
+   "image": "",
+   "entities": [
+    "Supreme Court of India",
+    "FSSAI"
+   ]
+  },
+  {
+   "id": "9f41ca3b1af66dd2",
+   "title": "Supreme Court Asks FSSAI To Issue Front-Of-Package Labelling On Packaged Foods",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVWZSOWpYelFOaUgwZ3ppYVNEZ1E4aGlIdy0zWGpOak1ENjFnN3ZDQmdiMXhTQkFNMHg5dzRJVXRBSGhBMEh5WVE1NVIwdG83bjVBbGNmQlBEclpHTW95VGVEUWxoaXdYb2MxS2lYcU1mcU53SVg1WUNCQlpabHlPMHNYSHdoVElRNUh2N2dGS19MVVFTUHpKOGp4SDQ0TkwzVTlieGlZUG9zYldVdEp6V2FRcXNEcV9MWXA40gHAAUFVX3lxTE83WmZoeDY1Y1NIVkt6X081a1VzSjhVMnJ3bkVnUjBPcTRoZ3N2Y3B4Ny00c3F1bTRQak1aWkhoWkY1OGlTLWxRM2NCVmdxVEE5RTFwSTdfMHBDcVBjRlpaTV9QczBROWU3ZUwwb1JHWERnVUZfRGJRdzA1cHVtT3RLVEVxMVFKOGYzOUJqLUlNQ3QyOFRSYmlnaTlQcVBMZXctQlBMMjFUWklUd1FobXZQbW84QW9DZ0lsMEVvMWZEcg?oc=5",
+   "source": "Free Press Journal",
+   "kind": "regulation",
+   "published": "2026-11-27",
+   "day": "2026-11-27",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 5,
+    "Chocolate": 5
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "Asia-Pacific",
+   "summary": "India's Supreme Court asked food regulator FSSAI to bring in front-of-pack labelling on packaged foods.",
+   "why": "Puratos India and its packaged bakery and chocolate customers should prepare for front-of-pack sugar, salt and fat labels and the reformulation pressure they bring.",
+   "image": "",
+   "entities": [
+    "FSSAI",
+    "Supreme Court of India"
+   ]
+  }
+ ]
+}
