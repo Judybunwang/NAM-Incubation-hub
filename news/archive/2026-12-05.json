@@ -1,0 +1,705 @@
+{
+ "date": "2026-12-05",
+ "headline": "EU cocoa deforestation rule bites Dec 30; US UPF definition and school sugar limits",
+ "summary": [
+  "From December 30 EU buyers must prove cocoa comes from deforestation-free plots, so Belcolade should confirm plot-level geolocation data from every cocoa supplier now.",
+  "USDA and HHS proposed the first federal ultra-processed food definition alongside added-sugar limits in school meals; Puratos North America should map affected ingredients, ready sugar-reduction and clean-label offers, and join trade-group comments.",
+  "Mars and Barry Callebaut are partnering to cut cocoa-farming emissions in Ecuador while Barry Callebaut names Philippe Huet global cocoa President, raising the bar for Belcolade's low-carbon cocoa story.",
+  "EDGE's acquisition of Hansaloy signals further consolidation among US bakery suppliers that Bakery should track.",
+  "A 20% quinoa flour substitution cut bread's estimated glycaemic index by about 15% with acceptable quality, a ready starting point for lower-GI Bakery concepts."
+ ],
+ "scanned": 100,
+ "items": [
+  {
+   "id": "a81d44ff8370966f",
+   "title": "EU buyers must prove cocoa plots are deforestation-free from December 30",
+   "url": "https://3news.com/business/agribusiness/eu-deforestation-rule-cocoa-december-30",
+   "source": "3News",
+   "kind": "news",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 1,
+    "Chocolate": 9
+   },
+   "relevance": 9.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "Europe",
+   "summary": "EU buyers must prove cocoa plots are deforestation-free from December 30 under the EU deforestation regulation.",
+   "why": "Belcolade's EU cocoa supply must have plot-level traceability in place by December 30; confirm supplier geolocation data now.",
+   "image": "https://media.3news.com/WhatsApp%20Image%202026-12-03%20at%2013.37.03-1200x630.jpg",
+   "entities": [
+    "European Union"
+   ]
+  },
+  {
+   "id": "60f3fae808920e6f",
+   "title": "USDA and HHS Propose First Federal Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjJ6ZnV1TE5NRHJWWmJyNFBZTWdsa3BfS1JCQUc0Vk40Q1JicVY2TlBfWW03QkN0UWRJR3d6ZUNTZkNGcDBNMkNNQk1yLWNlUHNUY2FNR0JtZXZKbktCdkMybWlVSGxIaDNhT3A1OTJqZ2tXZVRMSWRpVjBlUFJOSmRSa0xTNGVILWtuNXY3ZkYyY0dsUlE1MzhSN2w4dEtrLU1iazNjcmdxTVVzbWpHQTlBYTgtSkhQVDlOMU9B?oc=5",
+   "source": "Global Agriculture",
+   "kind": "regulation",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 7
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA and HHS propose the first federal definition of ultra-processed foods.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "a5d673c9b42cbb4b",
+   "title": "US proposes sugar limits in school meals, introduces first federal definition of ultra-processed foods",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVVWQWhkX254MXA3YVNURXROeHU0cDBhdGE3UFQyaGl3WjBOQU80WFNOaXNMQUlWSzA4YUlDUU9UYXlPSnNZdmdiR0djTG9ydTBhLWpTeW5rY1lmQ3Vmdy0xLWJFaXBHdVBqWmhnanF4MEwyTFhlbGRkMWpBaW0wYmtrNzBaRXFWd205eXhWTWpjZGhEdm13dTVHamlFdWlBY04yZjU3VThIQ2dkZExXeFg0dV9IVTZkMVpnUWsxUDZUSFZUS19MXw?oc=5",
+   "source": "ChiniMandi",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 7
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "US proposes added-sugar limits in school meals and introduces the first federal definition of ultra-processed foods.",
+   "why": "School meal sugar limits and the UPF definition will push US bakery, patisserie and chocolate customers to reformulate; prepare sugar-reduction and clean-label solutions and comment.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "733674da7e054c3b",
+   "title": "Mars, Barry Callebaut partner to reduce greenhouse gas emissions from cocoa farming in Ecuador",
+   "url": "https://wrnjradio.com/mars-barry-callebaut-partner-to-reduce-greenhouse-gas-emissions-from-cocoa-farming-in-ecuador/",
+   "source": "WRNJ Radio",
+   "kind": "news",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Mars and Barry Callebaut partner to cut greenhouse gas emissions from cocoa farming in Ecuador.",
+   "why": "Competitor sustainability move that raises the bar for Belcolade low-carbon cocoa claims.",
+   "image": "https://wrnjradio.com/wp-content/uploads/Screenshot-2026-12-04-101545.png",
+   "entities": [
+    "Mars",
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "19a691c2b5f5aeb0",
+   "title": "Rollins, Kennedy propose school lunch reform, ultra-processed food definition",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObGIzamx6eFJMYm1BRFNZZWdsYTFxUG5qS1RpWDZMeG9hUnFZMjROLWM0TkhQeHlqLS0ydGljcWMyNXJ6V3FqVnN3SC1UUnZZdlRISmJSUFB4NTVyVXlaUUlKNzJOWUc3SG1OMnB1NFU1aHhqQUpMQ1Q3bVl3Q3ZOUjZQYmNUblpnRTdRQ2ViYjJwdHJaTDlIT0o2SDB1T04xV3dyV0RCeHhoVzg2Y0VvV0hwUk9keW52WjVkUzVTbTBjS2VqZzl5RkRtbHY?oc=5",
+   "source": "KOKI FOX 23",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA and HHS propose school lunch reforms alongside a draft federal definition of ultra-processed food.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "deadc0c6e59e4cfd",
+   "title": "Ultra-processed food gets a draft federal definition, and school meals could get more protein",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0YyUUJMNDIxSUh4bGVaMWhGTjlPVWt5QzM5LVlxdFZrU3pZNmVUT1dsdlRoU0VHUXJ2YjhuMGFjRzJvRk9UX0ZBNmwxMnljU2NjYVRET2Z2SXN6RjVPcFZ4RUJVVTBnaDlKTG5ydXAwOWw1ODY0b1h5d1lsN0JnTkJaOXE5LVE?oc=5",
+   "source": "Medical Xpress",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Draft federal ultra-processed food definition published, with school meals set to add protein.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "c9e7afc398fd5e94",
+   "title": "Without yeasts there is no chocolate: suppressing them with natamycin at 200 ppm left purple-violet beans and a more acidic chocolate without the characteristic flavour",
+   "url": "https://doi.org/10.5281/zenodo.24806009",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Global / Unknown",
+   "summary": "Summary of research showing that suppressing yeasts during cocoa fermentation with natamycin leaves under-fermented, acidic beans lacking chocolate flavour.",
+   "why": "Confirms yeasts as a lever for cocoa flavour, relevant to Belcolade fermentation and starter-culture work.",
+   "image": "",
+   "entities": [
+    "UNSW"
+   ]
+  },
+  {
+   "id": "93614ce83e1d3453",
+   "title": "Impact of Partial Wheat Flour Substitution with White, Red, or Black Quinoa Flour on Dough Rheology, Bread Quality and Estimated Glycaemic Index",
+   "url": "https://doi.org/10.1093/ijfood/vvag263",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Health & Nutrition",
+   "region": "Latin America",
+   "summary": "Study substituting 10-40% of wheat flour with white, red or black quinoa flour; 20% gave the best balance, cutting estimated glycaemic index by about 15%.",
+   "why": "A ready substitution level for Bakery lower-GI, protein-enriched bread concepts.",
+   "image": "",
+   "entities": [
+    "Tecnológico de Monterrey",
+    "Universidad Nacional de San Cristóbal de Huamanga",
+    "Universidad del Azuay"
+   ]
+  },
+  {
+   "id": "e47b63e729fe7897",
+   "title": "Perceived Nutritional Value, Food Neophobia and Self-Reported Consumption of Alternative-Ingredient Bakery Products",
+   "url": "https://doi.org/10.3390/foods15234378",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Health & Nutrition",
+   "region": "Europe",
+   "summary": "Survey of 504 Romanian consumers linking perceived nutritional value and food neophobia to consumption of reformulated bakery products (fibre, flour substitution, sugar replacement).",
+   "why": "Consumer-acceptance data useful for Bakery and Patisserie reformulation and Taste Tomorrow insights.",
+   "image": "",
+   "entities": [
+    "Aurel Vlaicu University of Arad",
+    "University of Oradea"
+   ]
+  },
+  {
+   "id": "7dd4c6e90eb0f98d",
+   "title": "America finally defines ultra-processed food. Has it defined the wrong thing?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzZ3OHBUNzhYOWp1aUdRS3BiSC1uQUhqbUJEOTJXUE1qaTdMczRzMnNaQk9TbXpobUlvS0c3dW9id0RYTVRqanBjalR5WS0yMzRiX3RVYnJhVldubXhhRVNQZHVJVFZmYUpEamZxaG5lRW8wcDYzUFhHdHI3MjVsWEc4Q0lzOGNVSFB6NF9INk5yNE1VOUtULVNlWS02VmV5dUowb0dJNzFYckhNRW5SLWtnZ1M?oc=5",
+   "source": "American Council on Science and Health",
+   "kind": "regulation",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Commentary questioning whether the new US ultra-processed food definition targets the right foods.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "American Council on Science and Health"
+   ]
+  },
+  {
+   "id": "753b7dc8e09086a4",
+   "title": "White House Moves Toward Federal Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUoxMEZHUkxJSXg3bGZCVEc5OWt2X3o0TFZaTjhCVnVlY1JscmlJUTlBeUg3WHF2X2VjUFJnLXdkdl9pYkYzbk1sV042Z2FTSk5SQzRuWWtLOGZKaGxDVTVUNzZYanVxSnBHRG1zY21sbGVhRUxsdkdTUW5ZQnBsR3ZyaTBSOUJGS1lkY1JtUi1MVlBn?oc=5",
+   "source": "RFD-TV",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "White House moves toward a federal ultra-processed food definition.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "16b925c7d6f801bc",
+   "title": "RFK Jr. Finally Defined 'Ultra-Processed' Foods. The Feds Admit They're Not Necessarily Unhealthy.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1h5RmNRaHhYOFc0d0JjWF9tRVdTOUx0MERBMWNDbmo2TFBkMjNaYTlqTnhicGpwMUEwX2xMNE1VcVZOQUp0V2tWS2hHLWNiU1EydUxEckNaV3BoOXJEVDNEeHBodVJCc3lidjZkYm1QQUJkS2pFZlNRRXRtRlFUSUlJNGZXYWhyVzNNaDk4X0F3UQ?oc=5",
+   "source": "Yahoo",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Report that the federal UPF definition concedes such foods are not necessarily unhealthy.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "HHS"
+   ]
+  },
+  {
+   "id": "0f847820879182c6",
+   "title": "US Government Defines Ultra-Processed Foods for First Time",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWlZPUGE4dXlsYnA1RVc0YjRHTENKUzFmMFF0VXBsMGVlSU1aS3FSNmNpOXB0SnRNeHh4VEJXTzI2S3hKaHJ3bHcyRzY4T0ZyczhlN2d6OUhaUFlTY096Y3k2QXVPcjlfeTJpTHZVVExhS0NVTTdKZlJmM2lIUllyY3gtcEJpdXM?oc=5",
+   "source": "Voice of Healthcare",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "US government defines ultra-processed foods for the first time.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "303125266976f7ad",
+   "title": "RFK Jr. unveils proposed definition for ultra-processed foods. What does it mean?",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2WGtBQkVVUEtEZWF4bGhldkdic0ZpclNNZFRUdkxna05qQ09LR1duTVRWRE1LSThvX191WFVWYV81S2h0Wi1tLUFqT3BlaVpwVDFN?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Explainer on the proposed federal definition of ultra-processed foods.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "HHS"
+   ]
+  },
+  {
+   "id": "76cc2339143e9cfa",
+   "title": "US issues first federal definition of ultra-processed foods",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlVsenJvamdzRmVZWlc3MnhyTklWSDg2TlNPb0hBY3E4UjlKdk1WcC00R3k2UjFpN2JBMW5JMzZEanhOYUo3Mm9COTBPaFV3X0JpQ21iZFNlb1F2QWRuRlpROFNNXy1OQk5QYWJveXg1cUtNQ01DdFp5dF92ZmVFeFFRU09XWHVjQTg1Y3VkUFZBOU9JUjYxdW9sMl93QnlRclh1TTB2SFo?oc=5",
+   "source": "Big News Network.com",
+   "kind": "regulation",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "US issues first federal definition of ultra-processed foods.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "a80fac7c0bf60b79",
+   "title": "The 'healthy' foods that could soon be classified alongside junk food",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEpVY09hRnRxdUt2NGNNR1NBZmlfeS1JZUdJZ0hUTUlBTjNQN0o2bTNTZ2xubmpzVW8zQW9SNzg0YU5DSWJnTUR1MlVlMnhLUmxScE9iNndBUHdKdlNtUEduZ2ZGQi1VT0ViblUyblNVUU9iTTRBbzFPLXNHejlLbFlKUm9xXzdiZTBRMVZBdEdWdEFf?oc=5",
+   "source": "Daily Mail",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Report on foods perceived as healthy that could be classed as ultra-processed under the new definition.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "a617940c8393d82b",
+   "title": "Cacao: delivering at 7–7.5% is not enough — water activity decides ochratoxin",
+   "url": "https://doi.org/10.5281/zenodo.24800258",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Shelf-life & Food Safety",
+   "region": "Latin America",
+   "summary": "Argues water activity rather than moisture percentage determines ochratoxin A risk in stored cacao beans.",
+   "why": "Water-activity specs could strengthen Belcolade bean intake and OTA control.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "28c946111f42d830",
+   "title": "Hansaloy acquisition gives EDGE foothold in bakery category",
+   "url": "https://www.bakingbusiness.com/articles/67342-hansaloy-acquisition-gives-edge-foothold-in-bakery-category",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 3,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "EDGE has acquired Hansaloy, a US bakery industry supplier, giving it a foothold in the bakery category.",
+   "why": "Consolidation among US bakery suppliers worth tracking for Bakery customer and partner landscape.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/12/04/1204-HansaloyEDGE.webp?t=1796415279",
+   "entities": [
+    "EDGE",
+    "Hansaloy"
+   ]
+  },
+  {
+   "id": "026b30a392fb0ad6",
+   "title": "'Strawberry cake wars' heat up again this winter as 250,000 sold in just 15 days",
+   "url": "https://www.mt.co.kr/en/living/2026/12/04/2026120410474142221",
+   "source": "머니투데이",
+   "kind": "news",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 6,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Asia-Pacific",
+   "summary": "Korean retailers' strawberry cake competition heats up, with 250,000 cakes sold in 15 days.",
+   "why": "Shows strong seasonal demand for premium fruit cakes in Korea, relevant to Patisserie fillings and toppings.",
+   "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=719,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120410474142221_1.jpg",
+   "entities": []
+  },
+  {
+   "id": "2cb8481fa9889740",
+   "title": "Barry Callebaut appoints Philippe Huet as global cocoa President",
+   "url": "https://www.foodbusinessmea.com/barry-callebaut-appoints-philippe-huet-as-global-cocoa-president/",
+   "source": "Food Business Middle East & Africa",
+   "kind": "news",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Barry Callebaut names Philippe Huet global cocoa President.",
+   "why": "Leadership change at Belcolade's largest competitor.",
+   "image": "https://www.foodbusinessmea.com/wp-content/uploads/2026/12/B_Barry-Callebaut-1024x576-1.jpg",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "9bb6703683e307dd",
+   "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "source": "FDA",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 5,
+    "Chocolate": 0
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "Latin America",
+   "summary": "Mexican producer Novacab recalls multiple cake products sold in the US over possible Listeria contamination.",
+   "why": "Reminder for Patisserie customers importing cakes to the US to tighten Listeria controls.",
+   "image": "",
+   "entities": [
+    "Novacab"
+   ]
+  },
+  {
+   "id": "37c349d6194eceb7",
+   "title": "Ultra-Processed Food Policy, Farm Income and Screwworm Fight in USDA Roundup",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3BiQVdSQlRyWnp0aTRQdEtWa1VwS0s5bXNOMk5Mc05TdldMZnZFRUJ3ZHFqN0Y3SllISWc4RDY4Z1NSZ0E1UFZLeC16NDNtYzc3WnRTN0RyRE5hN0N4UGlpZ0oxYVZ2MkVOUlJVM2huX1p6S3lwS1NxZHRBNW1EUndyWHZOdnNCUjNWbXJSQVBWc2hIeE1xMksyU3VqeFFoVjd2Qzk5d0k5dzF2dUhRTkROclZudnZQWEY0Tg?oc=5",
+   "source": "Iowa PBS",
+   "kind": "regulation",
+   "published": "2026-12-05",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA roundup covering ultra-processed food policy, farm income and screwworm.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "USDA"
+   ]
+  },
+  {
+   "id": "b0789467090de390",
+   "title": "ASA Responds to Proposed Ultra-Processed Foods Definition and Changes to School Meal Programs",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mUTB0ZEV4Uk81cFRDZllXMldCdkFHMDl5cklVWE84N0VweW5YazBXWnk0elp2X2RwSm9aT0dMLVpzX0JZWHMzS2pBTHNhdmdpdzhDczdvRmZiZUJ6ekhZ?oc=5",
+   "source": "Oklahoma Farm Report",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "American Soybean Association responds to the proposed ultra-processed food definition and school meal changes.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "American Soybean Association"
+   ]
+  },
+  {
+   "id": "4f1d139b972f0a70",
+   "title": "Farm groups push back on Trump administration’s definition of ‘ultra-processed food’",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHk5WWlGS2lTam5Ha3BSLVBIZE1rNDJUX3BfNXNoOG16X2VUQS14SlVFWHh4UTRvNWhsT2oxejZYVGl6enppVGRXVTlMUDJVanktZF9ZaFVTR18tY1FVbERPeWp3bUJjQXU5RmVvU1JPWE44OVJ0MThsaGQyaFZad3BHS0MwNXFwdTY4eUhad0dJT2NpYUprM0JvSXBUWUhsM1cyMG9HT0laUnlwYUdLLUtoU0EwYXZIbmc?oc=5",
+   "source": "Capital Press",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Farm groups push back on the administration's proposed ultra-processed food definition.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "67415f5edcdaad2f",
+   "title": "Farm Groups Question Ultra-Processed Food Definition as Schools Face Higher Meal Costs",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3lBQmR0Q044QXZVYlJCUDRlQnZySnFmRHYyQzRyYWFXRmVoMkdyVmlMV1pPdWpaanZtX3V4UEY1cU5ST2s0RllvT3U2eDFEWS0wSlU3Qlp3V1JqQnBCVDIwWVVQWEZnS2NGQ01LRno3TUZzeFRzNDJxRWdQQ0QybEV4VFpoZWFCSk1wLUpYQzQ1OFVoczJxRFY3aVJtYjhaRElXRTdCdjlqNklKYkMw?oc=5",
+   "source": "Ag Bull Trading",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Farm groups question the UPF definition as schools face higher meal costs.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "c3ef55342a19f453",
+   "title": "Academy Statement on the Proposed Research Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRDlMRnVaYmRXTnZIOXR6c0tROFNzS0ZCR1B3UEFZR1hvRXlVWEpoc2hvX2VwSXpCcXN5bUVINGdqYi1BdGlMMjdqSTJxdXZuNkFBNERsTDZ5R256UktPaVc3TGVuLWl1VkRpeVRSdDQ3NjZRVVBHeERka1JONHc3bFNXdS1lTjRnYzZNNFVoX3ViZWpRRmp0dzdvTGZhLWVCelJtal9RUmZ1R1B3RUZLalctaUk3NTg4Q3ZxbTlBMWlzRU9tcDhldzNsSHBkY28zUEFKS3pmRkFhcEZoSWZRakc5ZVM?oc=5",
+   "source": "GlobeNewswire",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Academy of Nutrition and Dietetics statement on the proposed research definition of ultra-processed foods.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "Academy of Nutrition and Dietetics"
+   ]
+  },
+  {
+   "id": "3c005564ef623487",
+   "title": "American Farm Bureau Federation Comments on Trump’s FDA Proposed Ultra-Processed Foods Definition, Says, “How We View Ultra-Processed Foods Should Be Grounded In Sound Science And Focused On Nutritional Value”",
+   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNejNDbS0zNlJMSDJLSlEtNEplN3RHaVBrUl9qU25iWXQzekhENTJKV2FfNF9DcjUwTVMyVXYtRkhVenRDTTJyTGZ3R2NCVU90WlFWV2lTRG1hTnozd1g0Y0gtX3NLdHVpMnEyYVhTWG5fRlVnbV9ydV9XVEsxQTNRVEZUc3h1di1Rdng4elE5SUVJR24tR0dBd1VmMm83WDJkREczV1k0RG1lTFJHdmVoUWFMUnJWVkhIVDZNTUpWbzJrQ0JoYklfUWFkNHpNSU10bk1Lb0VnRm9GajFLdU5OYXVZR0gtSXo0Ym5BWjhDS2ppQkMxcVJkbmpYYVROQVc2RktacmxvYUViWlhKU2JrZUVTbDJ4bFVHWF9MVk9PNTZWWDEzNmpITzQ4NWpoVXdSc0tKbFZ4ajF5clJpOGJNUDZfcGlScjFlemJpYlVkS0lILTU4ODhFY1B2WWZJSDNwSnVEdFU1T2Fpa3c1QXBHQVBMcVdZTnduZ3VsQ09BQVRHZjR6NXVfakF2X3M?oc=5",
+   "source": "Sierra Sun Times",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "American Farm Bureau Federation says UPF definition should rest on sound science and nutritional value.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": [
+    "American Farm Bureau Federation"
+   ]
+  },
+  {
+   "id": "83892b0af3a9fe4f",
+   "title": "Trump Administration Targets School Meals, Redefines Ultra-Processed Foods—What It Means for American Agriculture",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDZJbGJEVk1NaEN4QzNEcHRUd0NyRmRJWDE3WElTNmtFMHF6YzlrN2QtWGpIU3BrNmdmeFhLMUFFZXM5RVBtMDRrVVlZTzBvNjg1VF9rczczaU5ackdXQXlIclRpQUhpcEo3V1NQTWQxWmRHTDZJX3cycVVBODZKN21UVDdiWjZBSjlnTFVlckpaeXByUGRnMW1yODVQV0Jqd0ZIcUJSY3BOTzR4ZHBLWW5YSk1JckExdnNGYXl5MlhsVXdZNkVOMGhvYnBPMXBEWXZqYUZlcjJUVVd1aWc?oc=5",
+   "source": "www.wwbl.com",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-05",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "What the school meal changes and UPF redefinition mean for US agriculture.",
+   "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+   "image": "",
+   "entities": []
+  }
+ ]
+}

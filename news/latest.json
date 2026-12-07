@@ -1,6 +1,445 @@
 {
- "updated": "2026-11-30T13:22Z",
+ "updated": "2026-12-07T13:19Z",
  "periods": [
+  {
+   "id": "2026-W49",
+   "kind": "week",
+   "label": "Nov 30 – Dec 6, 2026",
+   "note": "",
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "first_day": "2026-11-30",
+   "last_day": "2026-12-06",
+   "days": 6,
+   "scanned": 615,
+   "headline": "US proposes UPF definition; EU cocoa traceability from Dec 30; Pecador cocoa-free bars; FDA: allulose is sugar",
+   "summary": [
+    "Cocoa-free and cocoa-saving options kept reaching North America: Pecador launched cocoa-free milk-chocolate-style bars from upcycled ingredients and RFINE launched KAFFIKA, a gluten-free cocoa extender from coffee grounds, both worth assessing as Belcolade partners or benchmarks while cocoa stays expensive.",
+    "Barry Callebaut is adding a chocolate plant in Indonesia and partnering with Mars to cut cocoa-farming emissions in Ecuador, raising competition in Asia-Pacific and the bar for Belcolade's low-carbon cocoa claims.",
+    "From December 30 EU buyers must prove cocoa comes from deforestation-free plots, so Belcolade should confirm plot-level geolocation data from every cocoa supplier now.",
+    "FDA now treats allulose as a sugar on labels and more than 100 brands face lawsuits over 'zero sugar' claims, so allulose-based cakes, fillings and chocolate and their claims need a review with customers.",
+    "Regulatory: USDA and HHS proposed the first federal definition of ultra-processed foods, which could cover much of the US bakery, patisserie and chocolate shelf, so Puratos North America should map which ingredients trigger it, join trade-group comments and plan label work against FDA's new 1 January 2030 compliance date."
+   ],
+   "summary_by": "claude",
+   "items": [
+    {
+     "id": "51a4eb09f4a5c3de",
+     "title": "Cocoa-Free Candy Bars: Pecador Recreates Milk Chocolate Using Upcycled Ingredients",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJMXFvbEdKWWlESkg4bTY5TExWNlFvYTR5Vkt4Smk2Z0hMcXg4bFpua3psc3hHb1lhZEE1cE5VQXUxRm50TW1vVjM2eERkUkhnRmhTNWZJQ19DWEN4Q1V1cm9fZUI4Q1E?oc=5",
+     "source": "Trend Hunter",
+     "kind": "news",
+     "published": "2026-12-06",
+     "day": "2026-12-06",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 4,
+      "Patisserie": 6,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "North America",
+     "summary": "Pecador has launched cocoa-free candy bars that recreate milk chocolate from upcycled ingredients.",
+     "why": "Cocoa-free chocolate start-up in North America: a partnership or competitive benchmark for Belcolade as cocoa prices stay high, with filling and coating uses in Patisserie.",
+     "image": "https://www.preparedfoods.com/ext/resources/2026/12/03/Pecador_NonCocoa_900.jpg?height=635&t=1796336169&width=1200",
+     "entities": [
+      "Pecador"
+     ],
+     "coverage": 3
+    },
+    {
+     "id": "a81d44ff8370966f",
+     "title": "EU buyers must prove cocoa plots are deforestation-free from December 30",
+     "url": "https://3news.com/business/agribusiness/eu-deforestation-rule-cocoa-december-30",
+     "source": "3News",
+     "kind": "news",
+     "published": "2026-12-05",
+     "day": "2026-12-05",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 1,
+      "Patisserie": 1,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Regulatory & Policy",
+     "region": "Europe",
+     "summary": "EU buyers must prove cocoa plots are deforestation-free from December 30 under the EU deforestation regulation.",
+     "why": "Belcolade's EU cocoa supply must have plot-level traceability in place by December 30; confirm supplier geolocation data now.",
+     "image": "https://media.3news.com/WhatsApp%20Image%202026-12-03%20at%2013.37.03-1200x630.jpg",
+     "entities": [
+      "European Union"
+     ],
+     "coverage": 1
+    },
+    {
+     "id": "895db4f6dbb37ac0",
+     "title": "Barry Callebaut adding chocolate facility in Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1I2QU1XZkNHeGRlTWV5RE9ua1FJQjNoSzV4UnZoQmNNSlFqWUxMcEtRU1RfZVBmanF5czNpdUFXbWNhSzJFSllLY0xKb0J5ZlJVMG5ZbV96MlJTVkFYYTk2TkxnYnd5RFI2ZTZlckxmMkRJZk9kOXhYYWpkTl80SmloVEdONGtrTHI3QnZPakFwalpQWHlnZ3I3WEcwam5KY0F2cw?oc=5",
+     "source": "Food Business News",
+     "kind": "news",
+     "published": "2026-11-30",
+     "day": "2026-11-30",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 1,
+      "Patisserie": 3,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Market & Competitors",
+     "region": "Asia-Pacific",
+     "summary": "Barry Callebaut is adding a chocolate manufacturing facility in Indonesia.",
+     "why": "A key Belcolade competitor is expanding capacity in Asia-Pacific, raising competitive pressure on Chocolate in that region.",
+     "image": "https://www.confectioneryproduction.com/wp-content/uploads/barryc1-1.jpg",
+     "entities": [
+      "Barry Callebaut"
+     ],
+     "coverage": 4
+    },
+    {
+     "id": "733674da7e054c3b",
+     "title": "Mars, Barry Callebaut partner to reduce greenhouse gas emissions from cocoa farming in Ecuador",
+     "url": "https://wrnjradio.com/mars-barry-callebaut-partner-to-reduce-greenhouse-gas-emissions-from-cocoa-farming-in-ecuador/",
+     "source": "WRNJ Radio",
+     "kind": "news",
+     "published": "2026-12-04",
+     "day": "2026-12-05",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 0,
+      "Patisserie": 0,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "Latin America",
+     "summary": "Mars and Barry Callebaut partner to cut greenhouse gas emissions from cocoa farming in Ecuador.",
+     "why": "Competitor sustainability move that raises the bar for Belcolade low-carbon cocoa claims.",
+     "image": "https://wrnjradio.com/wp-content/uploads/Screenshot-2026-12-04-101545.png",
+     "entities": [
+      "Mars",
+      "Barry Callebaut"
+     ],
+     "coverage": 3
+    },
+    {
+     "id": "9039c3f9068c49b9",
+     "title": "The role of dairy-derived ingredients and plant-based alternatives in chocolate technology: A review of rheology, microstructure, sustainability and shelf stability",
+     "url": "https://doi.org/10.1016/j.tifs.2026.106293",
+     "source": "Crossref",
+     "kind": "paper",
+     "published": "2027-02",
+     "day": "2026-12-06",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 0,
+      "Patisserie": 3,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "mid",
+     "category": "Cocoa & Chocolate",
+     "region": "Global / Unknown",
+     "summary": "Review of dairy ingredients versus plant-based alternatives in chocolate, covering rheology, microstructure, sustainability and shelf stability.",
+     "why": "A ready reference for Belcolade plant-based and dairy-free milk-chocolate development.",
+     "image": "",
+     "entities": [],
+     "coverage": 1
+    },
+    {
+     "id": "21d4ef45c7a0006a",
+     "title": "Instant polymorphic control in cocoa butter via atmospheric cold plasma: A new route to βV crystallization",
+     "url": "https://doi.org/10.1016/j.foodchem.2026.152437",
+     "source": "Crossref",
+     "kind": "paper",
+     "published": "2027-01",
+     "day": "2026-12-06",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 0,
+      "Patisserie": 2,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "mid",
+     "category": "Cocoa & Chocolate",
+     "region": "Global / Unknown",
+     "summary": "Atmospheric cold plasma treatment rapidly drives cocoa butter into the desired form V crystals.",
+     "why": "Could become a faster, energy-saving alternative to tempering for Belcolade chocolate and coatings.",
+     "image": "",
+     "entities": [],
+     "coverage": 1
+    },
+    {
+     "id": "7f6b7cf126a6fae9",
+     "title": "RFINE launches KAFFIKA, a gluten-free cocoa extender from brewed coffee grounds",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWDFWRnJaMXZjLThTUE9JUTJXd2NHQ0dXdFBLcHZ6WlQ2ZnRtS2p6Z1lBUW5Ec2RUbWF4ZGZrSXJwc181bDFPUnFoTThCbFVROVd0SjRpcHhPSFhaeV90aFNfSlU5ZHBhV3VKc3cwRjV4OXdCcmZ4cjBTOEcybGRESDNaQTZtNHphazdJRlgwQXh4SVA4WldvRXNQSVIyb3NZVFA4bC15amQzck9TNi0yZUFhNFpyUE5WaGw1OThZdG03MmZRRkZZRW1vRVF1NU9zLU80cnIwNXZPdzBlcFVEb0pZLTJVdjZTa3h0MWQxdVNmS3R1a1E?oc=5",
+     "source": "Comunicaffe International",
+     "kind": "news",
+     "published": "2026-11-30",
+     "day": "2026-11-30",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 2,
+      "Patisserie": 5,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "North America",
+     "summary": "RFINE has launched KAFFIKA, a gluten-free cocoa extender made from upcycled brewed coffee grounds.",
+     "why": "With cocoa costs high, KAFFIKA is a ready cocoa-extender to test (or a competitor to watch) for Chocolate compounds and Patisserie cocoa fillings.",
+     "image": "",
+     "entities": [
+      "RFINE"
+     ],
+     "coverage": 1
+    },
+    {
+     "id": "d99ff420ce12fe81",
+     "title": "Study flags serious mycotoxin risks in EU bakery products and cereals",
+     "url": "https://www.foodnavigator.com/Article/2026/12/02/serious-mycotoxin-alerts-rise-in-cereals-and-bakery-products/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+     "source": "foodnavigator-usa.com",
+     "kind": "news",
+     "published": "2026-12-02",
+     "day": "2026-12-03",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 7,
+      "Patisserie": 4,
+      "Chocolate": 1
+     },
+     "relevance": 7.0,
+     "horizon": "short",
+     "category": "Shelf-life & Food Safety",
+     "region": "Europe",
+     "summary": "Study counts 191 serious mycotoxin alerts in EU cereals and bakery products between 2020 and 2024.",
+     "why": "Persistent mycotoxin risk in cereals is a supply and safety issue for Bakery ingredients and a case for stronger raw-material testing.",
+     "image": "https://www.foodnavigator.com/resizer/v2/MX7FMZMXCBC7BNCZ5LF73WWF74.jpg?auth=22575614d387695c92211233955d70bce608b0ca353fafde6fcb6ffb40a5ef8c&smart=true&width=2120&height=1414",
+     "entities": [],
+     "coverage": 1
+    },
+    {
+     "id": "8aef502bbc9fd2a5",
+     "title": "Active Polystyrene Films with Hydroxytyrosol and Carvacrol for Extended Sponge Cake Preservation",
+     "url": "https://doi.org/10.3390/foods15234388",
+     "source": "OpenAlex",
+     "kind": "paper",
+     "published": "2026-12-04",
+     "day": "2026-12-06",
+     "unit": "Patisserie",
+     "scores": {
+      "Bakery": 5,
+      "Patisserie": 7,
+      "Chocolate": 0
+     },
+     "relevance": 7.0,
+     "horizon": "mid",
+     "category": "Shelf-life & Food Safety",
+     "region": "Europe",
+     "summary": "Active polystyrene films carrying hydroxytyrosol and carvacrol, combined with modified-atmosphere packaging, kept preservative-free sponge cake for 70 days.",
+     "why": "Shows a route to preservative-free cake shelf life that Patisserie customers could adopt alongside Puratos mould-inhibition solutions.",
+     "image": "",
+     "entities": [
+      "Universidad de Zaragoza",
+      "Université Laval",
+      "CITA Aragón"
+     ],
+     "coverage": 1
+    },
+    {
+     "id": "1747fb0217bc59ec",
+     "title": "Lactic Acid Bacteria for Food Biopreservation: A Comprehensive Review of Antimicrobial Mechanisms, Food-Matrix Interactions, and Microbial Adaptation",
+     "url": "https://doi.org/10.3390/applmicrobiol6120148",
+     "source": "OpenAlex",
+     "kind": "paper",
+     "published": "2026-12-04",
+     "day": "2026-12-06",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 7,
+      "Patisserie": 5,
+      "Chocolate": 1
+     },
+     "relevance": 7.0,
+     "horizon": "mid",
+     "category": "Shelf-life & Food Safety",
+     "region": "North America",
+     "summary": "Review of how lactic acid bacteria preserve foods, including antifungal compounds, bacteriocins and how they work in food matrices.",
+     "why": "Directly relevant to clean-label mould inhibition in sourdough-based bread preservation.",
+     "image": "",
+     "entities": [
+      "University of Pennsylvania"
+     ],
+     "coverage": 1
+    },
+    {
+     "id": "3bc6205d8ac0d6d7",
+     "title": "VALORIZATION OF COCOA POD HUSK IN FOOD SYSTEMS: A REVIEW ON APPLICATIONS, INTERACTIONS, AND SAFETY CONSIDERATION",
+     "url": "https://doi.org/10.56781/ijsrbp.2026.8.1.0032",
+     "source": "Crossref",
+     "kind": "paper",
+     "published": "2026-12-04",
+     "day": "2026-12-04",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 2,
+      "Patisserie": 2,
+      "Chocolate": 7
+     },
+     "relevance": 7.0,
+     "horizon": "mid",
+     "category": "Sustainability & Upcycling",
+     "region": "Global / Unknown",
+     "summary": "Review of cocoa pod husk as a food ingredient (fibre, pectin, polyphenols), covering applications, interactions and safety.",
+     "why": "Cocoa pod husk upcycling is a sustainability and fibre ingredient angle for Chocolate's sourcing programmes.",
+     "image": "",
+     "entities": [],
+     "coverage": 1
+    },
+    {
+     "id": "15401369a1c62725",
+     "title": "Effects of a Sourdough-Fermented Multi-Ingredient Functional Bread on Glycemic and Inflammatory Outcomes in Streptozotocin-Induced Diabetic Mice",
+     "url": "https://doi.org/10.3390/ijms272310909",
+     "source": "OpenAlex",
+     "kind": "paper",
+     "published": "2026-12-02",
+     "day": "2026-12-03",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 7,
+      "Patisserie": 0,
+      "Chocolate": 0
+     },
+     "relevance": 7.0,
+     "horizon": "mid",
+     "category": "Health & Nutrition",
+     "region": "Europe",
+     "summary": "Italian mouse study finds a commercial multi-ingredient sourdough bread (Primus) blunted blood-glucose spikes and inflammation versus yeast-leavened wholemeal bread in diabetic mice.",
+     "why": "Adds preclinical evidence for sourdough health claims, supporting Sapore sourdough positioning and functional bread concepts in Bakery.",
+     "image": "",
+     "entities": [
+      "University of Ferrara",
+      "University of Milan",
+      "University of Modena and Reggio Emilia",
+      "Primus"
+     ],
+     "coverage": 1
+    }
+   ],
+   "regulatory": [
+    {
+     "id": "b7b7ebcab403b875",
+     "title": "FDA Says Allulose Is a Sugar, Upending 'Zero Sugar' Labels",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3padUNKRlI1TEtoelZpWEtLVEIzeXR4Z19RUmtzTWhMTnd3dm9TZDhKQ0haNnBYSE5GdXlWVFlZUVEta3J0NWxGUkZjbDBnbnpZemJGbTFvTjNQS05sczhFamtxWG1lbVFnVkhySVFRdUlFRzJnUkdkXzdDZGJCLTA5TUZ6MWJSUnVTUF9ndEN0MDRMcm4yUG5xaw?oc=5",
+     "source": "Seoul Economic Daily",
+     "kind": "regulation",
+     "published": "2026-12-02",
+     "day": "2026-12-02",
+     "unit": "Patisserie",
+     "scores": {
+      "Bakery": 6,
+      "Patisserie": 9,
+      "Chocolate": 8
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "FDA says allulose counts as a sugar on labels, undermining many 'zero sugar' claims.",
+     "why": "Sugar-reduced cakes, fillings and chocolate that rely on allulose may lose 'zero sugar' claims in the US, so Patisserie and Chocolate should review allulose-based recipes and claims with customers.",
+     "image": "",
+     "entities": [
+      "FDA"
+     ],
+     "coverage": 11
+    },
+    {
+     "id": "7dedce7f3833010b",
+     "title": "US “ultra-processed” food definition sparks industry concerns over sweeteners and reformulation",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjlHdm1pR3EyMHExMkNOUnRDS2NHTUpiU1VNSEJ4aFVDRk9aanUyN2tzcUVaaVd5bVIzanBkZzdkZXhJX1I0bWlXUHRjb0oyNVR6TlBoTjY2TDgxSWRLOWpmS2lUYUdnVFlOYlk1V3VrQ0pLenFFb1ZRMEZ0VkpWalFucnBUR2VfYVlB?oc=5",
+     "source": "Food Ingredients First",
+     "kind": "regulation",
+     "published": "2026-12-04",
+     "day": "2026-12-04",
+     "unit": "Patisserie",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 9,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "mid",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "The US UPF definition is raising industry concerns over non-nutritive sweeteners and the reformulation it may trigger.",
+     "why": "Sugar-reduced Patisserie and Chocolate products that rely on sweeteners could be classed as ultra-processed; reassess sweetener-based reduction strategies.",
+     "image": "",
+     "entities": [],
+     "coverage": 1
+    },
+    {
+     "id": "60f3fae808920e6f",
+     "title": "USDA and HHS Propose First Federal Definition of Ultra-Processed Foods",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjJ6ZnV1TE5NRHJWWmJyNFBZTWdsa3BfS1JCQUc0Vk40Q1JicVY2TlBfWW03QkN0UWRJR3d6ZUNTZkNGcDBNMkNNQk1yLWNlUHNUY2FNR0JtZXZKbktCdkMybWlVSGxIaDNhT3A1OTJqZ2tXZVRMSWRpVjBlUFJOSmRSa0xTNGVILWtuNXY3ZkYyY0dsUlE1MzhSN2w4dEtrLU1iazNjcmdxTVVzbWpHQTlBYTgtSkhQVDlOMU9B?oc=5",
+     "source": "Global Agriculture",
+     "kind": "regulation",
+     "published": "2026-12-05",
+     "day": "2026-12-05",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 8,
+      "Chocolate": 7
+     },
+     "relevance": 8.0,
+     "horizon": "mid",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "USDA and HHS propose the first federal definition of ultra-processed foods.",
+     "why": "Affects US bakery, patisserie and chocolate customers whose products may fall inside the definition; Puratos North America should map its ingredients against it and join trade-group comments.",
+     "image": "",
+     "entities": [
+      "USDA",
+      "HHS"
+     ],
+     "coverage": 40
+    },
+    {
+     "id": "5fc8870934e7e170",
+     "title": "The Trump administration is set to issue the first federal definition of ultra-processed foods in the US,",
+     "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPUkdyTFhCNEI4b2pqampaOFk3VG9OY0xfQVlrNFJ6R3pHMjdSbjNOZERjZHI1R3V3MXlaWEVGZnUzY0ZuVHRsVXo1cjZ6MmRRcWh1QWt4UTBtQ0VJanNxRjFRb1JhMjRrbk5WVVBFOFg1Y3JOZGMzZGs1QTc3RG8tR2RmN3YydjI0RDRtU1NHU3NQTko1alRMNzBqTTFJSi1EdW5Od2sya3pWWHJpeEVoWVlycFZYRUhrVlhDbkJaMk94UnJfNzBKX1JEXy1SbzdIck9uUmtSaU9QQWQ1cWppMEtqOUFQdnhmQUNPTFB3R3FGSXA0eFdjal95QjA0SzhOS1lxZW9Kbk00Nk9MZlU3dWxmbmhrcndJYTB1SXVWQ1FsU3JOLUZQUE9JZU00X3FlVXlFb3R5eTlpcHJLLWc4WTJXVGpuXzB4TUU1RnFzc29IWDZQcWtXMUxFeEJqd3pQTW1Sc2tsVHByYkk2SVVraEJ5UVhDTlRLSTRhZkNMbUY5TzdtWEREdTROQdIBkANBVV95cUxPNXlXU21IN1RNZjdIZXhHVzZDcjU3eEx4TDYxbHE4aFBxS2VyZldxRUhlSnJXTTFHaTdLV0NYTUdZODE4TUlvdElXQ3RDT3F6UllHVWdFY0NicVBQRnMxMENvQzRtTjN3WFNOaU1sbDE0QVRrZkMteVdaaWQtUExvOVZoeTFybm5MN0g2QU96Y1BzRW5NMzBJR3JPcHFfMnY3UW9yTlhkQWpZWktlaWEzNnlxU292YzVYNlAzaWV0cC1SS3JiZEdrZ0EtcEZIcVhGTlFGa1NvblJmZ1g2cWxwRjdpcnE2Y3E3VUFndm00eThHVV9mRzIySS16NG5Rb1BCSWZaR25HNEdsbmYyMHZpZ2EwR3lydExmalJ5RG1WdXBtNHFPc2gtTVQ3YmdTQ2laVWdWYmF3cTQtaWVSMFRLZ3NmRW5fcHdNbDRiQ0ZSR3dSVUFIb1RwSWVjSnFxQXhxRXItOUlmdVJnUEYxTDdVZnlTbFhneThKYkxlakdMQXh0a1djWlk3dUMyb25OS0Ux?oc=5",
+     "source": "The Times of India",
+     "kind": "regulation",
+     "published": "2026-12-05",
+     "day": "2026-12-06",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 8,
+      "Chocolate": 7
+     },
+     "relevance": 8.0,
+     "horizon": "mid",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "The Trump administration is about to issue the first federal US definition of ultra-processed foods.",
+     "why": "A federal UPF definition could hit industrial bread, cakes and coatings that use emulsifiers and additives, so customers will want clean-label reformulation help from all three units.",
+     "image": "",
+     "entities": [
+      "HHS",
+      "USDA"
+     ],
+     "coverage": 11
+    }
+   ]
+  },
   {
    "id": "2026-W48",
    "kind": "week",
@@ -259,6 +698,32 @@
      "coverage": 2
     },
     {
+     "id": "00c5eb225be76ebf",
+     "title": "Protease Flour Improvement Systems Market To 2035: Automation-Enabled Dosing Supports 5–7% Annual Growth - News and Statistics",
+     "url": "https://www.indexbox.io/blog/protease-flour-improvement-systems-market-forecast-to-2035-driven-by-automation-enabled-dosing-in-industrial-baking/",
+     "source": "IndexBox",
+     "kind": "news",
+     "published": "2026-11-29",
+     "day": "2026-11-29",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 7,
+      "Patisserie": 2,
+      "Chocolate": 0
+     },
+     "relevance": 7.0,
+     "horizon": "short",
+     "category": "Fermentation & Enzymes",
+     "region": "Global / Unknown",
+     "summary": "Market report forecasting 5-7% annual growth in protease flour-improvement systems to 2035, driven by automated dosing.",
+     "why": "Bakery: confirms steady demand for protease-based improvers and automated dosing, relevant to S500-type improver positioning.",
+     "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-protease-flour-improvement-systems-market-analysis-forecast-size-trends-and-insights-1795965691.webp",
+     "entities": [
+      "IndexBox"
+     ],
+     "coverage": 1
+    },
+    {
      "id": "cdf433a80dc5a84e",
      "title": "Formulating with plant-based protein without sacrificing texture",
      "url": "https://www.bakingbusiness.com/articles/67290-formulating-with-plant-based-protein-without-sacrificing-texture",
@@ -308,32 +773,6 @@
      "entities": [
       "Cranfield University",
       "HyphaPro"
-     ],
-     "coverage": 1
-    },
-    {
-     "id": "7268e15a1349cf13",
-     "title": "European hunger for chocolate is killing West African rainforests",
-     "url": "https://www.theafricareport.com/437190/european-hunger-for-chocolate-is-killing-west-african-rainforests/",
-     "source": "The Africa Report",
-     "kind": "news",
-     "published": "2026-11-23",
-     "day": "2026-11-23",
-     "unit": "Chocolate",
-     "scores": {
-      "Bakery": 0,
-      "Patisserie": 0,
-      "Chocolate": 7
-     },
-     "relevance": 7.0,
-     "horizon": "short",
-     "category": "Cocoa & Chocolate",
-     "region": "Middle East & Africa",
-     "summary": "Report on how European chocolate demand is driving rainforest loss in West Africa.",
-     "why": "Adds pressure ahead of EU deforestation rules; Belcolade should be ready to evidence deforestation-free cocoa sourcing (Cacao-Trace).",
-     "image": "https://prod.cdn-medias.theafricareport.com/cdn-cgi/image/q=auto,f=auto,metadata=none,width=2560,height=1707,fit=cover/https://prod.cdn-medias.theafricareport.com/medias/2026/11/20/afp__20190213__1de14i__v4__highres__liberiaeconomycocoafoodfeature-scaled.jpg",
-     "entities": [
-      "The Africa Report"
      ],
      "coverage": 1
     }
@@ -1320,60 +1759,112 @@
    ]
   },
   {
-   "id": "2026-W45",
-   "kind": "week",
-   "label": "Nov 2 – 8, 2026",
+   "id": "2026-11",
+   "kind": "month",
+   "label": "November 2026",
    "note": "",
-   "start": "2026-11-02",
-   "end": "2026-11-08",
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-08",
-   "days": 7,
-   "scanned": 498,
-   "headline": "AB Enzymes anti-staling launch; cocoa replacers multiply; bird flu hits US egg supply",
+   "start": "2026-11-01",
+   "end": "2026-11-30",
+   "first_day": "2026-11-01",
+   "last_day": "2026-11-30",
+   "days": 30,
+   "scanned": 1981,
+   "headline": "November: cocoa alternatives go mainstream, cocoa may jump 60%, AB Enzymes anti-staling, FDA targets self-GRAS",
    "summary": [
-    "AB Enzymes launched Veron MaxiFresh, an amylase anti-staling enzyme, and other extended-freshness enzymes were promoted too, a direct competitor move against Puratos freshness improvers; get the specs and benchmark them.",
-    "A California bird flu outbreak hit 1.3 million laying hens before the holiday baking rush, so push egg-replacement solutions to US cake and sweet-goods customers now.",
-    "Cocoa-saving options are multiplying, with Planet A Foods' cocoa powder replacer, RFINE's coffee-based KAFFIKA extender and pladis's accelerator call for cocoa alternatives, while Barry Callebaut reported sales down 15% and launched a fermentation platform; all are partner or competitor signals for Belcolade.",
-    "Clean-label mould inhibition was a recurring theme, and a Brazilian study found kefir-whey and sourdough extended bread mould-free life by 40-70% over yeast bread, supporting Puratos sourdough shelf-life claims.",
-    "Regulatory: FDA approved three more natural colour additives and WHO proposed an ultra-processed food profiling model, both pushing customers toward reformulation Puratos can support."
+    "Cocoa alternatives moved toward the mainstream: Planet A Foods and RFINE launched cocoa powder replacers, Cargill brought its Coconera cocoa butter alternative to Europe, Granarolo put Foreverland's carob-based chocolate in Yomo kefir and Mush& listed a fungal-fermented chocolate, while Vontobel warned cocoa could rise about 60% to $8,000/t within six months.",
+    "Barry Callebaut was the most active competitor, launching its Flavourcode flavour platform, publishing nine chocolate trends for 2027 and expanding in India and with a $150M plant in Indonesia, even as its sales fell 15%.",
+    "AB Enzymes launched a sugar-tolerant anti-staling enzyme for sweet bakery goods, a direct challenge to Puratos softness ranges that should be benchmarked, while Roquette and Palsgaard pushed gluten-free and emulsifier ingredients toward North American bakers.",
+    "Sugar reduction attracted capital, with Amyris buying sweet-protein start-up Oobli and Zya raising a $15M Series A for drop-in sugar reduction, both partnership targets for Patisserie and Belcolade.",
+    "Regulatory: FDA proposed mandatory notification of self-GRAS determinations, New York's governor vetoed bans on potassium bromate, Red No. 3 and secret GRAS additives, and a federal ultra-processed food definition that could cover most packaged bread drew near, so Puratos should inventory self-GRAS ingredients and keep bromate-free and clean-label offers ready."
    ],
    "summary_by": "claude",
    "items": [
     {
-     "id": "cf4d35123ae923d0",
-     "title": "AB Enzymes launches freshness solution for baking",
-     "url": "https://www.snackandbakery.com/articles/116607-ab-enzymes-launches-freshness-solution-for-baking",
-     "source": "Snack Food & Wholesale Bakery",
+     "id": "2bb4579fab0cad34",
+     "title": "Barry Callebaut unveils nine chocolate trends shaping confectionery innovation in 2027 and beyond",
+     "url": "https://www.comunicaffe.com/barry-callebaut-unveils-nine-chocolate-trends-shaping-confectionery-innovation-in-2027-and-beyond/",
+     "source": "Comunicaffe International",
      "kind": "news",
-     "published": "2026-11-05",
-     "day": "2026-11-06",
+     "published": "2026-11-11",
+     "day": "2026-11-12",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 2,
+      "Patisserie": 6,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Market & Competitors",
+     "region": "Europe",
+     "summary": "Barry Callebaut has published nine chocolate trends it sees shaping confectionery innovation in 2027 and beyond.",
+     "why": "Chocolate: the leading competitor's trend agenda signals where Callebaut will push launches; compare with Taste Tomorrow insights to position Belcolade and patisserie offers.",
+     "image": "https://www.comunicaffe.com/wp-content/uploads/2018/11/barrycallebaut595x335_2-e1658477640851.jpg",
+     "entities": [
+      "Barry Callebaut"
+     ],
+     "coverage": 17
+    },
+    {
+     "id": "093da649bf67027b",
+     "title": "AB Enzymes targets bakery shelf life with new sugar-tolerant enzyme",
+     "url": "https://www.foodingredientsfirst.com/news/ab-enzymes-maxifresh-bakery-enzyme",
+     "source": "Food Ingredients First",
+     "kind": "news",
+     "published": "2026-11-12",
+     "day": "2026-11-12",
      "unit": "Bakery",
      "scores": {
       "Bakery": 9,
-      "Patisserie": 4,
+      "Patisserie": 6,
       "Chocolate": 0
      },
      "relevance": 9.0,
      "horizon": "short",
      "category": "Fermentation & Enzymes",
-     "region": "North America",
-     "summary": "AB Enzymes has launched a new enzyme-based freshness solution for baked goods.",
-     "why": "A direct competitor move in anti-staling enzymes against Puratos's improvers and freshness range; get the spec and benchmark it (Bakery).",
-     "image": "https://www.snackandbakery.com/ext/resources/2026/11/05/ab-enzymes-veron-maxifresh.jpg?height=635&t=1793914779&width=1200",
+     "region": "Europe",
+     "summary": "AB Enzymes has launched a sugar-tolerant enzyme aimed at extending the shelf life (anti-staling) of sweet bakery goods.",
+     "why": "Bakery: direct competitor launch in anti-staling enzymes for high-sugar doughs (brioche, sweet buns), the core of S500/softness ranges; benchmark it and check Puratos's sugar-tolerant enzyme claims.",
+     "image": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/jpg/639300747783772303buns_slider_image.jpg",
      "entities": [
       "AB Enzymes"
      ],
-     "coverage": 2
+     "coverage": 5
     },
     {
-     "id": "8dacd65de24683ef",
-     "title": "Barry Callebaut full-year results show sales down 15% amid key tests",
-     "url": "https://www.confectioneryproduction.com/news/60135/barry-callebaut-full-year-results-show-sales-down-15-amid-key-tests/",
-     "source": "Confectionery Production",
+     "id": "38bee7f1083dd6c9",
+     "title": "Barry Callebaut launches Flavourcode, opening a new chapter in chocolate flavor innovation",
+     "url": "https://www.foodtechbiz.com/business-updates/barry-callebaut-launches-flavourcode-opening-a-new-chapter-in-chocolate-flavor-innovation",
+     "source": "FoodTechBiz",
      "kind": "news",
-     "published": "2026-11-05",
-     "day": "2026-11-06",
+     "published": "2026-11-09",
+     "day": "2026-11-10",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 1,
+      "Patisserie": 4,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "Europe",
+     "summary": "Barry Callebaut launched Flavourcode, presented as a new platform for chocolate flavour innovation.",
+     "why": "A competitor move in chocolate flavour design; Belcolade should assess how Flavourcode positions against its own cocoa fermentation and flavour offers.",
+     "image": "https://media.assettype.com/foodtechbiz%2F2026-11-09%2Fu6o5aohc%2FBarry-Callebaut-launches-Flavourcode%E2%84%A2-opening-a-new-chapter-in-chocolate-flavor-innovation-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+     "entities": [
+      "Barry Callebaut"
+     ],
+     "coverage": 4
+    },
+    {
+     "id": "110c844e9af4eb32",
+     "title": "South Korea’s Mush& lists cocoa-free chocolate made with fungal fermentation",
+     "url": "https://www.proteinproductiontechnology.com/post/mushand-mycelium-cocoa-free-chocolate-concept",
+     "source": "Protein Production Technology International",
+     "kind": "news",
+     "published": "2026-11-26",
+     "day": "2026-11-26",
      "unit": "Chocolate",
      "scores": {
       "Bakery": 1,
@@ -1382,13 +1873,119 @@
      },
      "relevance": 9.0,
      "horizon": "short",
-     "category": "Market & Competitors",
-     "region": "Europe",
-     "summary": "Barry Callebaut's full-year results show sales down 15% as cocoa prices and volumes test the business.",
-     "why": "The largest chocolate competitor is under pressure, which could open customer and pricing opportunities for Belcolade (Chocolate).",
-     "image": "https://www.confectioneryproduction.com/wp-content/uploads/barrycallebaut2-1.jpg",
+     "category": "Cocoa & Chocolate",
+     "region": "Asia-Pacific",
+     "summary": "South Korean start-up Mush& has listed a cocoa-free chocolate made by fungal (mycelium) fermentation.",
+     "why": "Commercial-stage cocoa alternative from fermentation: a partnership or benchmarking target for Belcolade as cocoa prices and supply stay volatile.",
+     "image": "https://cdn.prod.website-files.com/65362b3955429237913f74cf/6b0826246087d646952b1ae1_6b08260ac66f831be05f7190_mushand-cocoa-free-chocolate.jpeg",
      "entities": [
-      "Barry Callebaut"
+      "Mush&"
+     ],
+     "coverage": 3
+    },
+    {
+     "id": "91db407bf291986e",
+     "title": "Fi Europe 2026 live: Cargill brings Coconera cocoa butter alternative to Europe",
+     "url": "https://www.foodingredientsfirst.com/video/fi-europe-2026-live-cargill-brings-coconera-cocoa-butter-alternative-to-europe.html",
+     "source": "Food Ingredients First",
+     "kind": "news",
+     "published": "2026-11-18",
+     "day": "2026-11-18",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 1,
+      "Patisserie": 5,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "Europe",
+     "summary": "At Fi Europe 2026, Cargill brought its Coconera cocoa butter alternative to the European market.",
+     "why": "A major supplier's cocoa butter alternative arriving in Europe is a direct competitive move against Belcolade compounds and coatings as cocoa costs stay high.",
+     "image": "https://resource-cns.cnsmedia.com/fif/videoimg/2a5427aa-8b65-486f-a4b5-8e4a41d2e29bvideoimages.webp",
+     "entities": [
+      "Cargill"
+     ],
+     "coverage": 3
+    },
+    {
+     "id": "7ffebf7693a3e5d8",
+     "title": "Atlantic Canada’s RFINE Launches KAFFIKA®, a Gluten-Free Cocoa Extender from Brewed Coffee Grounds That Replaces up to 60% of Cocoa Powder",
+     "url": "https://greatreporter.com/2026/11/04/atlantic-canadas-rfine-launches-kaffika-a-gluten-free-cocoa-extender-from-brewed/",
+     "source": "greatreporter",
+     "kind": "news",
+     "published": "2026-11-04",
+     "day": "2026-11-04",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 4,
+      "Patisserie": 6,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "North America",
+     "summary": "Atlantic Canada start-up RFINE launched KAFFIKA, a gluten-free cocoa extender made from upcycled brewed coffee grounds that it says replaces up to 60% of cocoa powder.",
+     "why": "A North American upcycled cocoa-extender start-up is a direct competitor or partnership target for Belcolade cocoa-saving solutions; consider testing it in chocolate fillings and cakes.",
+     "image": "https://greatreporter.com/media/_v/1440/2026/11/media-5614c772.jpg.webp",
+     "entities": [
+      "RFINE"
+     ],
+     "coverage": 3
+    },
+    {
+     "id": "dd96b2be13dc0344",
+     "title": "Italy's Granarolo Brings Foreverland's Cocoa-Free Chocolate to Yomo Kefir",
+     "url": "https://www.greenqueen.com.hk/granarolo-foreverland-cocoa-free-chocolate-yomo-kefir-italy/",
+     "source": "Green Queen Media",
+     "kind": "news",
+     "published": "2026-11-19",
+     "day": "2026-11-19",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 1,
+      "Patisserie": 3,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "Europe",
+     "summary": "Italian dairy cooperative Granarolo is using Foreverland's carob-based cocoa-free chocolate in its Yomo kefir range.",
+     "why": "Another major food brand adopting cocoa-free chocolate shows the category is moving mainstream; Belcolade should track Foreverland as a partner or competitor in cocoa alternatives.",
+     "image": "https://www.greenqueen.com.hk/wp-content/uploads/2026/11/granarolo-foreverland-cocoa-free-chocolate-yomo-kefir-italy-1.png",
+     "entities": [
+      "Granarolo",
+      "Foreverland"
+     ],
+     "coverage": 2
+    },
+    {
+     "id": "dbfc57b206c8df1e",
+     "title": "Italian Dairy Giant Granarolo Embraces Foreverland’s Cocoa-Free Chocolate in Kefir Range",
+     "url": "https://www.greenqueen.com.hk/granarolo-foreverland-cocoa-free-chocolate-yomo-kefir-italy/",
+     "source": "greenqueen.com.hk",
+     "kind": "news",
+     "published": "2026-11-19",
+     "day": "2026-11-19",
+     "unit": "Chocolate",
+     "scores": {
+      "Bakery": 1,
+      "Patisserie": 3,
+      "Chocolate": 9
+     },
+     "relevance": 9.0,
+     "horizon": "short",
+     "category": "Cocoa & Chocolate",
+     "region": "Europe",
+     "summary": "Puglia-based start-up Foreverland has signed a partnership with Granarolo, Italy's leading dairy cooperative, to supply carob-based cocoa-free chocolate for Yomo kefir.",
+     "why": "Foreverland is scaling through big-brand partnerships, making it a cocoa-alternative partner, licensing or competitive watch target for Belcolade amid high cocoa prices.",
+     "image": "https://www.greenqueen.com.hk/wp-content/uploads/2026/11/granarolo-foreverland-cocoa-free-chocolate-yomo-kefir-italy-1.png",
+     "entities": [
+      "Foreverland",
+      "Granarolo"
      ],
      "coverage": 2
     },
@@ -1419,13 +2016,13 @@
      "coverage": 2
     },
     {
-     "id": "1d2bc7c6d23e510c",
-     "title": "Barry Callebaut launches cocoa fermentation platform for consistent chocolate flavors",
-     "url": "https://www.proteinproductiontechnology.com/post/barry-callebaut-launches-cocoa-fermentation-platform-for-consistent-chocolate-flavors",
-     "source": "Protein Production Technology International",
+     "id": "60aa63199eab9c68",
+     "title": "Cocoa prices could surge by over 50% in six months",
+     "url": "https://www.foodnavigator.com/Article/2026/11/23/cocoa-prices-could-surge-by-over-50-in-six-months-as-supply-risks-mount/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+     "source": "foodnavigator-usa.com",
      "kind": "news",
-     "published": "2026-11-02",
-     "day": "2026-11-03",
+     "published": "2026-11-23",
+     "day": "2026-11-23",
      "unit": "Chocolate",
      "scores": {
       "Bakery": 1,
@@ -1435,38 +2032,12 @@
      "relevance": 9.0,
      "horizon": "short",
      "category": "Cocoa & Chocolate",
-     "region": "Europe",
-     "summary": "Barry Callebaut has launched a cocoa fermentation platform (Flavourcode) designed to deliver consistent chocolate flavours.",
-     "why": "A direct competitor move in controlled cocoa fermentation, the area Belcolade is working on; assess the gap and accelerate Belcolade's own fermentation-flavour offer.",
-     "image": "https://cdn.prod.website-files.com/65362b3955429237913f74cf/6ae888e4ce7cb48bf18fca05_barry-callebaut-flavourcode-cocoa-fermentation-chocolate.jpg",
+     "region": "Global / Unknown",
+     "summary": "Vontobel forecasts cocoa prices could rise about 60% to $8,000/t within six months, renewing pressure on chocolate makers' pricing and supply.",
+     "why": "A renewed cocoa spike would hit Belcolade margins and lift customer demand for compound coatings, cocoa-reduced fillings and cocoa alternatives; review hedging and pricing now.",
+     "image": "https://www.foodnavigator.com/resizer/v2/4IM7UZZSKNHYVCCYK7F5UFNURI.jpg?auth=6f6928044ca8c13528c36bd45c3c64dc24b5c3d230c282bc17a32371b05a3bbd&smart=true&width=2120&height=1414",
      "entities": [
-      "Barry Callebaut"
-     ],
-     "coverage": 2
-    },
-    {
-     "id": "7ffebf7693a3e5d8",
-     "title": "Atlantic Canada’s RFINE Launches KAFFIKA®, a Gluten-Free Cocoa Extender from Brewed Coffee Grounds That Replaces up to 60% of Cocoa Powder",
-     "url": "https://greatreporter.com/2026/11/04/atlantic-canadas-rfine-launches-kaffika-a-gluten-free-cocoa-extender-from-brewed/",
-     "source": "greatreporter",
-     "kind": "news",
-     "published": "2026-11-04",
-     "day": "2026-11-04",
-     "unit": "Chocolate",
-     "scores": {
-      "Bakery": 4,
-      "Patisserie": 6,
-      "Chocolate": 9
-     },
-     "relevance": 9.0,
-     "horizon": "short",
-     "category": "Cocoa & Chocolate",
-     "region": "North America",
-     "summary": "Atlantic Canada start-up RFINE launched KAFFIKA, a gluten-free cocoa extender made from upcycled brewed coffee grounds that it says replaces up to 60% of cocoa powder.",
-     "why": "A North American upcycled cocoa-extender start-up is a direct competitor or partnership target for Belcolade cocoa-saving solutions; consider testing it in chocolate fillings and cakes.",
-     "image": "https://greatreporter.com/media/_v/1440/2026/11/media-5614c772.jpg.webp",
-     "entities": [
-      "RFINE"
+      "Vontobel"
      ],
      "coverage": 1
     },
@@ -1517,6 +2088,85 @@
      "image": "https://www.bakingbusiness.com/ext/resources/2026/11/03/1103-AdobeStock.webp?t=1793715469",
      "entities": [],
      "coverage": 1
+    },
+    {
+     "id": "a9c89c93a1d32bda",
+     "title": "Puratos invests millions in new Romanian ingredient facility",
+     "url": "https://commercialbaking.com/puratos-invests-millions-in-new-romanian-ingredient-facility/",
+     "source": "Commercial Baking",
+     "kind": "news",
+     "published": "2026-11-20",
+     "day": "2026-11-21",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 7,
+      "Chocolate": 6
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Market & Competitors",
+     "region": "Europe",
+     "summary": "Puratos is investing millions in a new ingredient facility in Romania.",
+     "why": "Puratos's own capacity expansion in Eastern Europe; useful context for the newsletter rather than an external opportunity.",
+     "image": "https://commercialbaking.com/wp-content/uploads/2026/11/102026-Puratos.jpg",
+     "entities": [
+      "Puratos"
+     ],
+     "coverage": 5
+    },
+    {
+     "id": "61cb2e50c413714c",
+     "title": "Amyris: Acquisition Of Oobli To Expand Sweet Protein Technology And Precision Fermentation Capabilities",
+     "url": "https://pulse2.com/amyris-acquisition-of-oobli-to-expand-sweet-protein-technology-and-precision-fermentation-capabilities/",
+     "source": "Pulse 2.0",
+     "kind": "news",
+     "published": "2026-11-14",
+     "day": "2026-11-14",
+     "unit": "Patisserie",
+     "scores": {
+      "Bakery": 5,
+      "Patisserie": 8,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Sugar/Fat/Salt Reduction",
+     "region": "North America",
+     "summary": "Amyris is acquiring Oobli, a US start-up making sweet proteins by precision fermentation for sugar reduction.",
+     "why": "Consolidation in precision-fermented sweet proteins gives Patisserie and Chocolate a scaled supplier to evaluate for sugar-reduced fillings and chocolate; watch supply terms after the deal.",
+     "image": "https://cdn.pulse2.com/cdn/2026/11/Amyris-Logo.jpeg",
+     "entities": [
+      "Amyris",
+      "Oobli"
+     ],
+     "coverage": 5
+    },
+    {
+     "id": "ac495a0910c37875",
+     "title": "Exclusive: Zya raises $15m Series A to rethink sugar reduction, no reformulation required",
+     "url": "https://agfundernews.com/exclusive-zya-raises-15-5m-to-rethink-sugar-reduction-no-reformulation-required",
+     "source": "agfundernews.com",
+     "kind": "news",
+     "published": "2026-11-16",
+     "day": "2026-11-16",
+     "unit": "Patisserie",
+     "scores": {
+      "Bakery": 6,
+      "Patisserie": 8,
+      "Chocolate": 8
+     },
+     "relevance": 8.0,
+     "horizon": "mid",
+     "category": "Sugar/Fat/Salt Reduction",
+     "region": "North America",
+     "summary": "Zya raised a $15M Series A for a sugar-reduction technology that converts sugar into fibre after eating, without reformulation; it has feasibility projects with multinationals heading to co-development.",
+     "why": "A drop-in sugar-reduction approach for sweet goods, fillings and chocolate makes Zya a strong partnership target for Patisserie and Belcolade.",
+     "image": "https://agfundernews.com/wp-content/uploads/2026/11/Zya-founders-2-Image-credit-Zya-e1794680368725-1024x541.png",
+     "entities": [
+      "Zya"
+     ],
+     "coverage": 2
     },
     {
      "id": "a8252b19afeb2d9f",
@@ -1571,177 +2221,182 @@
      "coverage": 2
     },
     {
-     "id": "cdc0000056efef2e",
-     "title": "Your next chocolate bar might not contain a single cocoa bean",
-     "url": "https://www.dagens.com/food/your-next-chocolate-bar-might-not-contain-a-single-cocoa-bean",
-     "source": "Dagens.com",
-     "kind": "news",
-     "published": "2026-11-07",
-     "day": "2026-11-07",
-     "unit": "Chocolate",
-     "scores": {
-      "Bakery": 1,
-      "Patisserie": 5,
-      "Chocolate": 8
-     },
-     "relevance": 8.0,
-     "horizon": "mid",
-     "category": "Cocoa & Chocolate",
-     "region": "Global / Unknown",
-     "summary": "Consumer news piece on the rise of chocolate made without cocoa beans, reflecting growing cocoa-free alternatives.",
-     "why": "Cocoa-free chocolate is a direct competitive and partnership topic for Belcolade as cocoa prices stay volatile; keep mapping the start-ups behind it.",
-     "image": "https://media.mgdk.dk/wp-content/uploads/sites/2/2025/08/shutterstock_2453558413.webp",
-     "entities": [],
-     "coverage": 1
-    },
-    {
-     "id": "70a675269be0e769",
-     "title": "Choosing clean label mold inhibitors without sacrificing shelf life",
-     "url": "https://www.bakingbusiness.com/articles/67193-choosing-clean-label-mold-inhibitors-without-sacrificing-shelf-life",
+     "id": "3c56a9ae2faac47e",
+     "title": "Pepperidge Farm introduces sourdough cookies",
+     "url": "https://www.bakingbusiness.com/articles/67165-pepperidge-farm-introduces-sourdough-cookies",
      "source": "bakingbusiness.com",
      "kind": "news",
-     "published": "2026-11-05",
-     "day": "2026-11-05",
+     "published": "2026-11-02",
+     "day": "2026-11-02",
      "unit": "Bakery",
      "scores": {
       "Bakery": 8,
-      "Patisserie": 5,
-      "Chocolate": 0
-     },
-     "relevance": 8.0,
-     "horizon": "short",
-     "category": "Shelf-life & Food Safety",
-     "region": "North America",
-     "summary": "Article on how bakers choose clean-label, natural mould inhibitors without losing shelf life.",
-     "why": "Clean-label mould inhibition is a core Puratos bakery solution area; use it to position Puratos fermentation-based preservation with US bakers.",
-     "image": "https://www.bakingbusiness.com/ext/resources/2026/11/04/1105-AdobeStock.webp?t=1793854898",
-     "entities": [],
-     "coverage": 1
-    },
-    {
-     "id": "b148d5f470473e25",
-     "title": "Palsgaard launches powder emulsifier to improve cake quality ...",
-     "url": "https://millingmea.com/palsgaard-launches-powder-emulsifier-to-improve-cake-quality/",
-     "source": "Milling Middle East & Africa",
-     "kind": "news",
-     "published": "2026-11-04",
-     "day": "2026-11-04",
-     "unit": "Patisserie",
-     "scores": {
-      "Bakery": 5,
-      "Patisserie": 8,
+      "Patisserie": 4,
       "Chocolate": 0
      },
      "relevance": 8.0,
      "horizon": "short",
      "category": "Market & Competitors",
-     "region": "Europe",
-     "summary": "Palsgaard launched a powder emulsifier to improve cake quality.",
-     "why": "A competitor move in cake emulsifiers; benchmark against Puratos cake improvers and mixes.",
-     "image": "https://millingmea.com/wp-content/uploads/2026/11/Palsgaard.jpg",
+     "region": "North America",
+     "summary": "Pepperidge Farm (Campbell's) has launched sourdough cookies, combining sourdough with bakery-inspired flavours.",
+     "why": "Sourdough moving into sweet biscuits is a product idea for Sapore sourdough in cookies and sweet goods for US industrial customers.",
+     "image": "https://www.bakingbusiness.com/ext/resources/2026/10/29/102926_Pepperidge-2.webp?t=1793634647",
      "entities": [
-      "Palsgaard"
+      "Pepperidge Farm",
+      "Campbell's"
      ],
-     "coverage": 1
+     "coverage": 2
     }
    ],
    "regulatory": [
     {
-     "id": "c43fa9bb182f6b9d",
-     "title": "FDA approves, expands 3 natural color additives after RFK Jr.'s plan to remove artificial food dyes",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjdKNkJZUGdwRWFTWFk5MjlZTXFKNk1mTUluOXQ2aGJpb2w4cEMycmxnY0RfSnF4NlZ3UWM2VkY4Rk5aVS1ncjNTS19CektCeklCOG9OenVpSU5HOGtVekQ2MVM0dzJ6OXZPeG1nMXltdHpmZm02U3dRWjhfa3JOcHZFVkFkcFJZVVdBUUhjQ2tJTnpnaUptb21MSXkwNUXSAaQBQVVfeXFMTmwxak1ONUdHSnJqcjhJb29TbkRseHZ1T2RXeTdndHJEYWpkT2xBdXJNUTZ2RlhGTGltcEEySTltdUpmV0pJUVBhRF8zazJoTmRyZDBIeC12VjhPXzBYTnVoTDJGVkdrQ1JBZ3ozbjNnZGRhNERjNFFtT3hzajVFT3dlZnFzMEx5QXB1Uy1RMGJYdFRkdVZ6SVE3OTBpUzVqNkhsTnc?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
+     "id": "27c94591deba949b",
+     "title": "FDA Proposes Requiring Mandatory Notifications for Self-GRAS Determinations",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVo3Y2QydVBwbS1JNzRBQnh0UEV2Yzh0Q0c3TFNUY195aDV3R1Q5aHhlTTZvZGdDZTE0Z1hzUzZxTUlIZXRqNkFOcDNiaXpwOEFuNlUzanpwZzllTzBLckVaMFlZVm9KOHl4ZnRSQk1VdUlKanduVUIzbWhjNGx6Q1NJdjdMWXE5bHliRDlPZHd6SGl5N3k1Skl4cEV6N1hlV2paWUlJSlZRU0NiY2hNQ3A0cE5uYi12eFE?oc=5",
+     "source": "Food Safety Magazine",
      "kind": "regulation",
-     "published": "2026-11-03",
-     "day": "2026-11-05",
-     "unit": "Patisserie",
+     "published": "2026-11-19",
+     "day": "2026-11-19",
+     "unit": "Bakery",
      "scores": {
-      "Bakery": 5,
-      "Patisserie": 7,
-      "Chocolate": 6
+      "Bakery": 8,
+      "Patisserie": 8,
+      "Chocolate": 7
      },
-     "relevance": 7.0,
-     "horizon": "short",
+     "relevance": 8.0,
+     "horizon": "mid",
      "category": "Regulatory & Policy",
      "region": "North America",
-     "summary": "FDA approved or expanded three natural colour additives as the administration pushes to remove artificial food dyes.",
-     "why": "More approved natural colours ease the switch away from synthetic dyes in glazes, fillings, decorations and coloured chocolate; update Puratos and Belcolade colour options for US customers.",
+     "summary": "FDA has proposed requiring mandatory notification of self-affirmed GRAS determinations for food ingredients.",
+     "why": "Ending silent self-GRAS would affect ingredient suppliers like Puratos and its customers across all units; inventory self-GRAS ingredients and prepare notifications or comments.",
      "image": "",
      "entities": [
       "FDA"
      ],
-     "coverage": 2
+     "coverage": 18
     },
     {
-     "id": "7b28eb44e66a27fc",
-     "title": "WHO Proposes Food Profiling Model to Inform Regulation of Ultra-Processed Foods",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGFaTC14STNCRVFlQmluQy1iNEF6ZHpTVEh5UHFKQTQ5eG8xbmJNRnJqQjBMXzdUQ2lacFZGdHY5YzhscE1oN3otOTFqVThhcUVSUG01bFhnRWdOa2NEOU5DSF9pWjRwem5nVjNPRjhqbmlyWm1vaWV4cjNVeGw0WXplbG93dl9HQW1fcV94VndzbkxnS203UU85QWxybkxOSnotbXRLNDVoVnFhTXVVZ2QyVlpWMUVsNW1MMmZmTQ?oc=5",
-     "source": "Food Safety Magazine",
+     "id": "c38de22752dbffd7",
+     "title": "New York Governor Vetoes Ban on Red No. 3, Potassium Bromate and Secret GRAS Additives",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdnVEckZudFVpVExsS1FrVnlaTENpWkhSNVpHLUtEVXFxbEQ1NjdIUUFCR2p2Qldhdk1VXzVYVjVyX3pGWS1SVVVsWk5rc1NnVkRpSkVNd3RTLVl0dlotVXNrY3hZRi1RNFBQczgtbnVIVXdqQlN2dWllUVNzM0tlaHMxUXJUTXVvZjlpYUdhempWc2EzdkprN3JXS2FXbHBtWGVDMU5CeDJacDAxX0NONFZtQzBjN0FDc1UxUUwteUVfMjVnMDNxWFpuY0MzTDVIc2drN1RnZnJSQ3Fk?oc=5",
+     "source": "Global Agriculture",
      "kind": "regulation",
-     "published": "2026-11-05",
-     "day": "2026-11-05",
+     "published": "2026-11-24",
+     "day": "2026-11-24",
      "unit": "Bakery",
      "scores": {
-      "Bakery": 7,
+      "Bakery": 8,
       "Patisserie": 7,
-      "Chocolate": 7
+      "Chocolate": 3
      },
-     "relevance": 7.0,
-     "horizon": "mid",
-     "category": "Regulatory & Policy",
-     "region": "Global / Unknown",
-     "summary": "WHO proposes a nutrient-profiling model to guide how countries regulate ultra-processed foods.",
-     "why": "A WHO UPF profiling model could underpin labels, taxes and marketing limits on bread, cakes and chocolate worldwide; track the draft and prepare reformulation support for customers.",
-     "image": "",
-     "entities": [
-      "WHO"
-     ],
-     "coverage": 1
-    },
-    {
-     "id": "597a02c04dfdd06a",
-     "title": "Salt Substitutes Can Soon Replace Sodium in Everyday Foods—and Help Lower Blood Pressure",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0pZdVprQXIxQ1gzaDdFd1ZZMXV5V1lCVnVkZGxEak9RWlFCQUxZQ0JTRUZTZ0hHcmIwcnF2QjRqcEduWXVySGNXOU5ONVpCN05Iei1nNGRJLTVmaGpaQzc1S19lSTBtSEtXQ0dYVXFxcGFXZkNWTG1FOUdGaXVHWmNWaw?oc=5",
-     "source": "Verywell Health",
-     "kind": "regulation",
-     "published": "2026-11-06",
-     "day": "2026-11-07",
-     "unit": "Bakery",
-     "scores": {
-      "Bakery": 6,
-      "Patisserie": 2,
-      "Chocolate": 0
-     },
-     "relevance": 6.0,
-     "horizon": "mid",
+     "relevance": 8.0,
+     "horizon": "short",
      "category": "Regulatory & Policy",
      "region": "North America",
-     "summary": "Health news that salt substitutes could soon replace sodium in everyday foods to help lower blood pressure, amid US sodium-reduction policy.",
-     "why": "Affects bread makers facing sodium targets; Puratos can position salt-reduction improvers and sourdough flavour as solutions and watch FDA sodium guidance.",
+     "summary": "New York Governor Hochul vetoed a bill that would have banned Red No. 3, potassium bromate and undisclosed self-affirmed GRAS additives in foods sold in the state.",
+     "why": "Removes a near-term New York bromate/Red 3 ban for Bakery and Patisserie customers, but state-level pressure continues, so keep bromate-free improvers and dye-free colour solutions ready.",
+     "image": "",
+     "entities": [
+      "New York State"
+     ],
+     "coverage": 12
+    },
+    {
+     "id": "4af3e0295e775fff",
+     "title": "Trump Admin Nears Release Of Ultra-Processed Food Definition That Could Raise Prices",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRU02U3ZjRl9kZ0NJOXR6eGFkZ0NLdjM5Z2lZdUY4SnkzRTZXUTNCR3NGTjVwSk5qVmpyTThoMTVmY2tjemwzMzJlRnlLSEFiQkx1cmwzMGtEVnlyNXA2WlhQbFdNY3N5NXd1Y2FsaW1VTFltRC1jc3lPMWNZX044M3Y2aGI3aGFzZHk0WndqcHhVOGlfaFRPU1E2Wm9zbks3MXRxRWIyRkx5OWhOY3dBekVWTWM0RkVPbEVaUmFDWlNrdw?oc=5",
+     "source": "Eurasia Review",
+     "kind": "regulation",
+     "published": "2026-11-25",
+     "day": "2026-11-26",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 8,
+      "Chocolate": 7
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "The US administration is close to publishing an official definition of ultra-processed food, which could affect prices and labelling.",
+     "why": "A federal UPF definition could catch many bakery, patisserie and chocolate products; prepare clean-label reformulation arguments for US customers and watch for a comment period.",
+     "image": "",
+     "entities": [
+      "HHS",
+      "FDA",
+      "USDA"
+     ],
+     "coverage": 4
+    },
+    {
+     "id": "8bd3ffdc370c277e",
+     "title": "Governor vetoes New York ban on potassium bromate in bread",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWpPOFZQMWZnR2hQcHd5SGVGall4eGsxc3BLcFZaODhkcTdNZ2xMVUVxUmljZHVPLXE2cDFoMHdZLWFwMHVxZXJYU3Vselo4bHNZM0Fsc2s2RmN6d19VcDRTUkRGRDU0RjJSUUYzaUtjdUY3VjlZTXBjR18zMmdqbFctQ2k1VHpuT01sTlNmR1BENnFWazFiNXZmNjVEd9IBowFBVV95cUxNNlZxc2s5a3JVUzNTckFVVnFQa2FQN3ZxejNfM3hQQklYekRtY2tOMmJ3TWJjVGp4aW5FdmQ1NWEzQi1EQ1g3LWVqcWs5TUF4VGJZblkzTXJuMllZRHNqVzNqc1BmeVlZUlRsd3czT0xyT3Zabm84X0llcThjVzZ4TkNHT1kwdGEtM3hzem1BSUl4UDJLN3JYM0taU0t5andWWEtB?oc=5",
+     "source": "Boing Boing",
+     "kind": "regulation",
+     "published": "2026-11-30",
+     "day": "2026-11-30",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 1,
+      "Chocolate": 0
+     },
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "New York's governor vetoed a bill that would have banned potassium bromate in bread.",
+     "why": "Bromate stays legal in New York for now, but pressure continues, so Bakery should keep promoting bromate-free improvers to US industrial bakers ahead of other states or a renewed bill.",
      "image": "",
      "entities": [],
      "coverage": 1
     },
     {
-     "id": "b8ead79e577436a9",
-     "title": "Salt Substitutes Could Soon Replace Sodium in Foods and Help Lower Blood Pressure",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0pZdVprQXIxQ1gzaDdFd1ZZMXV5V1lCVnVkZGxEak9RWlFCQUxZQ0JTRUZTZ0hHcmIwcnF2QjRqcEduWXVySGNXOU5ONVpCN05Iei1nNGRJLTVmaGpaQzc1S19lSTBtSEtXQ0dYVXFxcGFXZkNWTG1FOUdGaXVHWmNWaw?oc=5",
-     "source": "Verywell Health",
+     "id": "26695920dce64ed0",
+     "title": "Bakers Hire Lobbyist to Fight Broad Ultra-Processed Foods Definition",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GTExyU09FUHNtNzNONEdBUDA0U2VpSlk0Q2xTUnAwSEt5MUxiWjVtSmtJTmJFeGd2ZWhpblBRRHNHa2EzMWpmUVlMcXQ2QVdkMXBOZHhBalZMTnNCSlpKS2lvUTVCLVNkMGthbGF6M0RVVDJQZGlQU2pUYVBwdw?oc=5",
+     "source": "Legis1",
      "kind": "regulation",
-     "published": "2026-11-06",
-     "day": "2026-11-06",
+     "published": "2026-11-30",
+     "day": "2026-11-30",
      "unit": "Bakery",
      "scores": {
-      "Bakery": 6,
-      "Patisserie": 2,
-      "Chocolate": 1
+      "Bakery": 8,
+      "Patisserie": 6,
+      "Chocolate": 3
      },
-     "relevance": 6.0,
+     "relevance": 8.0,
+     "horizon": "short",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "US bakers have hired a lobbyist to fight a broad federal definition of ultra-processed foods.",
+     "why": "A broad UPF definition could catch most packaged bread and cakes, so Bakery and Patisserie should track the definition and prepare clean-label positioning for customers.",
+     "image": "",
+     "entities": [],
+     "coverage": 1
+    },
+    {
+     "id": "48ff24a3eadca3a7",
+     "title": "Most packaged bread could soon count as ultra-processed",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2NadUtjU0R1aXFtcjF0TFdOdGJzY21WWm0zTWdWTmpPakFaYm50UC1SeXNXZERTbUg5WC1RamVNbVE4TlE5dXA3Sk94bHJweUpZVXFZazdFNmNPZ2hGVHJGRkNNeFVXV2hZamkzMDJRWGY4MWd2UEdSMWFXUVRaWGdKbm93QUtIZDVfMA?oc=5",
+     "source": "https://www.celinegounder.com/",
+     "kind": "regulation",
+     "published": "2026-11-24",
+     "day": "2026-11-25",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 8,
+      "Patisserie": 6,
+      "Chocolate": 4
+     },
+     "relevance": 8.0,
      "horizon": "mid",
      "category": "Regulatory & Policy",
      "region": "North America",
-     "summary": "Salt substitutes may soon be used more widely to replace sodium in foods, with policy attention on blood pressure.",
-     "why": "Supports demand for sodium reduction in bread, where Puratos can offer salt-reduction solutions to customers (Bakery).",
+     "summary": "Report that under emerging US ultra-processed food definitions most packaged bread could be classed as ultra-processed.",
+     "why": "A US UPF definition would hit industrial bread customers directly; Puratos should prepare clean-label and sourdough reformulation offers for packaged bread.",
      "image": "",
      "entities": [],
      "coverage": 1
@@ -2256,7 +2911,7 @@
      "entities": [
       "FDA"
      ],
-     "coverage": 8
+     "coverage": 9
     },
     {
      "id": "e518978a775406b3",
@@ -2309,30 +2964,6 @@
      "coverage": 3
     },
     {
-     "id": "81ae87e7300a97d0",
-     "title": "Ultra-Processed Foods Face a Definition Dilemma",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR190WDVzYzY5cUVjb0hrbUN5M1Jod1BhTEFlWm5HTUtIZms2T2l2SVFmWHFrUXcxNnZaUXBWQXAta0hXZ1MwdnlMbWxSZW9RTlJ4bnhwUUV5Yi1CNDc4aW55VVdTZlBLNU1FZTRLaDNMU0JZRFpsbHNGYnNKMWoxNW1OT1AwNDg?oc=5",
-     "source": "The Food Institute",
-     "kind": "regulation",
-     "published": "2026-10-28",
-     "day": "2026-10-28",
-     "unit": "Bakery",
-     "scores": {
-      "Bakery": 7,
-      "Patisserie": 6,
-      "Chocolate": 5
-     },
-     "relevance": 7.0,
-     "horizon": "mid",
-     "category": "Regulatory & Policy",
-     "region": "North America",
-     "summary": "The Food Institute on the continuing difficulty of defining ultra-processed foods in the US.",
-     "why": "A federal UPF definition would directly affect packaged bread, cakes and confectionery; prepare clean-label, fewer-additive reformulation options for customers.",
-     "image": "",
-     "entities": [],
-     "coverage": 2
-    },
-    {
      "id": "d2d021994f13088f",
      "title": "Rep. Nancy Mace Introduces Bill to Ban Synthetic Dyes from America's Food, Medicine, and Cosmetics",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlpRX1BPZGJpV3JMWWw5MzVpbUoxYkJlOHZzOVdILWJNckd2ZnZJczk1YUk1UGhKTG96Y2ZGdEJISGRDLWtYTl92TU1JMTZLeWd6c3YtNE11WTJyUGdGM0gtZFoxVXVnN01hSVBqX1c5NmpUWFowNHl6cG1NdzBUQ1hHckZGMTF6bE43UVV6eGJhOEJaQ1JOaVkyRDI5MlY4V2VGbFBtMTdnSS1wd01oU0dabm1hSFpGY0labA?oc=5",
@@ -2356,6 +2987,30 @@
      "entities": [
       "US House of Representatives"
      ],
+     "coverage": 1
+    },
+    {
+     "id": "81ae87e7300a97d0",
+     "title": "Ultra-Processed Foods Face a Definition Dilemma",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR190WDVzYzY5cUVjb0hrbUN5M1Jod1BhTEFlWm5HTUtIZms2T2l2SVFmWHFrUXcxNnZaUXBWQXAta0hXZ1MwdnlMbWxSZW9RTlJ4bnhwUUV5Yi1CNDc4aW55VVdTZlBLNU1FZTRLaDNMU0JZRFpsbHNGYnNKMWoxNW1OT1AwNDg?oc=5",
+     "source": "The Food Institute",
+     "kind": "regulation",
+     "published": "2026-10-28",
+     "day": "2026-10-28",
+     "unit": "Bakery",
+     "scores": {
+      "Bakery": 7,
+      "Patisserie": 6,
+      "Chocolate": 5
+     },
+     "relevance": 7.0,
+     "horizon": "mid",
+     "category": "Regulatory & Policy",
+     "region": "North America",
+     "summary": "The Food Institute on the continuing difficulty of defining ultra-processed foods in the US.",
+     "why": "A federal UPF definition would directly affect packaged bread, cakes and confectionery; prepare clean-label, fewer-additive reformulation options for customers.",
+     "image": "",
+     "entities": [],
      "coverage": 1
     },
     {

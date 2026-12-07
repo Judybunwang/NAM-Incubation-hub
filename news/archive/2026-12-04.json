@@ -1,0 +1,1044 @@
+{
+ "date": "2026-12-04",
+ "headline": "US drafts ultra-processed food definition; FDA sets 2030 label date; Pecador cocoa-free bars",
+ "summary": [
+  "HHS and USDA proposed a research definition of ultra-processed foods targeting four ingredient types, with industry already flagging sweeteners; Puratos North America should review which bakery, patisserie and chocolate ingredients fall inside it and join trade-group comments.",
+  "FDA set January 1, 2030 as the uniform compliance date for new food labeling rules, giving customers a single target for relabeling and reformulation projects.",
+  "Cocoa-free chocolate keeps reaching US shelves, with Pecador launching upcycled cocoa-free candy bars, a brand Chocolate should assess as competitor or partner.",
+  "Mars and Barry Callebaut are partnering on net-zero cocoa in Ecuador while Barry Callebaut names Philippe Huet head of cocoa, raising the sustainability bar for Belcolade sourcing.",
+  "Mango kernel fat tested in biscuit fillings and chocolate coatings is a cocoa-butter alternative worth screening for compound coatings and fillings."
+ ],
+ "scanned": 146,
+ "items": [
+  {
+   "id": "7dedce7f3833010b",
+   "title": "US “ultra-processed” food definition sparks industry concerns over sweeteners and reformulation",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjlHdm1pR3EyMHExMkNOUnRDS2NHTUpiU1VNSEJ4aFVDRk9aanUyN2tzcUVaaVd5bVIzanBkZzdkZXhJX1I0bWlXUHRjb0oyNVR6TlBoTjY2TDgxSWRLOWpmS2lUYUdnVFlOYlk1V3VrQ0pLenFFb1ZRMEZ0VkpWalFucnBUR2VfYVlB?oc=5",
+   "source": "Food Ingredients First",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 9,
+    "Chocolate": 9
+   },
+   "relevance": 9.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The US UPF definition is raising industry concerns over non-nutritive sweeteners and the reformulation it may trigger.",
+   "why": "Sugar-reduced Patisserie and Chocolate products that rely on sweeteners could be classed as ultra-processed; reassess sweetener-based reduction strategies.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "eb2fcb49f9525f16",
+   "title": "Pecador Launches Cocoa-Free Candy Bars Made With Upcycled Ingredients",
+   "url": "https://www.preparedfoods.com/articles/132108-pecador-launches-cocoa-free-candy-bars-made-with-upcycled-ingredients",
+   "source": "Prepared Foods",
+   "kind": "news",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 2,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "North America",
+   "summary": "Pecador has launched cocoa-free candy bars made with upcycled ingredients.",
+   "why": "Pecador is a cocoa-free, upcycled chocolate start-up that Chocolate could assess as a competitor or partner as cocoa alternatives scale.",
+   "image": "https://www.preparedfoods.com/ext/resources/2026/12/03/Pecador_NonCocoa_900.jpg?height=635&t=1796336169&width=1200",
+   "entities": [
+    "Pecador"
+   ]
+  },
+  {
+   "id": "3618f225280a785a",
+   "title": "Cocoa-free candy bar brand makes US debut",
+   "url": "https://www.foodbusinessnews.net/articles/31435-cocoa-free-candy-bar-brand-makes-us-debut",
+   "source": "foodbusinessnews.net",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 2,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "North America",
+   "summary": "A cocoa-free candy bar brand has launched in the US with three chocolate-imitating flavours.",
+   "why": "Another cocoa-free chocolate brand reaching US shelves signals growing consumer acceptance that Chocolate should track as both threat and partnership pool.",
+   "image": "https://www.foodbusinessnews.net/ext/resources/2026/12/03/Pecador_3pack_front_yellow.webp?t=1796310009",
+   "entities": [
+    "Pecador"
+   ]
+  },
+  {
+   "id": "085c259031e7e40a",
+   "title": "HHS and USDA Propose Research Definition of “Ultra-Processed Food”",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalNvZUlnTTFxV3F3dlN6bDM3M3lsNm5YWEdEVG9hQnV0ZUdPZWM1MU02Z1UzS0tvLWFqTDJRc0pkVVhqMnR4UXVjQzRhX1FnSUYwQXptN0Utc19NSTgyRmI4aVFlcG5SWURVb2l6dS1Ld1dUbDFiWUduOXk5bGx6bzBHN1NmWjhtTG1UNG1qdkdJVkx5OXlXTTZINU0wRTZy?oc=5",
+   "source": "Hogan Lovells Cadwalader",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Law firm summary of the HHS and USDA proposed research definition of ultra-processed food.",
+   "why": "The definition targets ingredient types common in bakery, patisserie and chocolate; legal teams should review and file comments before the deadline.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA",
+    "Hogan Lovells"
+   ]
+  },
+  {
+   "id": "ec3b33eaef813cb1",
+   "title": "HHS, USDA Release Proposed Research Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRC0tY2p6dGM3bTZQRmdKbmppNTRvRTUzZDJRNzVfbDRfd3M5aU9KdXczMGlBaUp4OGd4aEhmNmlwampoQ1ZsT0VvdmxvT3hYUkIxY3c1ckZtd010RlBSc0Q5aHZKdm9oUV9iei1qbFVVUXdQWnI5cjZPYU04dVk1MThNSzJ5a2JJWklfZWdaZk1HNk40cU5icDBqd25SemowNnRCdlFMMC1DTTVqbEE?oc=5",
+   "source": "Quality Assurance & Food Safety",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "HHS and USDA released a proposed research definition of ultra-processed foods.",
+   "why": "Bakery, Patisserie and Chocolate customers in the US may need to reformulate away from targeted ingredient types; review and comment.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "3c304332509ac80a",
+   "title": "The U.S. government's first draft definition of ultraprocessed foods targets four ingredient types—but it will not change food labels or rules yet",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMklSWVlCak5paTUwQ1RheVhfVnhibW8xX2xpTW1tUnBKNjBVRGxoNm5mY3NGVVlSUjcyTGFRVFk5eDVicGQ4M1dYV1B0blRxS0JucUZZSjFCa2hRUmFsRnM4aXVkWHZOTXljb0U3YmJTLXNib2JOQm4xeDJUYmhZbHp0V3NlNlZtemJMWjlBbzRGSTFOT2ww?oc=5",
+   "source": "Medical Daily",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The first US draft definition of ultraprocessed foods targets four ingredient types but will not change labels or rules yet.",
+   "why": "Ingredients like sweeteners, colours, flavours and emulsifiers used across Bakery, Patisserie and Chocolate may be targeted; start clean-label alternatives now.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "b04cbd0d17f96c21",
+   "title": "HHS, USDA Advance President Trump's MAHA Agenda with Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2JDU1lQellYWWtoRTItbG9rQ2ljdjhWOUlCbEJFbjd6TzF3N3dhOVdfS2dUX2EtRUdGRjE5N2s0ZWFLTHR1cE1ESF81dFNEamJ4eERiblZfcjg5LVdkWUVPQ0JBcG9sZjZjeGJsN1oyZjdOLWpYbG0yQzE2RlFiOEJsclI?oc=5",
+   "source": "HHS.gov",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "HHS and USDA proposed school lunch reforms and a draft definition of ultra-processed foods under the MAHA agenda.",
+   "why": "Official source for the draft UPF definition and school-meal proposals; Puratos North America should review the text and comment window.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "3bc6205d8ac0d6d7",
+   "title": "VALORIZATION OF COCOA POD HUSK IN FOOD SYSTEMS: A REVIEW ON APPLICATIONS, INTERACTIONS, AND SAFETY CONSIDERATION",
+   "url": "https://doi.org/10.56781/ijsrbp.2026.8.1.0032",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 2,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Global / Unknown",
+   "summary": "Review of cocoa pod husk as a food ingredient (fibre, pectin, polyphenols), covering applications, interactions and safety.",
+   "why": "Cocoa pod husk upcycling is a sustainability and fibre ingredient angle for Chocolate's sourcing programmes.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "503e6be5cf8e3544",
+   "title": "Barry Callebaut signals change with Philippe Huet named cocoa president",
+   "url": "https://www.confectioneryproduction.com/news/60524/barry-callebaut-signals-change-with-philippe-huet-named-global-cocoa-president/",
+   "source": "Confectionery Production",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Barry Callebaut has named Philippe Huet president of its cocoa business, signalling a change of direction.",
+   "why": "Leadership change at Puratos's largest chocolate competitor may shift cocoa sourcing and pricing strategy that Chocolate should watch.",
+   "image": "https://www.confectioneryproduction.com/wp-content/uploads/barryc1-1.jpg",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "8505b00b649ea37d",
+   "title": "FDA Sets 2030 Uniform Compliance Date for New Food Labeling Regulations",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnFiMS1ONE5xaHJ1OWlSaFBoUjJXdmxSeE1DOHc1TXlKQkRTU0dNSzctUVNQVi04RzF1SXdpbnFJbHhBU3pJeHVuN21LdjJZWTljeXl5Z0MxSDNGU2RRQldmWUtxdGFrdUZtaUU3UjdOLTJCR3lEa3RMOHd5dDV5YkJBODlsdWg3MnhJVC11QTdoVFdobjlZdU9objE0Q2RjWVhDQUpIRk1nOFdwelE?oc=5",
+   "source": "Quality Assurance & Food Safety",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA set January 1, 2030 as the uniform compliance date for new food labeling regulations.",
+   "why": "All units and their customers get a single date to plan label changes; align reformulation and relabeling projects with it.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "710edf00497c768f",
+   "title": "Feds move to define ultra-processed foods, with eye toward regulation",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEdRUTBuSmFKT2ppdkptTk9wRk80MjFGRDhDeXVUcmU2UXhZR0lfaHNlT293VDZ5RThYNVJrU1VJZS1pXzdEV0QwQkI0TDN6MnVBV0Jjei1UNFhkakd3TWlGSkZ4T3NMUDV2SkQ4R2RKV1BwdWFVekQ3NGRNV3lsbWZSN2hiWV9ScDZ0T0ZxVVdoVjJBbEZHa01JbDBSQTNIOHJ1WA?oc=5",
+   "source": "Stateline",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Federal agencies moved to define ultra-processed foods, with an eye toward future regulation.",
+   "why": "A UPF definition could later shape claims and school-meal rules for bakery, pastry and chocolate products; prepare clean-label alternatives and comment.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "05f2a319a8ff2282",
+   "title": "Food Industry Pushes Back as U.S. Moves to Define Ultraprocessed Foods",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHVXcG1GbnJnamtPSzJ5d0pVblVBOU5JR2M1Z1czNzJGM29CNEkyRVpYOWNXc3ROZHJlNnUxcXp1U1NlakttMUJ5RzkzbHkwOG9iWFNoUDRnbU5qRzhsa2pjVFdOU25KaTFPRXVCQmZEQ3lhUU5zYlZkRmw3WDBxaGEwQ3N3T2lWa1VfSXBQenhFQQ?oc=5",
+   "source": "Briefs Finance",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The food industry is pushing back on the US move to define ultra-processed foods.",
+   "why": "Industry associations are organising responses; Puratos North America should join trade-group comments.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "7d63098fadb68f50",
+   "title": "USDA and HHS define ultra-processed foods \"for research purposes\" and announce new school food rules",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYVpVMTZ6TmRicURwaHc1eWJOanBRLTFLNWpHQ2FsQ05tbnQyaXVvNHhEOTY4bHFKU2ZVRjJmeUQyWE1Ka05wZzc0Nk11Q0JSMlc5MVhCcy1EXzFPMFlndXdEbDJ5S1lUd3pPSWJPSnN5MGNycmpXVGpXb2VST3BJRVRId3NBUTJfYm1rb2hHNmtIdlU4LUZJemx2QTB4eHFVTGlsYWFkdXc0VzBmTF8zM2pPbDRqYmxkdW1IR2ZIZw?oc=5",
+   "source": "Food Politics by Marion Nestle -",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA and HHS defined ultra-processed foods for research and announced new school food rules.",
+   "why": "School-meal rules plus a UPF definition could affect bakery and sweet goods sold to schools; check affected products.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "f8502888ffb035a1",
+   "title": "HHS and USDA Unveil Proposals on Ultra-Processed Foods and School Meal Standards",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTRYZ2d1S2ZhT0lqWk1SRmtlYU9rMjdCT1FLRkRHcDNEeWVvbE5iOGRCRHZ5U2EtS25RUDFvUHI0QlNfcGhVNzBXeWdad2dTUG90LWRwSFlCZ19KdUxVbVNfdk5peHlkaTBYdV9JcWVud25abU5jN2w1Q2hVYTI3SDZ1ekdORGlvdnE2bWdyVm85UmgzeVFlRmRpVFU1aWlxQjByZHZGRmRuVnhyODQ00gG0AUFVX3lxTE9aWUtmTGV3SnlsWV9qUWVtOVdwTEtaRGhYX1lkWUpaTHBaZy1lQnVUeGE2aHkzWG1SWFNKZzhKcWZLNWluVmRkWi1PUV9mSlpocEJJYXg0MWJON19NalFySm00S0lucENyT2VyZkhrVlpla1I4Q3FCUGREM1ZRVWNEeW5kS3FCaEp2QWtmYVdvNTFIMFU2RF9SY2x3d0EzTzdpVzlWcUtEc3NXcnN5TWUtRjNTRQ?oc=5",
+   "source": "The National Law Review",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Legal summary of the HHS and USDA proposals on ultra-processed foods and school meal standards.",
+   "why": "Gives detail on the UPF definition scope; review for affected ingredients across units.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "1d560e0d492b8acf",
+   "title": "USDA and HHS Publish Proposed Definition of 'Ultra-Processed Foods'",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYy1WdHUzTTJqSUVWQ3hfWDBsR0J4c2xCc1p1RGd6Zm9BR0FNN1psWUNvOS12TDFEY09oTnI0MnpfVzU3NHBpREN1cXhfTHNjMnI3MFYzRzJ4LTRfQU94QVhsdEpMX1RnSU1LNTQyVTFoVXo0TUtjQzh0Q0hseTRKeUZCekRVVFdyWXgyc0I0LVNkelhEVVNxNkRMRFRGa0ZyVnJreFZsNWx1azdkajh0NzhDZm5xMVZaRGVhNUFPbVQwUW9WcXc?oc=5",
+   "source": "NACS",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA and HHS published a proposed definition of ultra-processed foods (NACS summary).",
+   "why": "Retail convenience channels selling baked goods and chocolate may be affected.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS",
+    "NACS"
+   ]
+  },
+  {
+   "id": "2a1e220194bc645e",
+   "title": "USDA, HHS Issue Proposed Research Definition for Ultra-Processed Food",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzJCNl83RjVfZDlYRnlUOVBpSHJ4QkxsZU9KRTJaUFFibWdLVHFmbnN4ZWdBdXAwNjZHSVJpb2l2eGZYRTVWTkNyTi1jMUZFbHNkalRDQmJacy1UZU1FV2t0RTBOcW9qeHRlV3lmZ0JKcEZXa2NDeGF6eklFcjFuaXRxTHBDcGVZVUZ4VTdQemk1MjBwMHlQM19Dck8zel84SzhHejh1YWxLNGNocFE?oc=5",
+   "source": "The Daily Intake",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA and HHS issued a proposed research definition for ultra-processed food.",
+   "why": "Review the definition for ingredient types used across all units.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "5d85bd70284a314d",
+   "title": "HHS, USDA Unveil Proposed Definition of ‘Ultra-Processed Foods’",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbThwTnB6TTJ4WlBBc1daQm5CeFpMMEdva2ZVUXJsYlIwVDNxekdwdUdEQk1RcWUzMVJ4b0VUVmcyQ09nMU43ZjdJbE4zQTNUSVZXYUZhUC1ieHduVVktR0RHZkdxdG5RMU9adm9tQllBR1kxZmE2bWlrMi1WVHMxeUZOWnBlSEE0R1BXS2E5V29qSzRSWHo4YnBZTEJBN1FVZUtMcmxCSE9NYlR5bXBBWg?oc=5",
+   "source": "Food Engineering Magazine",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "HHS and USDA unveiled a proposed definition of ultra-processed foods (Food Engineering summary).",
+   "why": "Manufacturers across all units should review formulations against the definition.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "71bb43432f32c32b",
+   "title": "Mars, Barry Callebaut to cut cocoa emission in Ecuador",
+   "url": "https://www.foodbusinessnews.net/articles/31444-mars-barry-callebaut-to-cut-cocoa-emission-in-ecuador",
+   "source": "Food Business News",
+   "kind": "news",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Mars and Barry Callebaut will work together to cut cocoa emissions in Ecuador.",
+   "why": "Competitors are building net-zero cocoa supply chains in Ecuador, raising the bar for Belcolade's sustainable sourcing claims.",
+   "image": "https://www.foodbusinessnews.net/ext/resources/2026/12/04/AdobeStock_265493667-%281%29.jpeg?height=635&t=1796396826&width=1200",
+   "entities": [
+    "Mars",
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "0d0c042f71c2d0c6",
+   "title": "Barry Callebaut and Mars collaborate to help accelerate progress towards Net Zero cocoa production in Ecuador",
+   "url": "https://www.mars.com/news-and-stories/press-releases-statements/barry-callebaut-mars-progress-net-zero-cocoa-ecuador",
+   "source": "Mars, Incorporated",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Mars and Barry Callebaut announced a collaboration to accelerate net-zero cocoa production in Ecuador.",
+   "why": "Shows the scale of competitor investment in low-carbon cocoa; Chocolate should benchmark its Cacao-Trace emissions work.",
+   "image": "https://www.mars.com/sites/g/files/dfsbuz106/files/styles/cropped_crop_16_9/public/2026-12/MARSCOCOA_LACHOLA_GI_JD-60%20%281%29%20Retouched.jpg?h=a67c7ce3&v=c8d7f56a&itok=ZPpq4gW6",
+   "entities": [
+    "Mars",
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "625cd0ff79d65298",
+   "title": "Effect of Jackfruit Seed Flour Incorporation on the Nutritional, Physical and Sensory Properties of Bread and Doughnuts",
+   "url": "https://doi.org/10.9734/acri/2026/v26i122320",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 4,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Sustainability & Upcycling",
+   "region": "Asia-Pacific",
+   "summary": "Study incorporating jackfruit seed flour into bread and doughnuts, reporting improved nutritional profile with acceptable sensory quality.",
+   "why": "Upcycled jackfruit seed flour is a possible fibre/protein enrichment option for Bakery partial-flour-replacement concepts.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "19ef52bc8372febc",
+   "title": "Valorization of Date Seed (Phoenix dactylifera L.) in Bakery Industry: A Comprehensive Review of Composition, Functionality, and Product Quality",
+   "url": "https://doi.org/10.1111/1541-4337.70723",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-02",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 4,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Sustainability & Upcycling",
+   "region": "Middle East & Africa",
+   "summary": "Review of date seed powder (about 80% fibre) as a functional ingredient in bakery products, covering composition, functionality and quality effects.",
+   "why": "Date seed is a high-fibre upcycled ingredient Bakery could screen for fibre-enriched breads in Middle East markets.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "09b4989c0047d1f7",
+   "title": "Valorization of Mango Kernel Fat as new untraditional source in Filling Cream and Chocolate Coating Biscuit",
+   "url": "https://doi.org/10.21608/ejchem.2026.542268.14111",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 5,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Middle East & Africa",
+   "summary": "Study using mango kernel fat as an alternative lipid in biscuit filling cream and chocolate coating to replace costly conventional fats.",
+   "why": "Mango kernel fat is a cocoa-butter-equivalent candidate worth tracking for Chocolate compound coatings and Patisserie fillings as cocoa butter stays expensive.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "46ff800292caa7a3",
+   "title": "Nutritional profile, estimated DIAAS, and cross-cultural sensory evaluation of a higher-protein, reduced-sugar legume-seed chocolate spread",
+   "url": "https://doi.org/10.31989/ffs.v6i12.2158",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 3,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Asia-Pacific",
+   "summary": "A dark chocolate spread made with chickpea, peanut, sesame and pumpkin seed, higher in protein and lower in sugar than a leading commercial spread, tested with consumers in India and Oman.",
+   "why": "Shows a protein-up, sugar-down formulation route for chocolate spreads and fillings that Chocolate could benchmark.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "6fc946c439957f95",
+   "title": "The cacao buyer does not buy beans: they buy a lot with known chemistry, a demonstrable profile and papers",
+   "url": "https://doi.org/10.5281/zenodo.24800172",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Note explaining how EU cadmium limits in finished chocolate translate into a practical buyer working level of about 0.5 mg/kg in cocoa beans, and why dilution margins are thin for milk chocolate.",
+   "why": "Useful reminder for Chocolate sourcing that Latin American beans near 0.5 mg/kg cadmium leave little margin under EU finished-product limits.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "ceb0c4dba4bc54b1",
+   "title": "Fermentation with open evidence: the 344 microorganisms of the Luker dataset and the 48-hour turning",
+   "url": "https://doi.org/10.5281/zenodo.24800066",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Data note on an open dataset of 344 microorganisms from Luker cocoa fermentations in Colombia, highlighting a microbial shift around 48 hours.",
+   "why": "Open microbial data on cocoa fermentation could inform Chocolate's flavour-driven fermentation work and starter cultures.",
+   "image": "",
+   "entities": [
+    "Luker Chocolate"
+   ]
+  },
+  {
+   "id": "1336d5182366654f",
+   "title": "Why artisan bread is a luxury Brits won’t give up",
+   "url": "https://www.bakeryandsnacks.com/Article/2026/12/03/uk-artisan-bakery-trends-why-brits-are-paying-more-for-bread/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "bakeryandsnacks.com",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 4,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Marriage's Millers 2026 research finds UK shoppers keep buying artisan bread, driven by younger consumers, sourdough demand and a 'croissant effect'.",
+   "why": "Supports Bakery's sourdough and viennoiserie offer to UK artisan and in-store bakeries.",
+   "image": "https://www.bakeryandsnacks.com/resizer/v2/OWSE6AFOD5JHPIZDHGWXQXKDZM.jpg?auth=61a704e904878f456fb7629180a212a24feff04921a489c64b13b3189f6f951b&smart=true&width=750&height=500",
+   "entities": [
+    "Marriage's Millers"
+   ]
+  },
+  {
+   "id": "38811b6cee301f83",
+   "title": "What a new definition of ‘ultra-processed’ means for your food",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXlINjN6dVlaUlctVWpUMndLYlRQTmViZEdSUGZCeTFMcW5lb1BPWHMyY0plUlc3V2Q1MkhVaHVqc3IzWldnNUNBb284U21vSG9HNF9Od1JDbDA1MFZwLXFnUVFoRnlhbnZpTFFaVG96Nk5Vd1FJUFNXVzJGVUNLRzZBM2NtN3ZZSmxiVGl2VnVNTjEzS0I5Vm5XdjF6OFQydTFwbDhuQ3JIMk5BN3VXbk9hR0xxWVF5ZjhBQ0kwNURwZw?oc=5",
+   "source": "The Washington Post",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Explainer on what the new US definition of ultra-processed food means for consumers.",
+   "why": "Bakery, Patisserie and Chocolate products with emulsifiers, sweeteners or colours may be labelled ultra-processed; review portfolios.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "a1523eb145672454",
+   "title": "The Federal Definition of Ultra-Processed Food Is Out. It Is for Research Only, It Counts Every Sucralose Soda and Keeps Nitrite-Cured Meat In, and It Will Not Say the Word Harm. Here Is the Scorecard I Promised.",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOVFo5d1pLeWRaT0hsWmM5MzZTelJEWnYtSUlHUmZycHZLbjE4Mm9YcXhOWXRDSkNFdWI0WnJKSkRHa3NEemJHcW1KTFJPNnQzX0x2TjhPUnp2R0d5ZlEweEZYNmRDbWVlamhWVFVRbzhfdDNOaHBwNVNiUE9GRTlIMjNDUXVuVDhNNmdCMGtYbnZWNE1DOFdLVW5xYlo4QnVMMGNqTDYzNlhFcW5tMWl6NXQtVkVma1I1SE9ZSU1RV09GMUQ2X1hiOUFFREg4TDJvcDR2V3lBdDhNQ3Y1bkwtR0pERHQzcjdkVzBsUGFabTljMTRJSFMzMkxuSUJRS3lCQlJMc2s0VzFaZ2pVZGdGdHpBRHJyZTAtR1ZrLWExVTdHSTFjc2JrVzZKVVo1Ql9vSWs4S1NfQXh6Q2FOR1ltZFpwNkZtNGkyYnZnXzc2ZTdySnRH?oc=5",
+   "source": "Marler Blog",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Commentary on the federal UPF definition: for research only, counts sweetened sodas and leaves cured meats in.",
+   "why": "Customers in all three units may face UPF scrutiny; track how the research definition is used.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "5686478dd3d5961b",
+   "title": "Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ18zUGlhaXFzS2czbW4wcmFsdDdva3ZtT1lSSVFmdFQ0c1NUTE5ydzN2dG45THo2U2pTckdtMjgxYVRZVnlnbm94UkJrYmdtTGVWa1VjOEVJenpWR0JUc1F3Qm9tT0l1ZzByMENSNWxqZHR1MHlJUGR5QlRKTWtLX19hdzBZNWZHS21NdDl4d25qdXdZMHYzdjJrcF9jWW5TRmQ2dA?oc=5",
+   "source": "STAT",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Food policy experts question HHS Secretary Kennedy's ultra-processed food announcement.",
+   "why": "Signals uncertainty on how the UPF definition will be used; keep monitoring.",
+   "image": "",
+   "entities": [
+    "HHS"
+   ]
+  },
+  {
+   "id": "ba7dca979d8b16f3",
+   "title": "FDA to Publish Uniform Compliance Date for 2027-2028 Food Labeling Regulations",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVAweUF6dk1NSnB0UUJBb2kzYV9vbjh2WDlEUUhTMFdBSG5hV2lSM3dmeVY5YjBBeTViSnBXUzFCeHl1MUlLeUp6UXF1dFNITkRucDV3NGtpVTlncEdhZEc5U3FsOV9MSFVjVHBUWnpIdGQ3SjluWFZ6bTZrc0QycEthd0FHcWdrZ09RWjdRMjVUSkI5QTBDOEtLVVZYWlJ2OVV5ZFdaU01uSm5BaHhXSGc0d2E0TGtTQUREWFF1dDk?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA will publish a uniform compliance date for food labeling regulations issued in 2027-2028.",
+   "why": "Gives all units a planning horizon for label changes.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "3056bd74c9295a39",
+   "title": "FDA releases statement on ultra-processed food",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkZwN0V3WU1UYlZKcG1DeHVIVjJYZWhxRExkcFR6eTlDcVJSc2V1ZWI2d25YN19VWnBaa0tTd1FzVzBaemlWQlBIdzBfem9La0MwRmthRWthX19uemU0ckV0UUtxNGRlVjRGcVpfSlhMdWhEQW9QU1lRa2V5NTBKUEZ0d0FNWWotMnNKSHc1dWVsVkVpdTdFaU1DRTlKQQ?oc=5",
+   "source": "Lake Okeechobee News",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA released a statement on ultra-processed food.",
+   "why": "Part of the US UPF push that could affect all units.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "dc9bd25ceff4e531",
+   "title": "RFK Jr.’s new ultra-processed food definition could change our food without making it any healthier",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzVRbTZXNG41NElXUXhjMTJiZS1uX3RjZzU4b0JFWGFnSTFQVGJMcERfTTcwOHJsdzhiU3VxTHBrT29mQW9FcDZhejdpZ3VZYXc4VjVwTV9MZlVEZ0p5R2N0dExYV0xDTlc0Z1gyaFFVaG1EOGZNYmJ0RmJfRFVlSHJpSlA4cVdI?oc=5",
+   "source": "Vox",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Analysis arguing the new UPF definition could change food formulations without improving health.",
+   "why": "Signals reformulation pressure on bakery, pastry and chocolate products even without health gains.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "c6846177ba9054df",
+   "title": "Trump Administration Defines Ultra-Processed Food, a Win for MAHA",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEs0c3RLYW1yLWo5c2ZFMlYtbUtrMmE4aENwdDlwRmh2MFB3SXpqcDJEazJfNndFaThjZmNHSGdYUnFGLXRIVlJNeHlFRXRrZ3Y2RkgtblhONW1lSG45c3p6WmJBOWhLNHdDLTV2WUlGMXlGZk9lT1pEa0t6cEx4a2JnRXdQc0w1aVVxMjZWSGtCYW1yNGhESVZzR1AyVHM?oc=5",
+   "source": "Civil Eats",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The Trump administration's UPF definition is framed as a win for the MAHA movement.",
+   "why": "Political momentum suggests UPF policy will expand; all units should prepare.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "159d877535f2599c",
+   "title": "Farm, school nutrition groups weigh in on proposed school meal changes and ultra-processed food definition",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSkRoMGFhVGd1akZ5dUJVb3MwX2xEOG5scDkyY3cwQjhnVGZydURtREJxaERudnJMYU8zeFl5QzhBbjg4UmpRYXBaeTRWMlBsOGxpSmU0cXBkR1BtVC1hRlJFTGRCOU9MeVJDSmpJTDZNWVhoLU5Ib05JOFhWbG05RXJ2VjJ3dEI1cEJsRGZrYnpvb2ZXSXd3SnBFVVNyOWpiNjFGUmd5Y2ZqbkN2bDNMQml4WGh3VDNZUktMUG8welNUOWhSSEw5aG9zWTJDczlKbDd6anAweUpKcDEzX2x2UXlxY0prZWM1Z0t2M2NMbkQ5ek5NeGpzSmhaWEdVRTl2dmZiX0hBaw?oc=5",
+   "source": "KTVO",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Farm and school nutrition groups react to proposed school meal changes and the UPF definition.",
+   "why": "School-meal changes matter for bakery suppliers to schools.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "444e8f3d5dc9c40e",
+   "title": "USDA Proposes School Meal Overhaul and Draft Ultra-Processed Food Definition; Ag Groups Respond",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQREJUcmFXOXZ0WjVvTVpUczdiTVpIcWV6Sl9sdHpzWDlKRjJuWnQyYXl6M1Zwc0kyN0xmbDdsWm5xYVVicmhwNWl4cGVGYU5YbzhUV3dVdGFDNFo3cjdRX1NBbVVUU1hyZVNHR3dhSk9Qc05wbmxwQVlIZllUdDVFVHVIQVh5UVAzcmg3VnJCa0NZVjl3VzRnM1RNS01NUWhBM0I1d09EVlpPaWswVVJOUm1VNGloenpKUUdSOVhBOC1GODBrMThXZ1AyLTZuRmNoOENYSWJKOA?oc=5",
+   "source": "American Ag Network",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA proposed a school meal overhaul and draft UPF definition; agriculture groups responded.",
+   "why": "School-meal reforms are relevant for bakery products sold to schools.",
+   "image": "",
+   "entities": [
+    "USDA"
+   ]
+  },
+  {
+   "id": "60cef977a4963326",
+   "title": "Louisville innovation hub’s Sourdough Sidekick named one of Time’s Best Inventions of 2026",
+   "url": "https://www.wdrbwave.com/2026/12/03/louisville-innovation-hubs-sourdough-sidekick-named-one-times-best-inventions-2026/",
+   "source": "WDRB",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 1,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Digital & AI",
+   "region": "North America",
+   "summary": "A Louisville innovation hub's Sourdough Sidekick device was named one of Time's Best Inventions of 2026.",
+   "why": "A consumer sourdough-management gadget shows sourdough enthusiasm in North America and could inspire digital tools for Bakery's artisan customers.",
+   "image": "https://gray-wave-prod.gtv-cdn.com/resizer/v2/4XXMX7ZF5ZHQPHLPINDYXHPYHQ.png?auth=6f7f15585183f83049fe30ed90546448e2454fd73de78c853cf73f05561eac36&width=1200&height=600&smart=true",
+   "entities": [
+    "Sourdough Sidekick"
+   ]
+  },
+  {
+   "id": "eeb11a73d7f87312",
+   "title": "Barry Callebaut Appoints Philippe Huet as President, Global Cocoa",
+   "url": "https://perishablenews.com/bakery/barry-callebaut-appoints-philippe-huet-as-president-global-cocoa/",
+   "source": "Perishable News",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "Barry Callebaut appointed Philippe Huet as President, Global Cocoa.",
+   "why": "Leadership change at a key chocolate competitor that Chocolate should monitor.",
+   "image": "https://perishablenews.com/wp-content/uploads/2026/12/B_Barry-Callebaut.jpg",
+   "entities": [
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "19b6becc8b50c704",
+   "title": "Can healthier festive treats pass the taste test?",
+   "url": "https://www.bakeryandsnacks.com/Article/2026/12/03/can-apac-cut-sugar-and-fat-without-spoiling-festive-treats/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "bakeryandsnacks.com",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Asia-Pacific",
+   "summary": "Asia-Pacific producers are cutting sugar and fat in festive bakery and snacks while managing texture, shelf life and price pressures.",
+   "why": "Shows demand in APAC for sugar- and fat-reduction solutions in festive Bakery and Patisserie products.",
+   "image": "https://www.bakeryandsnacks.com/resizer/v2/5EK6HEE2HBB3BAPL4XLN5NLRVY.jpg?auth=e4ab830e4c79d5af4b58a0c5589af39b68a43e9509c2c3fd07b28106792c7a0c&smart=true&width=2121&height=1414",
+   "entities": []
+  },
+  {
+   "id": "88dc523d0f569e55",
+   "title": "Exploratory evaluation of RAG configurations for a question-answering assistant in chocolate manufacturing",
+   "url": "https://doi.org/10.3389/frai.2026.1984659",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 1,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Digital & AI",
+   "region": "Global / Unknown",
+   "summary": "Exploratory study of retrieval-augmented generation settings for an operator Q&A assistant in chocolate manufacturing.",
+   "why": "A practical template for AI operator-training assistants in Chocolate factories.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "0be2de1d4146b338",
+   "title": "The Hidden Costs of Green Trade: Environmental Regulation, Market Access, and Unequal Value Capture in Côte d’Ivoire’s Cocoa Supply Chains Within a West African Context",
+   "url": "https://doi.org/10.3390/su182312411",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Study of how EU due-diligence rules affect market access and value capture in Côte d'Ivoire cocoa supply chains.",
+   "why": "Helps Chocolate understand EUDR-driven supply-chain shifts in its main origin.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "d09f2deef799c5f6",
+   "title": "Hershey reveals intent to acquire Built Brands",
+   "url": "https://www.snackandbakery.com/articles/116747-hershey-reveals-intent-to-acquire-built-brands",
+   "source": "Snack Food & Wholesale Bakery",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-04",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 2,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "Hershey intends to acquire Built Brands, a protein bar maker.",
+   "why": "Hershey is pushing into protein snacking; a signal for Chocolate on protein-enriched chocolate products.",
+   "image": "https://www.snackandbakery.com/ext/resources/2026/12/03/built-puff.png?height=635&t=1796311870&width=1200",
+   "entities": [
+    "Hershey",
+    "Built Brands"
+   ]
+  },
+  {
+   "id": "ee455d82a8a18fd5",
+   "title": "Draft US Ultra-Processed Food Definition Names Dairy and Tallow Exemptions, Leaves Plant-Based Alternatives Unaddressed",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMUdBRElpSm1UV3Q5OWRqS2pmcnBybVVEbF8tQ3c2b1hkMUhrYUpfMTJDMTBkbG5DZkRCSnJvSTVSYlhLaHJ0dktwdE5JaTdIQi1ybzMtdXNjbU1sLXQ4MW11N01ldnJ0V3ljdF9XUTZudU1jNkJFQzZ4OFJiWTkwZFNjc2JqdGNtVl95MnJkcWZQaVdScVBqcDk0bDVnLWV6blpyRUs3Tk5DV3dJRlJ3UnFJY09KVzF6NGZkdkNTYkRNdklfQnFFV0FIckRvdm43MzlNLTdmblJwQXZPRzRFeDR3dE43S0E?oc=5",
+   "source": "vegconomist.com",
+   "kind": "regulation",
+   "published": "2026-12-04",
+   "day": "2026-12-04",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The draft US ultra-processed food definition names dairy and tallow exemptions but leaves plant-based alternatives unaddressed.",
+   "why": "Plant-based egg/dairy replacers used in Patisserie and Bakery could fall inside the UPF definition; follow the comment process.",
+   "image": "",
+   "entities": [
+    "vegconomist"
+   ]
+  }
+ ]
+}

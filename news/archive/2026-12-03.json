@@ -1,0 +1,882 @@
+{
+ "date": "2026-12-03",
+ "headline": "US unveils first ultra-processed food definition; FDA sets 2030 label compliance date",
+ "summary": [
+  "USDA and HHS released the first federal draft definition of ultra-processed foods, which could cover much of the US bakery, patisserie and chocolate shelf, so Puratos should map which of its ingredients trigger it and brief US customers before the comment period closes.",
+  "FDA set 1 January 2030 as the compliance date for all food labelling rules published in 2027-2028, giving Puratos and its customers a fixed deadline to plan label changes, including any that follow the ultra-processed definition.",
+  "An Italian study found a commercial multi-ingredient sourdough bread blunted blood-sugar spikes and inflammation in diabetic mice, adding evidence Puratos can use for Sapore and functional sourdough concepts.",
+  "Researchers turned brewer's spent grain into a sourdough-like fermented bakery ingredient, and heat-stable antifungal lactic acid bacteria showed mould control in sourdough bread, both worth tracking for upcycling and clean-label shelf-life work.",
+  "A new study counted 191 serious mycotoxin alerts in EU cereals and bakery products in 2020-2024, a reminder to keep raw-material testing tight for Bakery ingredients."
+ ],
+ "scanned": 144,
+ "items": [
+  {
+   "id": "0cfee751bfa88fca",
+   "title": "RFK Jr., Rollins Unveil New Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNME5VOFRBY3BpelNoRDRVY1o4SHZESllOcFFHSzZrSXp1QUZSTWs1Ml92eWRTMzVJNTRaRndxNDU3b1dvUk9vTDZCcnFSb0lCRG5oWlBucGQ1d2M5eWMtVUQzY2dwTnowaTRyQlpNN3pKWTE5ZHo4WHdia0tvZHdwdFRtOUszVXlUMDcyR3FkSzY2UmZCdWoyYVR3?oc=5",
+   "source": "NTD News",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "US Health Secretary Kennedy and Agriculture Secretary Rollins unveiled the first federal draft definition of ultra-processed foods.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "40835fff0b7bafd0",
+   "title": "New ultra-processed definition could set up food fight over package labels",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXlINjN6dVlaUlctVWpUMndLYlRQTmViZEdSUGZCeTFMcW5lb1BPWHMyY0plUlc3V2Q1MkhVaHVqc3IzWldnNUNBb284U21vSG9HNF9Od1JDbDA1MFZwLXFnUVFoRnlhbnZpTFFaVG96Nk5Vd1FJUFNXVzJGVUNLRzZBM2NtN3ZZSmxiVGl2VnVNTjEzS0I5Vm5XdjF6OFQydTFwbDhuQ3JIMk5BN3VXbk9hR0xxWVF5ZjhBQ0kwNURwZw?oc=5",
+   "source": "The Washington Post",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Washington Post on how the new federal ultra-processed definition could spark a fight over package labels.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "97c1e14113fcb4d8",
+   "title": "US proposes ultra-processed food definition, raising industry concerns",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaElNQnNpb05QSkNfSGNWejVLVUNzcGdVU2ZscVBZckg2NEpIMlYyUzFiYWZwNXJkWkJzekJwYXFNTTgyNmpOVVFrM09qempCb0dtVlA1X1hWWWI3aWtsZ0Y0aWZDVllaaExoSTJVZnF4eTZCMl9uaXhuNWx0NWNOWFVaeHphLUdhc2stOXZFb1ZsaXRFZEhsYXozZljSAZwBQVVfeXFMTmhJTUJzaW9OUEpDX0hjVno1S1VDc3BnVVNmbHFQWXJINjRKSDJWMlMxYmFmcDVyZFpCc3pCcGFxTU04MjZqTlVRazNPanpqQm9HbVZQNV9YVlliN2lrbGdGNGlmQ1ZZWmhMaEkyVWZxeHk2QjJfbml4bjVsdDVjTlhVWnh6YS1HYXNrLTl2RW9WbGl0RWRIbGF6M2ZY?oc=5",
+   "source": "Chosunbiz",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Korean report that the US proposed an ultra-processed food definition, raising industry concerns.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "bda8203fa59cc7ef",
+   "title": "US government issues its first definition of ultra-processed foods",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPalQxRnRGQmpnR1c0amdNSVhkV2ZXb0FMTHFnTDNZamRZSGRJYVpPZ2hBS0hkN2FaS0lNS3g4WDdMUFpUaFhmTHpicDViVC1ub09oTW1zWnYxTXBMLWVSdl9PQjZyYnk0bDRTdXhYd0xBaWk3WmFIejB1d1hvRFZvaTU5eWdSYnhpeUlTWEMwYU0xQWpHMW9xMl9zbXQtY3RINU1IM0FUV1dBZVJFRGowREpwNm4xQQ?oc=5",
+   "source": "The Straits Times",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Straits Times reports the US government issued its first definition of ultra-processed foods.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "3da73b40727baf3e",
+   "title": "Much of U.S. Food Supply Could be Considered ‘Ultra-Processed’ Under Newly Proposed Federal Definition",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaFRZbE5FTmNPcEI3cFQ5QTV2Z3ZUSmxRMGhBd2NsTU1SSy1UXzE4QjJ4OVBkbmFTZzRTRUhfMEhSZWFGeWFHUUhXc2t2WXpTM3dBY3FQd2hJUjdoM1Q4NVhMQS1kYi1rQnlyZHFSRXpIa0JHdnY4eHdKZU1sTTQ1UHBVOTFFcUV6MkdlSkg3dWF2TTdTYWg0SXc0a2JNZkx0eG9kV0xlX0pnM0MxZDhkX19GSjlRUEFhWThja3FaOUpfMzcyNGpXWWZZWkVQZ3VLcWdsSWdEU0w?oc=5",
+   "source": "Food Safety Magazine",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Food Safety Magazine reports much of the US food supply could count as ultra-processed under the proposed federal definition.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "b87f7a671793ca3c",
+   "title": "Kennedy’s definition of ultra-processed foods is here at last",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGhidklDM190anNOQlE1X3kyWmo2MjVpaWpOUXY2S0g0MnpzSzN6MG9ncFRWVlIybkY5UG9lRFVPaDJLTjFnUHBPTHE5cmRnZW1VcHI1RDJ0RUI4bTlOX3BrSkpJN01FZ2RIWE5yTFE1MGwyNHhpZWwzTUdaRU1qVmlCRlluWTBadzZMLWNIcjVHb28?oc=5",
+   "source": "STAT",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "STAT reports Kennedy's long-awaited ultra-processed food definition has been released.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "f7bb8d9ffaa7d3e5",
+   "title": "USDA Unveils Proposed Definition for Ultraprocessed Foods, New Child Nutrition Requirements",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNV1dRM1dLTTNKMjVJUEdkb2RndF9wTHI2Rm5yVW1MSEV0eHA5cTJUSFJGUjNZZURWNUNZZFE3czhKR3NlMFRFWkNlZ183Yk5DZ3A1RnI2N1dmeElrTk9tZ3IwZnpkQWliNHJiaWhZeWFfQnc5bzRTblJDTnJ5VXNnRDBsdHctODhtZTlYcEw1amNfbTd2M0V0cUlid2p4LVdWc3Fmc1RqMWJUazRpVlJ0a2RKWmptRjJPa3c0UGxRV0x0U2tVSlZleUdVLWVMRmc2cHpveVA2ODByQU1tRDRMbVRMNnUwemQ5R1hzb3FyS2xvdVk0eEdmaVFFWWl6UQ?oc=5",
+   "source": "Food Processing",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA unveiled a proposed ultra-processed food definition alongside new child nutrition requirements.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "069d1efdfd4e9101",
+   "title": "US proposes “ultra-processed” food definition as industry pushes back",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZExJQmdEcWZ6VThUcmhYenU5T0hsNng1aVVBWHBIdVZjRy1ycUVRYkJlN1owWVZRaERSYVNtZUx2MzZ0dlNLcmdXVFc1d042LTRRdzluUW9KQVlIS01lVzBmUGxYUndYRUtHeHY2Nnlnd1NSRGFRanlNNE1yLWdBS1FRUzR2V2VG?oc=5",
+   "source": "Food Ingredients First",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Food Ingredients First reports the US proposed an ultra-processed food definition as industry pushes back.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "349d8eebb0b9c9ce",
+   "title": "USDA and HHS Outline Draft Federal Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGxBUjVPLUJsTll0Z3lxbzJXemJNdFJIVlZDWm9jVnc2VnRsT3pvMFdhQ0cwMkNsZnBrZHJYYVRhczRYNU85ZHplUlJPUV91Z2hSZDJYTEg1OFBUMGhVaFc2emduam9lM0dzVnJod2U0eDN6UHl1X2RYNjh1MHoxTU9wX2JrX3FlT0tQNkhMZWRUZXktZE80a0pnM3Yzei0xblNxYnRR?oc=5",
+   "source": "Nutritional Outlook",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Nutritional Outlook outlines the USDA and HHS draft federal definition of ultra-processed foods.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "e95462ee13a2f169",
+   "title": "USDA, HHS Advance President Trump's MAHA Agenda with Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMnVtaXNOdkh5cUFFaW9zQ0tKcE5yVGEtM3g5eFVYOG1UNFJqUS1VU3RhUENha2p3ZmZpTkV1d0pyRlpNWUlHYzNza2dPX0Nwc0JSODcyR0VCZUZWYWhIcFh5ejlONVR5VlREc1E1WENBU2V4QUpyajg3MGY2Vk9QeXpoT3FRSGZzeHQxZW5JOVNldUdGRXo5ZTdBTXpfS1RXd2d2SklINUptZnlVenB4bmp0LTJURDBXbFItai1LM0VxamVuMHA0WXRJZTEtODJiM3Nmek96X2JRMmQzM19PTVdhZ0FYX2twR3JqU2tNYVg?oc=5",
+   "source": "USDA (.gov)",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Official USDA release: USDA and HHS propose school lunch reforms and a draft definition of ultra-processed foods under the MAHA agenda.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "6fa8955fb296754c",
+   "title": "MAHA Push Targets ‘Ultra-Processed’ Foods, Overhauls School Lunches",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFpZenRMOFJ0aDJyTlRBaC1jSjZaWHVNWW5QWlhVTVNHU09KRzQ4bHdya0ZVakd0TkVQZGtqOFhYemlmdThjSWZFOGxXX3RkLTdSTEpmVEgySFVMY0lhM1hJVzFjbTNhYVZKeHF0OFo4UElNUW84LUtQVWZRbUZPQnhyS05TRkt2RUJnWWpmanRleDNYelE?oc=5",
+   "source": "AgWeb",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "AgWeb on the MAHA push targeting ultra-processed foods and overhauling school lunches.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "152b32b32ca94d95",
+   "title": "FMI Comments on USDA-HHS Announcement of Ultra-Processed Foods Draft Definition",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGZ2SGp5djlNYVhMUUhoWjZtU2lKOFlXcnhNbXhuNlBfaFdHbm52b2NLUnBGZENHN3RFbGRMMk02dmdRbGpTdDZvN1lzVkhwd1d3Qm9jM0M1YU1DTWRMZHJiQ1NIbVh6MEhYN1ZZVnBFSGZEN0hiRUNhUDVEUGJEUlFaRWlpQi10N1c1eno1ODZwTWR0MWJ2bWZqZEhwcXFxWEJ1cGNvbEpFb19HYjhqaWM2RmNGQVpiejlWZkV5ZVY?oc=5",
+   "source": "Foodmarket",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Food Marketing Institute comments on the USDA-HHS draft ultra-processed food definition.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "40f2e8ec46185a03",
+   "title": "What Actually Counts as an Ultra-Processed Food? Here’s What the Federal Government Has to Say",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzIxNm1tSWVfdEtLTVVoME0wb18tYkNUSlJzYVpGWEFId3JCaGE5bUpheFRRNVRzdVFNVkpFOGZIOXBScTBTb0NPUWFPRWZLaGY5Z3VqQ1RMeEQ5S3ZRdTFmN0ZpaDRxeURyV1JvRXp2U0dXd2ltelNUZHVob292WGg0dTg1M3g4eTFSdXd2azB1NW5z?oc=5",
+   "source": "Food & Wine",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Food & Wine explains what counts as ultra-processed under the federal draft definition.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "a785edcb08ad259e",
+   "title": "USDA/HHS advance MAHA agenda with proposals on school meals and ultra-processed foods",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWRpc2UwaEM0SjJSM2ZXUElXX0dOeXA3TzRsTmNfdW9BbzZWWmxRV0VQZmNDNFFydmxXdjh2MnVZWTI2TGl3OWM1bTRCbzhmREo3dG5DcXhyZ0NwRURTZ1NheTU5MXlTRm1SYXlsQWZUQ2ZNMkFEeWZTOXFhNnBPTllQTUVpb3dVV0ZCeHhBcThaekQ4X0ZpWXBpRF9xWWZybVRmY1BrM3VCYTcwWW5rVEg5djM?oc=5",
+   "source": "The Mighty 790 KFGO",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Radio report on USDA and HHS proposals on school meals and ultra-processed foods.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "e6873e2a2bc95c38",
+   "title": "US Government to Issue Its First Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcC1UNWJXR1I5ZWZzRkt2QkU4VjJKcGp0d1BIWnByZno0aUxIbTZWbFU2SVUtUldZZFlkdWZpNFlxZTZQQlpDRWQ1SWFQV1JVSktXUkhjNkhUcmxhRHNRcU1jRW5qU25FNXJlSXhnUk1ObUdkS1lj?oc=5",
+   "source": "Insurance Journal",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Insurance Journal reports the US government's first ultra-processed food definition.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "e125267857dbe8fc",
+   "title": "US proposes school meal overhaul and ultra-processed food definition",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXZQcHBiZGk5WW55b0lqUmY3aE5vM1RwTjJzNWdmWlZYYWxrLV9BX3g3NWJzUjBrdVVodnE5blIwQ01wNnFIU1dKQVBYVnR2ODNiYkhKVDdiMENhZk54ZTRTWFJ3RVhDbkRvNUxCWElOYXdENEY2MjNHa3NQZHZhMV85MnJVTFh6Q2xQWk4zUUNrMFFseWlVZE5RV0YxRk9yV1E5emNtLVRNVi1Yczk5d0NmTFlKTkU?oc=5",
+   "source": "New Food",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "New Food reports the US school meal overhaul and proposed ultra-processed food definition.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "3d7abca1a2ec26c1",
+   "title": "Ultra-Processed Food Definition Draws Industry Pushback",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMzBYX2tJcFNFLWZ3VVZsUGFWZlNZNHhIaDB5TWZpNjJIcXRLTlE0cmo4eWZkOHdPNDItanF1WnNGWGhrUlA2WWJPT0tzMXJoNmthZ2hSTzlQZnAxRXZ6UXJ5WDhyRWxyVHZyZnlEa2xoT2V4dmZTeGx5aU83ZVNkdkczVE5qdGtLTDBIRXV2WGJrV0lVT1RFRXZoR2Q?oc=5",
+   "source": "The Food Institute",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The Food Institute reports industry pushback on the ultra-processed food definition.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "3291b3448c7d873c",
+   "title": "US proposes ingredient-based definition of ultra-processed foods for research",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlJTY2JJS0kwUi1uN1RxaXp3dGQ5U19kbjRjaWRGd2hNaDI1UlJTdmdXeFk0SGNZR3VFSEg4QUFyZkRwWFRLYzdBRU9yZ1Z5TUNnS2RHYlM0ekFoRHMzZkpRcTdTRFFmcTN0NDhFQmplWFVGb3ZxWlcyc0ZXb1o2SlNZN2lyS1ZIbU5JRW8yNl85aVFzWUlqRDZFNFhaNlNnOHhId1pFZUMxVDhvdUE?oc=5",
+   "source": "Protein Production Technology International",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The US proposed an ingredient-based definition of ultra-processed foods, initially for research use.",
+   "why": "The first federal UPF definition could pull many industrial breads, cakes, fillings and chocolate products into the 'ultra-processed' bucket, so Puratos should map which of its ingredients trigger the definition and prepare clean-label alternatives for US customers.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "15401369a1c62725",
+   "title": "Effects of a Sourdough-Fermented Multi-Ingredient Functional Bread on Glycemic and Inflammatory Outcomes in Streptozotocin-Induced Diabetic Mice",
+   "url": "https://doi.org/10.3390/ijms272310909",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 0,
+    "Chocolate": 0
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Health & Nutrition",
+   "region": "Europe",
+   "summary": "Italian mouse study finds a commercial multi-ingredient sourdough bread (Primus) blunted blood-glucose spikes and inflammation versus yeast-leavened wholemeal bread in diabetic mice.",
+   "why": "Adds preclinical evidence for sourdough health claims, supporting Sapore sourdough positioning and functional bread concepts in Bakery.",
+   "image": "",
+   "entities": [
+    "University of Ferrara",
+    "University of Milan",
+    "University of Modena and Reggio Emilia",
+    "Primus"
+   ]
+  },
+  {
+   "id": "6abe71c5646de561",
+   "title": "Sequential LAB/yeast backslopping fermentation for upgrading brewer’s spent grain into a fermented bakery ingredient with sourdough-like properties",
+   "url": "https://doi.org/10.1016/j.afres.2026.102926",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Global / Unknown",
+   "summary": "Researchers used sequential lactic acid bacteria and yeast backslopping to turn brewer's spent grain into a fermented bakery ingredient with sourdough-like properties.",
+   "why": "Upcycled spent grain with sourdough functionality fits Puratos's sourdough and sustainability agenda, a possible Bakery ingredient or partnership.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "b0e133669e09574b",
+   "title": "From Sugar Replacement to Functional Reconstruction: Sugar Functionality Reconstruction System (SFRS) — Scientific Foundations, Practical Formulation and Industrial Applications",
+   "url": "https://doi.org/10.5281/zenodo.24730228",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-01",
+   "day": "2026-12-03",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Global / Unknown",
+   "summary": "White paper from Sureka Sweet describing a modular 'sugar functionality reconstruction' system that rebuilds sweetness, bulk and structure separately rather than using fixed sugar-replacer blends.",
+   "why": "A modular approach to sugar reduction is relevant to Patisserie fillings and Chocolate reduced-sugar ranges, and Sureka Sweet is a possible supplier to watch.",
+   "image": "",
+   "entities": [
+    "Sureka Sweet"
+   ]
+  },
+  {
+   "id": "192efcb8fd1b8f0d",
+   "title": "Uniform Compliance Date for Food Labeling Regulations",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+   "source": "Federal Register (Rule)",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA set 1 January 2030 as the uniform compliance date for food labelling rules published from 2027 through 2028.",
+   "why": "Gives Puratos and its US customers a fixed date to plan label changes, including any upcoming front-of-pack or ultra-processed labelling rules.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "d99ff420ce12fe81",
+   "title": "Study flags serious mycotoxin risks in EU bakery products and cereals",
+   "url": "https://www.foodnavigator.com/Article/2026/12/02/serious-mycotoxin-alerts-rise-in-cereals-and-bakery-products/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 4,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Shelf-life & Food Safety",
+   "region": "Europe",
+   "summary": "Study counts 191 serious mycotoxin alerts in EU cereals and bakery products between 2020 and 2024.",
+   "why": "Persistent mycotoxin risk in cereals is a supply and safety issue for Bakery ingredients and a case for stronger raw-material testing.",
+   "image": "https://www.foodnavigator.com/resizer/v2/MX7FMZMXCBC7BNCZ5LF73WWF74.jpg?auth=22575614d387695c92211233955d70bce608b0ca353fafde6fcb6ffb40a5ef8c&smart=true&width=2120&height=1414",
+   "entities": []
+  },
+  {
+   "id": "d6acea1ff6bfec78",
+   "title": "Composition-Guided Selection of the Psyllium Husk Powder Level in a Green Buckwheat–Corn Gluten-Free Bread: Dough Rheology, Fermentation, Bread Quality, and In Vitro Starch Hydrolysis",
+   "url": "https://doi.org/10.3390/foods15234360",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 1,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Health & Nutrition",
+   "region": "Europe",
+   "summary": "Kazakh-Polish study finds 5% psyllium husk gives the best gum-free gluten-free bread from green buckwheat and corn flour, raising fibre and lowering predicted glycaemic index.",
+   "why": "Gum-free psyllium formulation data supports Bakery gluten-free mixes and high-fibre, clean-label improvers.",
+   "image": "",
+   "entities": [
+    "AGH University of Krakow",
+    "S.Seifullin Kazakh Agro Technical University",
+    "Shakarim University"
+   ]
+  },
+  {
+   "id": "6f6da316347a534e",
+   "title": "Bifidobacterium adolescentis fermentation alleviates long-chain inulin-induced quality deterioration in steamed bread: Effects on dough rheology, protein conformation, crystallization, and thermal properties of starch.",
+   "url": "https://doi.org/10.1016/j.ijbiomac.2026.155479",
+   "source": "Europe PMC",
+   "kind": "paper",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 0,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Fermentation & Enzymes",
+   "region": "Asia-Pacific",
+   "summary": "Chinese study shows adding Bifidobacterium adolescentis to dough offsets the volume and texture loss caused by adding long-chain inulin fibre to steamed bread.",
+   "why": "Microbial fermentation as a way to carry high fibre loads without quality loss is relevant to Bakery fibre-enriched bread and sourdough solutions.",
+   "image": "",
+   "entities": [
+    "Henan University of Science and Technology",
+    "Hefei University of Technology"
+   ]
+  },
+  {
+   "id": "e9893e107bfbbe79",
+   "title": "The effect of psyllium and spreading butter on gluten-free bread texture and bolus properties: Pathways to improve sensory and nutritional quality",
+   "url": "https://doi.org/10.1016/j.foodchem.2026.152425",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2027-01",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 1,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Flavour, Texture & Sensory",
+   "region": "Global / Unknown",
+   "summary": "Study on how psyllium and spreading butter change gluten-free bread texture and how it breaks down in the mouth.",
+   "why": "Texture and sensory know-how for gluten-free bread is relevant to Bakery gluten-free mixes.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "48b9602177e8effb",
+   "title": "Antifungal capacities of lactic acid bacteria from Algerian Kemaria cheese: a potential bioprotective strategy for bakery products and perishable fruits",
+   "url": "https://doi.org/10.6084/m9.figshare.35199658",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Shelf-life & Food Safety",
+   "region": "Europe",
+   "summary": "Lactic acid bacteria isolated from an Algerian cheese (L. plantarum AM36, AM39) inhibited moulds in sourdough bread and fruit, with heat-stable antifungal metabolites.",
+   "why": "Heat-stable antifungal LAB strains are candidates for clean-label mould inhibition in Bakery sourdough and shelf-life solutions.",
+   "image": "",
+   "entities": [
+    "Free University of Bozen-Bolzano",
+    "University Frères Mentouri Constantine 1"
+   ]
+  },
+  {
+   "id": "ac9625c57c1c3f5a",
+   "title": "Islands Chocolate owns its cocoa farms so it can prove what other brands only claim",
+   "url": "https://www.thecheckout.eu/article/islands-chocolate-owns-its-cocoa-farms-so-it-can-prove-what-other-brands-only-claim",
+   "source": "www.thecheckout.eu",
+   "kind": "news",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Global / Unknown",
+   "summary": "Islands Chocolate owns its cocoa farms so it can prove traceability claims other brands only make.",
+   "why": "Vertically integrated farm-to-bar traceability is a competitive benchmark for Belcolade's cocoa sourcing claims.",
+   "image": "https://cdn.sanity.io/images/u6qoa260/production/78302647cd9331ad368245cbe064c4f8f1052a34-1440x720.jpg?rect=35,0,1371,720&w=1200&h=630&q=80&fit=max&auto=format",
+   "entities": [
+    "Islands Chocolate"
+   ]
+  },
+  {
+   "id": "28e217ce8efd2f60",
+   "title": "FDA Sets January 1, 2030 Uniform Compliance Date for 2027-2028 Food Labeling Rules",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWFYNXN6ZWhsUzlnaEFhWG1rNG11ckJvcUVfUXVnNU95eEg0dmw2ZHpPOHpjaXF1WWJoWmtXbXZCWDd6Ql9ySU5wdWFxUmZrVVNiUkt6NHpLMEZxRVRMbzhVNUpFbF9GcnBPbUtDSFNoVER4bUhaRzJQcUdtQ2RHbFdB?oc=5",
+   "source": "CASRAI",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Coverage of FDA setting 1 January 2030 as the compliance date for 2027-2028 food labelling rules.",
+   "why": "Sets the planning horizon for US label updates on Puratos and customer products.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "a5a524ad4e52993a",
+   "title": "FDA Announces Uniform Compliance Date for New Food Labeling Requirements",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2VnWHM4N2s0Nk9Sa3pOYkVpS1oxdkxRVFJEUklqRkt3bEdnWTFxeU1tc29iWldPeWJBd2s4eWVZc2dEX3pTcjRYVlU1cUtXaWZPbGEtQkF1MHR3Q3VWSU1CZlpWLW5DbHp1dW1yN1U2bG02aXBiZlFqYlBRQlNzLTRzcldIR3JwY3NpU2lGOTF5OWpiaHQ3em5HWTRLb0NxaWc5LU1kcFB4c1plZ2FZOUVEaWdrUQ?oc=5",
+   "source": "Food Safety Magazine",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Food Safety Magazine reports FDA's new uniform compliance date for food labelling requirements.",
+   "why": "Sets the planning horizon for US label updates on Puratos and customer products.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "a3fe1dc8f15d8da9",
+   "title": "FDA Issues Uniform Compliance Date For Food Labeling Regulations",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUXRmY3UyMEd2a2xrd1RPX3BOR0ktV3V1X0xHWFZQZDJXd3FXTnBWV0pUdGRtNml3LU5nVUNOZ01ITnlMQ1U5bnNvVGFLbXN4Y1lpbWNvN21wLUh1MVIxNTV4eWpBWndZZGt2Ykd0d2FVZmZOb0FtR1NQbFAtbXZzdFBta2ZicVBRcVJ1SnpvbUh3NXZLakZybS1GOElQS0F5U0RnZU1TRThOUE4yRXUwV1RyNDA1T3V3bVdpVmt4YXlJR2J0Y1hybU84Mk91TGM?oc=5",
+   "source": "TradingView",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Report of FDA's uniform compliance date for food labelling regulations.",
+   "why": "Sets the planning horizon for US label updates on Puratos and customer products.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "2a7e117ff2d5520c",
+   "title": "Meat Institute Issues Statement on HHS Proposed Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNWVGRUd2U1k3dDFNWFp2c1ZtcE40VjJKRVNaVWJwTkxYem51TVYyUmxtOFlQZWFPaW5RVWNDSk40cUFTNjVpRXlXSG41MnQ3Z21BNFF0c1pjZzRqem8yNDhOdXRKeGZyM2R2SGtZQ3hQVy1EZ1NDXy1TRHFtNjZUN29GVkgwWEtKSExjNWc1SDR2VE5uVFNTREJfLW9LSWgtdXBha1NyakVkLUlnVUUyR3FVQVB0Qy1wd2lmZTBwdFhLRHh0Unc?oc=5",
+   "source": "Foodmarket",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Meat Institute statement on the HHS proposed ultra-processed food definition.",
+   "why": "Industry reaction shows the definition will be contested; Puratos should follow the comment period for bakery-relevant ingredients.",
+   "image": "",
+   "entities": [
+    "Meat Institute",
+    "HHS"
+   ]
+  },
+  {
+   "id": "20d00c88b25eb360",
+   "title": "Ultra-Processed Foods: Trump's New Policy Could Reshape Agriculture",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYV9ITzVObG1YcktTa3oybGZINjhWckZYVUNsUlpDSHkyc1V1d0NyOXZRLUdEam5OWTV3VG9US1pXc3ZBdmdSaEVyVENicnRsTjNVcjF6YWFJOXJLR3BRX3N5ZmUxUVRReUU4X0dkM0hRT0FXbGZZc1BGODlRQ3JxS2ZtMmVDNlNNUVREX212Q2NSclFUc0pEY3VWak1lOTBvdDJF?oc=5",
+   "source": "AgroLatam",
+   "kind": "regulation",
+   "published": "2026-12-02",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 4,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Commentary on how the US ultra-processed food policy could reshape agriculture.",
+   "why": "Context on the US ultra-processed definition that may affect demand for Puratos's industrial customers.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "04f4460a72d9cd0d",
+   "title": "Hochul Vetoes Food Additive Safety Bill",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWFab2x2QXpyTExUZDdHby1SWWlYMmpqRHlTbjhxMDllSFlnUGxoOThOUzBSTmJIcVV3WkE0OTkzZHNCeGZhSlBJZHRMdjdaYmJKVmdqNDhCN0Q2dUZVN3lwLTJGcVZ3Y2wwWHgxUzNRTmZMRjdlOEF3aTVpLVVjcmZHMTJwYWthNjNESQ?oc=5",
+   "source": "Wisevoter",
+   "kind": "regulation",
+   "published": "2026-12-03",
+   "day": "2026-12-03",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 5
+   },
+   "relevance": 5.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "New York Governor Hochul vetoed a food additive safety bill.",
+   "why": "Removes, for now, a state-level additive disclosure requirement that would have affected ingredient suppliers selling into New York.",
+   "image": "",
+   "entities": [
+    "New York State"
+   ]
+  }
+ ]
+}
