@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-14",
+ "headline": "3 states curb SNAP for desserts; LACTEM tunes cocoa butter crystals; oat side-stream fibres",
+ "summary": [
+  "Florida, Missouri and Montana have added prepared desserts to SNAP restrictions, so US customers selling cakes and pastries in those states should check which products are affected.",
+  "An Oklahoma bill to ban Red 40 and other dyes in school meals extends the state dye-ban trend, keeping dye-free icings, fillings and decorations a priority.",
+  "A Food Chemistry study shows the emulsifier LACTEM (E472b) alters cocoa butter crystallization, a lever Belcolade could test for tempering and bloom control.",
+  "A Teagasc review maps upcycled oat hulls, bran and drink pulp as fibre ingredients, a possible partner route for fibre-enriched bakery.",
+  "A clean-label additives market outlook to 2035 points to retailer mandates and fermentation platforms as growth drivers, supporting Puratos's enzyme and sourdough pitch."
+ ],
+ "scanned": 20,
+ "items": [
+  {
+   "id": "d38b2b44f1790e7a",
+   "title": "Effect of LACTEM (E472b) on the crystallization and polymorphism of cocoa butter",
+   "url": "https://doi.org/10.1016/j.foodchem.2026.152665",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2027-02",
+   "day": "2026-12-14",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 4,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Global / Unknown",
+   "summary": "A Food Chemistry study of how the emulsifier LACTEM (E472b) changes cocoa butter crystallization and polymorph formation.",
+   "why": "LACTEM could help Belcolade control tempering, bloom resistance or crystallization speed in chocolate and coatings, worth testing against current emulsifier systems.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "f7312294cb15f4c7",
+   "title": "Florida, Missouri and Montana Add Prepared Desserts to Their SNAP Food Restrictions, Alongside Candy and Sweetened Drinks",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTkViTTQ4bm9PVUVGMzNqYktLdjc5VjZfaFhudkhKNDhnUERpOWFsUko2WU54MVM4R2pPVTROb3FWbEtEdmU0MEU3c1JfWnAyNGhPcmpjQVRsVld2bXE1eU83aE5FNTVmS0g2RGlmUzdlWEFUWk5rZjllZXZFdksxQXpQQUtCdGxHc0RPY1daSXl5Vy0zaHV4NmJxU3VyenptRGdhUnhEOHRBbVNhako4NmhYRmlmaDR3QU04RUM3Q01pLXZzcnY5MHdqaGlISDRxYm5wLUF2WWFJaUkzR3lfTkFqdEtNaVItOXFSTDBNM3BZTFF2U21yLXdFamtnaGItSjRSRlZpY1p4ZjJ1WWtHMWltWQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "kind": "regulation",
+   "published": "2026-12-12",
+   "day": "2026-12-14",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 8,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Florida, Missouri and Montana have added prepared desserts to their SNAP purchase restrictions alongside candy and sweetened drinks.",
+   "why": "US customers selling cakes, pastries and sweet goods in these states lose SNAP-eligible sales; sales teams should map which products fall under 'prepared desserts' and watch for other states copying the rule.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "83357558e2dda905",
+   "title": "Embarking on a zero-waste approach employing valorization of oats production and processing side streams.",
+   "url": "https://doi.org/10.1080/10408398.2026.2773919",
+   "source": "Europe PMC",
+   "kind": "paper",
+   "published": "2026-12-12",
+   "day": "2026-12-14",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Europe",
+   "summary": "A Teagasc-led review of upcycling oat side streams (hulls, bran, straw, beverage pulp) using enzymatic, thermal and biotech processing, including their market readiness.",
+   "why": "Oat bran and oat-drink pulp are candidate upcycled fibre ingredients for Bakery, and Teagasc is a possible partner for fibre-enrichment work.",
+   "image": "",
+   "entities": [
+    "Teagasc",
+    "South East Technological University",
+    "University of Novi Sad"
+   ]
+  },
+  {
+   "id": "7f11fe004e532c88",
+   "title": "Red 40 off the menu? Bill would ban certain food dyes, additives in students' meals",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFhtWDNVakIzYTZqblN5WmszelBEdWY2SHM2WkZselRVbDUxcHVYMW5aQzdVZXFKdTcyYmtCS2pjMEViX1NtOWFCdGxPMWlDMGU1YWR4OVdaUXQyY0YwU2lOTlRJVGxCcDUwajFpWXlEZ0tGQ3NwdDJmeWctbm5IektlS2pTMjNjVXVuZTFNM05FT1I0UEFVSmU4TjBBUy1KOFYw?oc=5",
+   "source": "Tulsa World",
+   "kind": "regulation",
+   "published": "2026-12-13",
+   "day": "2026-12-14",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "An Oklahoma bill would ban Red 40 and certain other dyes and additives from student meals.",
+   "why": "Adds to the wave of state dye bans: customers supplying schools will need dye-free versions of coloured icings, fillings and decorations.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "8e8ed5eddd7c944a",
+   "title": "Clean Labelled Food Additives Market To 2035: Retailer Mandates and Fermentation Platforms Drive Expansion - News and Statistics",
+   "url": "https://www.indexbox.io/blog/clean-labelled-food-additives-market-forecast-to-2035-retailer-mandates-and-fermentation-platforms-drive-expansion/",
+   "source": "IndexBox",
+   "kind": "news",
+   "published": "2026-12-13",
+   "day": "2026-12-14",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "A market report forecasts growth in clean-label food additives to 2035, driven by retailer mandates and fermentation-based ingredient platforms.",
+   "why": "Supports Puratos's clean-label enzyme and fermentation positioning, with retailer mandates as a sales argument for improvers and sourdough.",
+   "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-clean-labelled-food-additives-market-analysis-forecast-size-trends-and-insights-1797190886.webp",
+   "entities": [
+    "IndexBox"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-13",
+ "headline": "Sweet proteins advance: FDA clears thaumatin II, Pentasweet's $70m brazzein; GRAS comments extended",
+ "summary": [
+  "FDA issued a 'no questions' letter for Nambawan's plant-seed thaumatin II, giving Patisserie and Chocolate a new US-legal sweet protein to trial in sugar-reduced fillings, icings and chocolate.",
+  "Pentasweet's $70m scale-up of brazzein signals sweet proteins are moving toward commercial volumes, so Puratos should line up supply talks and application tests.",
+  "FDA gave 30 more days for comments on its proposed GRAS rule ending self-affirmed GRAS; Regulatory should use the window to file comments covering enzymes, flavours and fibres.",
+  "Clean-label demand is forecast to drive sourdough starter culture growth to 2035, supporting continued investment in Sapore and fermentation offers for industrial bakers.",
+  "Givaudan launched an AI innovation platform and KUFOS showed a jackfruit-seed chocolate, reminders to benchmark Puratos's digital R&D and cocoa-extender work."
+ ],
+ "scanned": 54,
+ "items": [
+  {
+   "id": "3103dd3fff9880c0",
+   "title": "Sourdough Starter Cultures Market To 2035: Clean-Label Demand Fuels Expansion - News and Statistics",
+   "url": "https://www.indexbox.io/blog/sourdough-starter-cultures-market-forecast-to-2035-driven-by-clean-label-bakery-demand/",
+   "source": "IndexBox",
+   "kind": "news",
+   "published": "2026-12-12",
+   "day": "2026-12-13",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Fermentation & Enzymes",
+   "region": "Global / Unknown",
+   "summary": "Market report forecasting growth of sourdough starter cultures to 2035, driven by clean-label demand.",
+   "why": "Supports investment in Sapore sourdough and clean-label fermentation offers for industrial bakers.",
+   "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-sourdough-starter-cultures-market-analysis-forecast-size-trends-and-insights-1797073584.webp",
+   "entities": [
+    "IndexBox"
+   ]
+  },
+  {
+   "id": "4b70625b50a7d697",
+   "title": "🎥 Sweet proteins enter the scale-up phase: Pentasweet’s $70m bet on brazzein",
+   "url": "https://agfundernews.com/%f0%9f%8e%a5-sweet-proteins-enter-the-scale-up-phase-pentasweets-70m-bet-on-brazzein",
+   "source": "agfundernews.com",
+   "kind": "news",
+   "published": "2026-12-11",
+   "day": "2026-12-13",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 8,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Asia-Pacific",
+   "summary": "Pentasweet is scaling brazzein sweet protein production with a $70m investment as several sweet-protein companies compete.",
+   "why": "Sweet proteins are a near-term sugar-reduction lever for fillings, creams and chocolate; Pentasweet is a supply or partnership target.",
+   "image": "https://www.youtube.com/embed/Kmdrl9uI7OI",
+   "entities": [
+    "Pentasweet",
+    "AgFunderNews"
+   ]
+  },
+  {
+   "id": "73bf182eddeaf185",
+   "title": "Effects of Black Rice Flour Substitution on Gluten-Free Cake Quality and Functional Properties",
+   "url": "https://doi.org/10.54975/isubuzfd.2009098",
+   "source": "OpenAlex",
+   "kind": "paper",
+   "published": "2026-12-11",
+   "day": "2026-12-13",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 7,
+    "Chocolate": 1
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Health & Nutrition",
+   "region": "Middle East & Africa",
+   "summary": "Turkish study replacing white rice flour with black rice flour in gluten-free cakes; 50% substitution raised fibre and antioxidants with limited texture loss and good acceptability.",
+   "why": "A usable formulation benchmark for fibre-enriched, coloured gluten-free cake mixes in Patisserie.",
+   "image": "",
+   "entities": [
+    "Amasya University"
+   ]
+  },
+  {
+   "id": "9d19bfa7c0b1a084",
+   "title": "Adaptive genetic variation for climate and soil resilience breeding in the chocolate tree, cacao (Theobroma cacao L.)",
+   "url": "https://doi.org/10.1007/s10342-026-01975-6",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-12",
+   "day": "2026-12-13",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Gene-environment association study of 157 wild Amazonian cacao genotypes identifying genetic variation linked to drought, heat and soil tolerance for breeding climate-resilient cacao.",
+   "why": "Climate-resilient cacao breeding underpins long-term Belcolade supply security and Cacao-Trace sourcing.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "f4ba3182a235f1af",
+   "title": "KUFOS turns jackfruit seeds into fibre-rich chocolate",
+   "url": "https://food.economictimes.indiatimes.com/news/food-tech-innovation/kufos-turns-jackfruit-seeds-into-fibre-rich-chocolate/136660237",
+   "source": "food.economictimes.indiatimes.com",
+   "kind": "news",
+   "published": "2026-12-11",
+   "day": "2026-12-13",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 2,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Asia-Pacific",
+   "summary": "Kerala University of Fisheries and Ocean Studies (KUFOS) developed a fibre-rich chocolate using jackfruit seeds as a partial cocoa or filler substitute.",
+   "why": "Jackfruit-seed chocolate adds to the cocoa-extender toolbox Belcolade could evaluate amid high cocoa prices.",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136660237,imgsize-46144,width-1200,height=627,overlay-etfood,resizemode-75/news/food-tech-innovation/kufos-turns-jackfruit-seeds-into-fibre-rich-chocolate.jpg",
+   "entities": [
+    "KUFOS"
+   ]
+  },
+  {
+   "id": "ca79450d9c37e05e",
+   "title": "FDA Issues 'No Questions' Letter on Plant-Seed Thaumatin II Sweetener From Nambawan Spain",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbkNYNHJZNjdvbmtpZWZ3UUNxT1FUXzZpczgyMEg4dFd1NWdmeU83VzFKMTdoOTlXdWJzREo0VWl3alRPY2c1a0RKSHdCdTU5bDNkbTN3R0FqUEJ6UWVmQzFXREY5dGFhV0I4UFZfbF8tN0c5WDBFSVVzeXljYXdIN3k5Yk1zMDV5U0xNOUhfTQ?oc=5",
+   "source": "Wisevoter",
+   "kind": "regulation",
+   "published": "2026-12-11",
+   "day": "2026-12-13",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "Europe",
+   "summary": "FDA issued a 'no questions' GRAS letter for thaumatin II sweet protein produced in plant seeds by Nambawan (Spain).",
+   "why": "Opens a US-legal sweet-protein option for sugar reduction in fillings, icings and chocolate; Patisserie and Chocolate R&D should request samples.",
+   "image": "",
+   "entities": [
+    "FDA",
+    "Nambawan"
+   ]
+  },
+  {
+   "id": "2a8cdf2ac7957686",
+   "title": "GRAS rule comments get additional 30 days",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVN4aVJfdnN6cVg5SzNFZ3JoRW14YmpHSkxoNnQxb1JXOTgyd2VDRTB5bzBDSUFUYzctRG01S1BkcVFFa20tM0U5NVVUUHFHVERISzBjS3ZoTXFGX1JhVnVSdEUyUW1Lb3ZnZi1KSWVCa1RZRjZRb1pYUDNVU2xubk1kZmp1SXlidEF4Sw?oc=5",
+   "source": "meat+poultry",
+   "kind": "regulation",
+   "published": "2026-12-11",
+   "day": "2026-12-13",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA extended the comment period on its proposed GRAS rule, which would end self-affirmed GRAS, by 30 days.",
+   "why": "Ingredients relying on self-affirmed GRAS (enzymes, flavours, fibres) face mandatory notification; Regulatory should file comments within the extended window.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "5b5c9a8b6e944910",
+   "title": "Development and optimization of gluten-free bread fortified with spent coffee grounds as a sustainable functional ingredient",
+   "url": "https://doi.org/10.1007/s10068-026-02414-3",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-12",
+   "day": "2026-12-13",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Global / Unknown",
+   "summary": "Paper on developing and optimising gluten-free bread fortified with spent coffee grounds as an upcycled functional ingredient.",
+   "why": "Upcycled coffee grounds as a fibre/colour ingredient could feed Bakery's gluten-free and sustainability pipeline.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "e5e3f942ea7704eb",
+   "title": "Numerical and experimental analysis of a charcoal-fired cocoa dryer operated in intermittent mode",
+   "url": "https://doi.org/10.1016/j.sciaf.2026.e03826",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2027-03",
+   "day": "2026-12-13",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Middle East & Africa",
+   "summary": "Numerical and experimental study of a charcoal-fired cocoa bean dryer run intermittently.",
+   "why": "Better farm-level drying affects bean quality and flavour consistency in Belcolade's origin supply chains.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "9469cdbd77381927",
+   "title": "Golden Kiwi: The Fruit Tipped to Become 2027's Next Flavour Obsession",
+   "url": "https://www.insighttrendsworld.com/post/golden-kiwi-the-fruit-tipped-to-become-2027-s-next-flavour-obsession",
+   "source": "InsightTrendsWorld",
+   "kind": "news",
+   "published": "2026-12-12",
+   "day": "2026-12-13",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 2,
+    "Patisserie": 6,
+    "Chocolate": 2
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Flavour, Texture & Sensory",
+   "region": "Global / Unknown",
+   "summary": "Trend piece tipping golden kiwi as a breakout flavour for 2027.",
+   "why": "A flavour cue for Patisserie fruit fillings and glazes and for Taste Tomorrow tracking.",
+   "image": "https://static.wixstatic.com/media/9d60f9_d7d8d184dad64a0f8f1d78c2c34c25ca~mv2.png/v1/fill/w_1024,h_1024,al_c,q_90/9d60f9_d7d8d184dad64a0f8f1d78c2c34c25ca~mv2.png",
+   "entities": [
+    "InsightTrendsWorld"
+   ]
+  },
+  {
+   "id": "5858fe9332f25449",
+   "title": "Givaudan launches AI platform to accelerate innovation",
+   "url": "https://www.snackandbakery.com/articles/116802-givaudan-launches-ai-platform-to-accelerate-innovation",
+   "source": "Snack Food & Wholesale Bakery",
+   "kind": "news",
+   "published": "2026-12-11",
+   "day": "2026-12-13",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Digital & AI",
+   "region": "Europe",
+   "summary": "Givaudan launched an AI platform to speed flavour and product innovation.",
+   "why": "A key flavour supplier and competitor is scaling AI-led formulation; benchmark against Puratos's own digital R&D tools.",
+   "image": "https://www.snackandbakery.com/ext/resources/2026/12/11/atom-screenshot-givaudan.png?height=635&t=1797002288&width=1200",
+   "entities": [
+    "Givaudan"
+   ]
+  }
+ ]
+}

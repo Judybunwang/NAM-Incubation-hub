@@ -1,0 +1,538 @@
+{
+ "date": "2026-12-07",
+ "headline": "US proposes ultra-processed food definition; sweet protein gets FDA GRAS nod",
+ "summary": [
+  "HHS and USDA proposed a federal definition of ultra-processed food alongside school lunch changes; it has no immediate legal effect, but Bakery, Patisserie and Chocolate should check which formulations would qualify and consider commenting.",
+  "A sweet protein received an FDA GRAS 'no questions' letter, opening a near-term sugar-reduction option for chocolate, fillings and glazes worth trialling.",
+  "Mars and Barry Callebaut launched a joint Ecuador cocoa initiative while UK chocolate prices doubled on climate-hit harvests, keeping cocoa supply and cost-saving solutions top of mind for Belcolade.",
+  "CSPI and Consumer Reports are campaigning on additives that skipped FDA review via self-affirmed GRAS, and Arkansas has a school additive ban; inventory self-affirmed GRAS ingredients now.",
+  "Meala FoodTech's multifunctional pea protein egg replacer is a potential partner for Patisserie cakes and fillings."
+ ],
+ "scanned": 76,
+ "items": [
+  {
+   "id": "da73c7b8ce611cd7",
+   "title": "Mars, Barry Callebaut partner on Ecuador cocoa initiative",
+   "url": "https://www.bakingbusiness.com/articles/67350-mars-barry-callebaut-partner-on-ecuador-cocoa-initiative",
+   "source": "Baking Business",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 2,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Mars and Barry Callebaut have partnered on a cocoa initiative in Ecuador.",
+   "why": "A competitor (Barry Callebaut) deepening Ecuador sourcing with Mars; Chocolate should watch for supply and sustainability-claim implications.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/12/07/120726_AdobeStock_Red-Coca.jpg?height=635&t=1796659024&width=1200",
+   "entities": [
+    "Mars",
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "8ad553198ec6024f",
+   "title": "USDA & HHS Propose School Lunch Changes, New Definition for Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTNIYWlONDBVZlJlSllVaTluYTVZTTN2SnJINnFnLVM0WU5xaWJ5NjlNXzFYR3J3RTJ6OHZxS0tLZ0haeVUtR0RaZnk3RXczWUNzZE12TDdrSXU4QWx2cTdvRFdHUUFqUzBsUlhNTVFpMklxRWFmUzM2UDZuaHFqZE5tZFVPUW5kcncxVHVSZDVCUnJ4VEtRS1h1Znk0OC1Rb0x2WTJnaENBSGR6cUZmcw?oc=5",
+   "source": "KCHA News",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA and HHS proposed school lunch changes alongside a new federal definition of ultra-processed foods.",
+   "why": "School meal limits and a UPF definition affect Bakery customers supplying breads and sweet goods to schools; review which formulations would count as ultra-processed.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "e39f18a06c7c3c72",
+   "title": "Ultra-Processed Food Gets An Official Definition, And School Meals Could Get More Protein",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSmxKS09yT0p3R0RUYmhQR21wQzR1SzBFNVRlc2pNZ0tmQkl5RjQwU21qUktmQ2l6X3BBRk04X3ZZQVd2S0JyWlVncjgxUFFaeXd2Y3dOWlFZeG1HazFtRUtGQ3B4OWNnbnRkbFhxbkJ2WEtUanRZU2ROaDl0RlFVanhXcWpiWEVtQzRLT0VmZGtIeDl5Z0VYM01pSTF3dm9MNVFfZ0dtVXBUaGVMbE1qWGFzN3BSWXRJRzdCWkNTVWVKRkM2NkE?oc=5",
+   "source": "Neurology Advisor",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Ultra-processed food gets a proposed official US definition, and school meals could get more protein.",
+   "why": "Key policy shift for all units: products defined as ultra-processed could face school-meal limits and labelling pressure; plan clean-label reformulation.",
+   "image": "",
+   "entities": [
+    "USDA",
+    "HHS"
+   ]
+  },
+  {
+   "id": "a55576e1aa57cbeb",
+   "title": "How Meala FoodTech is Redefining Egg Replacement with Multifunctional Pea Protein",
+   "url": "https://nuffoodsspectrum.asia/interviews/46/6890/how-meala-foodtech-is-redefining-egg-replacement-with-multifunctional-pea-protein.html",
+   "source": "NUFFOODS Spectrum ASIA",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 8,
+    "Chocolate": 1
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "Asia-Pacific",
+   "summary": "Meala FoodTech is developing a multifunctional pea protein designed to replace eggs in foods.",
+   "why": "A potential egg-replacement partner for Patisserie cakes and fillings and for Bakery sweet goods.",
+   "image": "https://nuffoodsspectrum.asia/uploads/articles/hadar_ekhoiz_ceo_and_co_founder_meala_foodtech_-6890.jpg",
+   "entities": [
+    "Meala FoodTech"
+   ]
+  },
+  {
+   "id": "14e2ca8eaca1b3b2",
+   "title": "Sweet protein receives FDA ‘no questions’ letter",
+   "url": "https://www.bakingbusiness.com/articles/67349-sweet-protein-receives-fda-no-questions-letter",
+   "source": "Baking Business",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 8,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "North America",
+   "summary": "A sweet protein ingredient received an FDA GRAS 'no questions' letter.",
+   "why": "Clears a high-intensity sweet protein for US use, a near-term sugar-reduction option for Chocolate and Patisserie fillings and glazes; identify the supplier for trials.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/12/07/120726_Unsugar.jpg?height=635&t=1796657233&width=1200",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "9da8457ddba6c4f9",
+   "title": "Fermentation system configuration shapes the volatile and lipid signatures of Amazonian floodplain cocoa beans (Theobroma cacao L.)",
+   "url": "https://doi.org/10.1007/s00217-026-05385-1",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Study of Amazonian floodplain cocoa in Pará, Brazil, showing that fermentation box design strongly changes acidity, pyrazines and lipid profiles of the beans.",
+   "why": "Gives Chocolate (Belcolade origin and fermentation work) data on how on-farm fermentation setups shape Brazilian cocoa flavour.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "e24a386ab71d5fe9",
+   "title": "Christmas chocolate tub prices double as climate crisis hits cocoa harvests",
+   "url": "https://www.independent.co.uk/news/uk/home-news/christmas-chocolate-tub-prices-increase-cocoa-b3097818.html",
+   "source": "The Independent",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Europe",
+   "summary": "The Independent reports that UK Christmas chocolate tub prices have doubled as climate-driven cocoa harvest losses feed through to retail.",
+   "why": "Consumer-facing cocoa inflation keeps demand high for Belcolade cost-saving options such as compounds, cocoa extenders and alternatives.",
+   "image": "https://static.independent.co.uk/2026/12/07/08/2215479298..?trim=139,0,139,0&width=1200&height=800&crop=1200:800",
+   "entities": [
+    "The Independent"
+   ]
+  },
+  {
+   "id": "b0427be4e39635ae",
+   "title": "HHS/USDA’s Proposed Definition of Ultra-Processed Food Released for Comment; No Immediate Regulatory Impact",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTFKUDZGZjVmRTN4M21EaDhpbWQ1dWE3c3VBSXp1VjZqd1hISmVkTGhMODdwaENQRU1rSmQzbGZGZ1gyMjhaNUpvd190N3pNSE9FczZhdU5nYmx1YmVkOWRoOHJ3czVSRHVCZnptd1dhb016STJJY2FPMGRnNWxLTWJjd2JOemNMY0Z0bmowTG5mcWJlcHdCVjFiVVJzd2NxV1BCSEd3RHNsZ05EZW4wUWZidTNCYkpfcURnUmpaajNxMC1mc19BbjhpMEl0NXJVcFk4aDYzRExqNmVRcTRodEFGWC00V21JdHRLcHpDU0YzcE1QVnhJUDZ4NA?oc=5",
+   "source": "McGuireWoods",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Law firm McGuireWoods notes HHS/USDA's proposed federal definition of ultra-processed food is open for comment but has no immediate regulatory effect.",
+   "why": "Bakery, Patisserie and Chocolate customers' products could fall under a UPF label; track the definition and consider commenting before the deadline.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA",
+    "McGuireWoods"
+   ]
+  },
+  {
+   "id": "9a644eb09280bf49",
+   "title": "Effect of Mixing Protocols on Multi-Scale Quality Formation of Highland Barley–Wheat Composite Puff Pastry",
+   "url": "https://doi.org/10.3390/foods15234411",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-06",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Processing & Automation",
+   "region": "Asia-Pacific",
+   "summary": "Yangzhou University compared three mixing protocols for puff pastry with up to 60% highland barley flour; wrapping barley dough in prehydrated wheat dough before sheeting kept layers and volume best.",
+   "why": "A processing route to high-fibre laminated dough that Bakery and Patisserie could test for fibre-enriched viennoiserie and puff pastry.",
+   "image": "",
+   "entities": [
+    "Yangzhou University"
+   ]
+  },
+  {
+   "id": "cded2f026c37a808",
+   "title": "Christmas chocolate tub prices double as climate crisis hits cocoa harvests | The Independent coverage analysed",
+   "url": "https://newscord.org/watchdog/article/51582175-b878-4956-8eaf-6b88165f37d4",
+   "source": "NewsCord",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Commentary on reports that Christmas chocolate tub prices have doubled as climate change hits cocoa harvests.",
+   "why": "Duplicate coverage of the cocoa price story; shows retail price pressure Chocolate customers face.",
+   "image": "https://newscord.org/watchdog/article/51582175-b878-4956-8eaf-6b88165f37d4/opengraph-image",
+   "entities": [
+    "The Independent"
+   ]
+  },
+  {
+   "id": "ed84e769f07799ea",
+   "title": "How bakery freezing systems should match the product",
+   "url": "https://www.bakingbusiness.com/articles/67344-how-bakery-freezing-systems-should-match-the-product",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Processing & Automation",
+   "region": "North America",
+   "summary": "Baking Business explainer on matching freezer airflow, temperature and dwell time to each baked product to protect texture and shelf life.",
+   "why": "Useful technical context for Bakery's frozen dough and par-baked customers when advising on freezing and improver choice.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/12/07/1207-Intralox.webp?t=1796652160",
+   "entities": []
+  },
+  {
+   "id": "6613a2875fa85bb7",
+   "title": "Multidimensional Quality of Ecuadorian Cocoa Beans Under Contrasting Production and Postharvest Conditions: A Taguchi–Grey Relational Analysis",
+   "url": "https://doi.org/10.3390/fermentation12120573",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-05",
+   "day": "2026-12-07",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 0,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Ecuadorian study ranking cocoa quality across altitude, production system, fermentation length and drying method using Taguchi–grey relational analysis.",
+   "why": "Origin and postharvest data relevant to Chocolate's Ecuador sourcing and fine-flavour cocoa programmes.",
+   "image": "",
+   "entities": [
+    "ESPAM MFL"
+   ]
+  },
+  {
+   "id": "c4a1351dea29f64b",
+   "title": "Unsafe food additives that bypassed GRAS review—and where they lurk",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzJaM0JIVG5qOEpuRUlSVV96QUNlRjdIYmdjclA3V2lfMThrLUl3MGFMRGdDNkgyLUt5d0Y3R1JabktYNVQyUkxKOFRUX0JrVmlBQ3FFOFhJbXBDNENVaGItM005OU9CNEZLSG9GQjdlcndDb0FJbkdBY0pYQkNXbFdnejFKZHgwbVZLams4Q21pZ2doZ0dLQw?oc=5",
+   "source": "Center for Science in the Public Interest",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "CSPI lists food additives that entered the market via self-affirmed GRAS without FDA review and the products containing them.",
+   "why": "Adds pressure behind FDA's GRAS reform; all units should inventory self-affirmed GRAS ingredients in their ranges.",
+   "image": "",
+   "entities": [
+    "CSPI",
+    "FDA"
+   ]
+  },
+  {
+   "id": "0040e399a7e4faa4",
+   "title": "NTF Statement on Proposed Federal Definition of Ultra-Processed Foods (UPF).",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1dtNkdHaGhJbWtxMUtBTE5BTWxESEpGR1VEMGpVRW9iN3hWQTNMekplcVVzWW1vS2lMRG16blJTZ3Brb3NPM1N1TzlBdFJYM3ZZUVE2R01TWGtET1lOQXQwNDYxZlN2OVVxUEdPbXNlbzNfWGdNRWltN1ZNMUMzU0VNc3VxUk85bEhiSUx6RmNLUlZ5OWo5eV9Qc0RoTFc4TlNaUnZGS242R2pIUEN5ajBiOWIxaU1E?oc=5",
+   "source": "Foodmarket",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Statement from the NTF on the proposed federal definition of ultra-processed foods.",
+   "why": "",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "c7de340a4d155a05",
+   "title": "Arkansas HB1018: School Food Additive Ban Explained",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlFaYjYzMzh2NGs4M1pHY3VQNEZHUDI4WWtxa1BRT0RZX0Y2UEJYYkRPQURvd3NkYnVtWktoNVdmcE9uLUpYd05xUW82X3JrX1NsOFQ1cTh6MnVFMFVtMjNtbjBLZmhVeTQzSU5UYjFyWS0xMzZoRWs5SmNRQUIxVDg0Y3h1NkRDS1UtX0YySDRGVDdmYXpKQ3R5eW14dmVRYnU2UXJMY2s?oc=5",
+   "source": "Hoodline",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Explainer on Arkansas HB1018, which bans certain additives from school food.",
+   "why": "State-level school additive bans (dyes, preservatives) affect Bakery and Patisserie customers selling into Arkansas schools.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "cca7471091714030",
+   "title": "The rise and rise of Biscoff everything: How a brand becomes a flavour",
+   "url": "https://www.foodnavigator.com/Article/2026/12/07/biscoff-inside-the-brands-success/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 6,
+    "Chocolate": 4
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Flavour, Texture & Sensory",
+   "region": "Europe",
+   "summary": "FoodNavigator looks at how Lotus Biscoff grew from a cookie into a flavour used across doughnuts, spreads, chocolate and ice cream.",
+   "why": "Speculoos/caramelised biscuit flavours are a proven trend for Patisserie fillings and Chocolate inclusions.",
+   "image": "https://www.foodnavigator.com/resizer/v2/3XIKCACXCVD6XCVFYROTPDP3EE.jpg?auth=ab422fea57cf60c8cda487f456741b69cc647e28f8b5b20c529adb8d92422e04&smart=true&width=2121&height=1412",
+   "entities": [
+    "Lotus Bakeries"
+   ]
+  },
+  {
+   "id": "ba2538227d095b49",
+   "title": "6 food additives that bypassed FDA—and where they lurk",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVFdMT1FOWHJfNk1FNHN2TF84TEhDVkcyZnAyV3NxVXlKci1ma2tjRDBHVFg3WWNXbmlJRDNkWDZ0YjcwTE1lekp4WWotNGdKVFhNZjZtWWhEbjRpczVqSk9fd2xTblI5QmJqZVd4Uk11akNReEsyVnRXYVgyaDBEVlBmXzdzeTA?oc=5",
+   "source": "Center for Science in the Public Interest",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "CSPI names six additives that reached food without FDA review and where they appear.",
+   "why": "Same GRAS-loophole campaign; check whether named additives appear in Puratos ranges.",
+   "image": "",
+   "entities": [
+    "CSPI",
+    "FDA"
+   ]
+  },
+  {
+   "id": "79aa0d7eaa82937a",
+   "title": "What They Are Saying About USDA’s Healthy School Lunches Proposed Rule",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KSjJrYTQ4bDgzQ0QwLVlOSDNHZnhvSW5uNVRCeWtnWW1XR1FWOWtVN09YdVRQb3FkSDZ5dWNyN0ZUV213UHBRbXlheUVrYWNiY3U1N24zRHpzaHBaMmJZ?oc=5",
+   "source": "Oklahoma Farm Report",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Stakeholder reactions to USDA's proposed Healthy School Lunches rule.",
+   "why": "Bakery suppliers to school meals should watch the proposed rule's sugar, whole-grain and processing requirements.",
+   "image": "",
+   "entities": [
+    "USDA"
+   ]
+  },
+  {
+   "id": "8dcfeefceb3c4a95",
+   "title": "Will this new sweetener give aspartame a run for its money?",
+   "url": "https://www.begiant.ca/stories/ideas/biofect-innovations-brazzein-protein-sugar",
+   "source": "Be Giant",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "Global / Unknown",
+   "summary": "Article on a new sweetener positioned as a rival to aspartame.",
+   "why": "Possible sugar-reduction tool for Patisserie and Chocolate; worth identifying the ingredient and supplier.",
+   "image": "https://cdn.sanity.io/images/l3tzmu37/production/541e2fee17dc583f12fbf5c21115e79276c3d4e4-2160x1350.png?rect=0,111,2160,1129&w=1200&h=627&fit=crop&auto=format",
+   "entities": []
+  },
+  {
+   "id": "a2bec9b056dde601",
+   "title": "Fibre can only rival protein by fixing its image",
+   "url": "https://www.foodnavigator.com/Article/2026/12/07/why-fibre-still-trails-protein-in-popularity/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 3,
+    "Chocolate": 1
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Health & Nutrition",
+   "region": "Europe",
+   "summary": "FoodNavigator argues fibre lags protein as a consumer claim and needs better positioning to close the UK fibre gap.",
+   "why": "Supports Bakery's fibre-enrichment messaging: fibre claims need a more appealing story to sell.",
+   "image": "https://www.foodnavigator.com/resizer/v2/WHSPPEZOBZBMJJK77LDHCZM4WQ.jpg?auth=39d60feae97b9aba5b6d3b1f2946dacc1fe46f91ab9924e19f4e700ea2413de3&smart=true&width=2120&height=1414",
+   "entities": []
+  },
+  {
+   "id": "283c89d94c8a0d4c",
+   "title": "CR Survey: More than two in three Americans thought all ingredients added to food had to be reviewed for safety by the FDA. Roughly 1,000 weren’t.",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNRHJldnRzTHFTZ2pMck8taFY5NGM0bG5LRHBuVzd3aUtuRjRiZGJhcng1djJXR3BrSTRqRUVBYXBPZG9Gc25hNmREZXFBVmdZQ0twQVB5RDgzZzZVWURuSXdKU3oxV3hLaHh0Ym4xZXBMdFRpZ3ljTk5OM0k3ZHh6S2h4cXVmX2JiSW43dkNadG9OeWFyTWs1VVZFbkVEbzhqcDBWdDZtemlRdTdZalcxaGZRUWNQQ1o1S204TjFaSzdobFdkWjFab3pCZ3FaTGNrRlM1bTZUQmlXcklYVXdWNlNXS3RGYUdQUGZLRFRFc3pNR1kxQlZSc0E4UmZJUVljZkxkYWNCQV9PMlZCWUNCY2w0d1JsVl96SEQ5ZlZR?oc=5",
+   "source": "Consumer Reports Advocacy",
+   "kind": "regulation",
+   "published": "2026-12-07",
+   "day": "2026-12-07",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Consumer Reports survey finds most Americans wrongly believe all food ingredients are FDA-reviewed; around 1,000 were not.",
+   "why": "",
+   "image": "",
+   "entities": [
+    "Consumer Reports",
+    "FDA"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,693 @@
+{
+ "date": "2026-12-10",
+ "headline": "Onego Bio egg protein in macarons; katemfe sweet protein GRAS; US UPF definition proposed",
+ "summary": [
+  "US HHS and USDA proposed the first federal definition of ultra-processed foods alongside school-meal changes; Puratos should assess exposure of improvers, emulsifiers and sweet goods and coordinate comments with trade groups.",
+  "FDA extended the comment period on mandatory GRAS notifications, a chance for Puratos to file comments and audit self-affirmed GRAS enzymes and ingredients.",
+  "Macaron Queen launched macarons with Onego Bio's precision-fermented egg protein, showing egg replacement now works in demanding patisserie applications; Onego Bio is a partnership target.",
+  "Amyris won an FDA 'no questions' letter for Oobli's katemfe sweet protein, opening a new sugar-reduction option for fillings, cakes and chocolate.",
+  "Cocoa-free chocolate keeps growing in the US (Pecador's upcycled bars) while Mars and Barry Callebaut launch an Ecuador sustainability programme, as cocoa remains a top 2027 supply risk for Belcolade."
+ ],
+ "scanned": 90,
+ "items": [
+  {
+   "id": "cd0e46fbd87c5d5a",
+   "title": "Pecador Rolls Out Cocoa-Free Chocolate Bars with Upcycled Ingredients in the US",
+   "url": "https://www.greenqueen.com.hk/pecador-cocoa-free-chocolate-bars-upcycled-candy-peanut-milk-filled/",
+   "source": "greenqueen.com.hk",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 9
+   },
+   "relevance": 9.0,
+   "horizon": "short",
+   "category": "Cocoa & Chocolate",
+   "region": "North America",
+   "summary": "New Jersey start-up Pecador has launched three cocoa-free chocolate bars in the US made from upcycled seeds and carob pulp left over from edible oil and gum production.",
+   "why": "A North American cocoa-free chocolate start-up using upcycled inputs is a partnership or benchmarking target for Belcolade as cocoa prices and supply stay volatile.",
+   "image": "https://www.greenqueen.com.hk/wp-content/uploads/2026/12/pecador-cocoa-free-chocolate-bars-upcycled-candy-peanut-milk-filled-1.png",
+   "entities": [
+    "Pecador"
+   ]
+  },
+  {
+   "id": "00d435883bf4bcf9",
+   "title": "Macaron Queen puts fermentation-derived egg protein into French macarons",
+   "url": "https://www.proteinproductiontechnology.com/post/macaron-queen-revisite-onego-bio-fermented-egg-protein",
+   "source": "Protein Production Technology International",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 9,
+    "Chocolate": 0
+   },
+   "relevance": 9.0,
+   "horizon": "short",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "North America",
+   "summary": "Macaron Queen is using Onego Bio's fermentation-derived egg protein in French macarons.",
+   "why": "Proof that precision-fermented egg protein works in demanding egg-white applications like macarons; relevant for Puratos egg-replacement solutions.",
+   "image": "https://cdn.prod.website-files.com/65362b3955429237913f74cf/6b18fafd5353f188c6186a92_Macaron_Queen_Production_Photos-57%20(1).jpg",
+   "entities": [
+    "Macaron Queen",
+    "Onego Bio"
+   ]
+  },
+  {
+   "id": "e9a79403afc7ecac",
+   "title": "Macaron Queen debuts Revisité Collection with Onego Bio",
+   "url": "https://www.snackandbakery.com/articles/116794-macaron-queen-debuts-revisite-collection-with-onego-bio",
+   "source": "Snack Food & Wholesale Bakery",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 9,
+    "Chocolate": 0
+   },
+   "relevance": 9.0,
+   "horizon": "short",
+   "category": "Plant-based & Alternative Proteins",
+   "region": "North America",
+   "summary": "Macaron Queen launched its Revisité macaron collection made with Onego Bio's fermentation-derived egg protein.",
+   "why": "A commercial patisserie launch using precision-fermented egg protein shows a ready egg-replacement route for Puratos's patisserie customers; Onego Bio is a partnership target.",
+   "image": "https://www.snackandbakery.com/ext/resources/2026/12/09/macaron-queen-900px.jpg?height=635&t=1796848844&width=1200",
+   "entities": [
+    "Macaron Queen",
+    "Onego Bio"
+   ]
+  },
+  {
+   "id": "576dc6f1b674c83f",
+   "title": "Mars, Barry Callebaut launch five-year cocoa sustainability programme in Ecuador",
+   "url": "https://www.foodbusinessmea.com/mars-barry-callebaut-launch-five-year-cocoa-sustainability-programme-in-ecuador/",
+   "source": "Food Business Middle East & Africa",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Cocoa & Chocolate",
+   "region": "Latin America",
+   "summary": "Mars and Barry Callebaut have launched a five-year cocoa sustainability programme in Ecuador.",
+   "why": "A competitor's joint sustainable-sourcing programme in Ecuador raises the bar for Belcolade's own cocoa traceability and farmer programmes.",
+   "image": "",
+   "entities": [
+    "Mars",
+    "Barry Callebaut"
+   ]
+  },
+  {
+   "id": "1e92e935f03a0ba0",
+   "title": "Federal Government Proposes First Ultra-Processed Food Definition And Changes To School Nutrition Standards",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWXhkS3RvSm5SMHhGaWF5OXBaVEpscUdDaEdYNUZnWWJya0U0LVJZY1FOUFVQZUFRYmpQOVVnQUpoN3VPaUtIejI4WXRHU0tlbFRMNUlVZDlCNi1kZjBBOFRyekZYdzdna0g2Y2JJWXE0QTdMVllXN00zV1lQS1Z5Vy16anBLc3A5c0I0djRZNHF3UTJnVUJQcVZ3RDJjM291Ni0tQUd2TjBUcExWYThKbE13WVBhNWlJRXR0b1l6YkRBZHUxemJQWmgxVWpkeDVwUDNoTHVDR05zN1hGa0VyM2hZOHRSMXdpY0NXaVpLRjVzb1ZWWW9ZSzBqRXlRUEZwczItTEs2VnRKdFU0WlF1T21pNGR2REV1a25SQ1FIWnI?oc=5",
+   "source": "Legal 500",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 7
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The US federal government has proposed its first definition of ultra-processed foods alongside changes to school nutrition standards.",
+   "why": "A federal UPF definition could stigmatise or restrict many baked goods, cakes and chocolate using emulsifiers, improvers and additives; Puratos and its customers should review exposure and prepare comments.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "678197042cedf424",
+   "title": "Ultra-Processed, Ultra-Debated: The Federal Proposed UPF Definition And What It Means For Food And Beverage Companies",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZnVCd2tQcHB0TUxTaEdfOGloRWhaMFJJNms3ODlUc0k3WnoyRWg2aFlXeUJZUHhqLU96VjJNTjdyTGJrakx5RXZPQ2ctSGxIcFVsUUhnU19kdU00T1NFLWZ2VnhNd205TEVXcmdzdmNoS0tLbi1fRS1fVHNjcC1EMThFaUVBQ0VMZHZORDdhUDJHcVpKWjdwamJrekVBQXhBTmZPaC16MkJKQUx4NG5fcjNaUkVVZ055QVZkQnowRHpndmwtRndpamYzQ05jVmRIOTVTTndSSkdCOW1nOVFpT2ctVzI5Z3hINzFBSm85UXpvNU4tV3VDRTN0OTNvcll5M3FEQjVHY3FPZldSV1FOaDRuX2xkSE1DR21sU0dwNmQ4WGVFa19VR0ZQVQ?oc=5",
+   "source": "Legal 500",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 8,
+    "Patisserie": 8,
+    "Chocolate": 7
+   },
+   "relevance": 8.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "A legal analysis of the proposed federal UPF definition and its implications for food and beverage companies.",
+   "why": "Explains how the UPF definition could affect labelling and procurement of baked goods and confectionery; useful briefing for Puratos regulatory and customer teams.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "2e19347062fbe893",
+   "title": "Which ingredients will be most at risk in 2027?",
+   "url": "https://www.foodnavigator.com/Article/2026/12/09/food-ingredients-at-risk-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "foodnavigator-usa.com",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 8
+   },
+   "relevance": 8.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Analysis of ingredients most at risk in 2027 from climate change, war and a strong El Niño, including cocoa, palm oil and sugar.",
+   "why": "Cocoa, sugar and palm oil supply risk in early 2027 affects Belcolade pricing and calls for hedging and alternative-ingredient plans.",
+   "image": "https://www.foodnavigator.com/resizer/v2/U77ZCYUY4ZADBCBUUDFS3KG5BE.jpg?auth=728ff4e790072f7a42ac12a09662cffedc80211d56629564953eb2f7955941c4&smart=true&width=2000&height=1500",
+   "entities": []
+  },
+  {
+   "id": "37501902fd0ba355",
+   "title": "Mutants for Key Starch Biosynthesis Genes in Wheat ( Triticum aestivum L.) Alter Starch Digestibility in Bread",
+   "url": "https://doi.org/10.1021/acs.jafc.6c14529",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 7.0,
+   "horizon": "long",
+   "category": "Health & Nutrition",
+   "region": "Europe",
+   "summary": "Wheat TILLING mutants in starch-synthesis genes (ss2a, ss3a, sbe2a, isa1) produced breads with markedly lower starch digestibility.",
+   "why": "Low-glycemic wheat lines could underpin future reduced-GI bread claims; worth tracking with John Innes/Quadram for Bakery health ranges.",
+   "image": "",
+   "entities": [
+    "John Innes Centre",
+    "Quadram Institute Bioscience",
+    "Iowa State University"
+   ]
+  },
+  {
+   "id": "5e52f2f0ebce04aa",
+   "title": "WTAS: HHS, USDA Advance Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03eEt6c1FZc0JYTDJBM2VWSW52aml3d293OC1QUVdxUnppUEY3RUxKa3pvcUdObGtYM0lpMjRnWUh0ZTROVUhiQVkxdnE4WU5VM0U2ZXdYVW8ycUJ6UDlscklxMWM?oc=5",
+   "source": "Forth.News",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 6
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "HHS and USDA advanced proposed school lunch reforms and a draft research definition of ultra-processed foods.",
+   "why": "Combined UPF definition and school-meal changes could shift demand for bakery and sweet products in US institutional channels.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "46bc54152cfb639e",
+   "title": "US FDA extends consultation on mandatory GRAS notifications as industry weighs costs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTlpZWVOdE90ZW1iVnFmUmZqQjdlY3dvZXU2eGRlZWw3Wkd5NXg4RnBqc1F1Ui0xOFVPOFhCTE9jREpVTWRtYUdsa1ZiVHNFaURISnJENjNmdHMwU1B2QUZqMXdoZkd0cTNnN2tGdkZTNko5UU40eE5FOWtFM1EwR3BRaFRJeEFYcHpSUVNR?oc=5",
+   "source": "Food Ingredients First",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA has extended the consultation on its proposal to make GRAS notifications mandatory as industry weighs the costs.",
+   "why": "Mandatory GRAS notification would affect new enzymes, cultures and ingredients across all Puratos units; the extended comment window is the chance to file comments.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "be8c0deefa4f2a4d",
+   "title": "FDA extends comment period for GRAS proposed rule",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDgtVl9vdDdUakpkeHFzVGZlNXB0dEFPaVZHRkRxRHpaUC0tZG9uWm9OYUh1Rlg1b3JIX1BLbHJGVFFXLUFQb1Znc0R2R0hFTzlpY0sxLVV3NkRLOVhzMU0zZGFKelQ2c3JEdkQ5bU9fQWY1QzJhc1VqWnpvNVBWN3RnRTk1TUh3dGVoaU5JZldObnc?oc=5",
+   "source": "Food Safety News",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "FDA extended the comment period for its proposed mandatory GRAS rule.",
+   "why": "Gives Puratos more time to comment and to audit self-affirmed GRAS ingredients in its portfolio.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "813b03b838f1c01f",
+   "title": "Strain-dependent persistence of Salmonella enterica in milk chocolate",
+   "url": "https://doi.org/10.1093/lambio/ovag115",
+   "source": "Crossref",
+   "kind": "paper",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 0,
+    "Patisserie": 1,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Shelf-life & Food Safety",
+   "region": "Global / Unknown",
+   "summary": "Salmonella survival in milk chocolate varied strongly by strain, with a third of samples still positive after 14 days.",
+   "why": "Strain-dependent Salmonella persistence informs Belcolade challenge testing and hazard analysis for milk chocolate.",
+   "image": "",
+   "entities": [
+    "Deibel Laboratories",
+    "Federation University Australia"
+   ]
+  },
+  {
+   "id": "bae0313351b07ea8",
+   "title": "FDA Extends Proposed GRAS Rule Comment Period",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUQ0Z3pvVWJFbS1OTkxtNURwNVktYmpNOTRtLS01Sml2VnUtc21QWVJraGV5WEVXYVN5bmlKbF8zWnA1TU0zQmQ2MlpDOW10bDFSQlRSZ08taHBBV2Z5YlZJTjFwYmRSamRoOXpvSm5sNmpHNnNyNW1maHpMY2kzRmhmOGzSAYoBQVVfeXFMT2xiS19TSmdycjM4cm4wZFBVRlpoZEVEU3NuNGFJTGxzVmpCZkxvSWJZREdJZ1RtTG9kbFB4Qkpxc2FZRnVqeGp0VjBFOWpPYWVuekUtUGExeGJYcU45TVZ0NGlyOUZjTzdBN1JEdjNQUGRpRTdFQ08tSFFaSkN2Yl8yZjdkQnJsTU53?oc=5",
+   "source": "The National Law Review",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 7,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "Law firm note: FDA has extended the comment period on its proposed mandatory GRAS rule.",
+   "why": "Puratos should use the extended window to comment and prepare dossiers for ingredients relying on self-affirmed GRAS.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "2acc3328d6d4d7dd",
+   "title": "Amyris Gets FDA GRAS Letter for Oobli’s Katemfe Fruit Sweet Protein",
+   "url": "https://www.greenqueen.com.hk/amyris-oobli-fda-gras-thaumatin-katemfe-fruit-sweet-protein/",
+   "source": "greenqueen.com.hk",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 4,
+    "Patisserie": 7,
+    "Chocolate": 7
+   },
+   "relevance": 7.0,
+   "horizon": "short",
+   "category": "Sugar/Fat/Salt Reduction",
+   "region": "North America",
+   "summary": "Amyris received an FDA GRAS 'no questions' letter for the precision-fermented katemfe sweet protein developed by Oobli, which it acquired.",
+   "why": "A cleared sweet protein opens sugar-reduction options in fillings, cakes and chocolate; Amyris/Oobli is a supply or partnership target.",
+   "image": "https://www.greenqueen.com.hk/wp-content/uploads/2026/12/amyris-oobli-fda-gras-thaumatin-katemfe-fruit-sweet-protein-1.png",
+   "entities": [
+    "Amyris",
+    "Oobli",
+    "FDA"
+   ]
+  },
+  {
+   "id": "ee1428d89d55f8f6",
+   "title": "Gluten-free Bread Market to Reach USD 2.7 Billion by 2035 at 6.8% CAGR",
+   "url": "https://www.einnews.com/pr_news/961374520/gluten-free-bread-market-to-reach-usd-2-7-billion-by-2035-at-6-8-cagr",
+   "source": "EIN News",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "A market report projects the gluten-free bread market to reach USD 2.7 billion by 2035, growing 6.8% a year.",
+   "why": "Steady gluten-free growth supports Puratos's gluten-free mixes and improver offer for bakery customers.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "8e9301f58c94c0b3",
+   "title": "Rise Baking sees snacking, premium treats driving bakery",
+   "url": "https://www.bakemag.com/articles/22320-rise-baking-sees-snacking-premium-treats-driving-bakery",
+   "source": "bakemag.com",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 2
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "Rise Baking expects mini treats, premium cookies and limited-time flavours to drive bakery sales in 2027.",
+   "why": "Signals demand for premium, small-format sweet goods where Puratos fillings, inclusions and mixes fit Patisserie customers.",
+   "image": "https://www.bakemag.com/ext/resources/2026/12/09/Rise-Baking-Image-Bake.webp?t=1796837179",
+   "entities": [
+    "Rise Baking Company"
+   ]
+  },
+  {
+   "id": "0925846633bc7e66",
+   "title": "Is stale bread the next cash crop?",
+   "url": "https://www.bakeryandsnacks.com/Article/2026/12/09/how-waste-bread-could-become-a-new-revenue-stream-for-bakers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "source": "bakeryandsnacks.com",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 2,
+    "Chocolate": 0
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Sustainability & Upcycling",
+   "region": "Europe",
+   "summary": "Scottish biotech C-Source Renewables converts waste bread into industrial raw materials, creating possible revenue for bakery manufacturers.",
+   "why": "An upcycling route for bakery waste could be offered to Puratos's industrial bakery customers or piloted in its own plants.",
+   "image": "https://www.bakeryandsnacks.com/resizer/v2/6UBFRPPQMNE6ZNEWWN6LTX3CM4.jpg?auth=28fbd58bb4fb45b4937d504ff2dedb7dd063bb3649b6050f4ca9d283edd2e5c0&smart=true&width=2121&height=1414",
+   "entities": [
+    "C-Source Renewables"
+   ]
+  },
+  {
+   "id": "8bf50f08cdadae2e",
+   "title": "USDA Proposes Rule to Align Federal Child Nutrition Program Requirements with Dietary Guidelines",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa21welNDUWhvZ3Mxb3dxN21QMGFtRENiNVlNeFVxeUpUOGdPUGRHdjRwTGQyWks1UU5haWlpelJuQTY0dTdRV2FsMURUbk5jUWpLTkJsbmM4MlhoYnh6UzMxdkNMZ09WNWxQRTJiTkpxMWJ1U2tQeGRfbXNhakhkX1pZU1M5bWxPci02eVVLQ3E5dWNHYlBYZTU2VU9nNFNFWk9Ob1lPcTZfX25CaE0tMFlBaXJGUXZDVm40cHJmRnhkLUhTRGZKZk04VXk?oc=5",
+   "source": "Hogan Lovells Cadwalader",
+   "kind": "regulation",
+   "published": "2026-12-08",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA proposed a rule to align school and child nutrition program requirements with the Dietary Guidelines.",
+   "why": "Bakery and dessert suppliers to US school meals (grains, added sugar limits) may need reformulation; review and comment.",
+   "image": "",
+   "entities": [
+    "USDA"
+   ]
+  },
+  {
+   "id": "4b66dc6ac0389883",
+   "title": "RFK Jr.’s Ultra-Processed Food Definition Has No ‘Credible Scientific Basis,’ Says Food Industry. 5 Things to Know Before Your Next Grocery Run",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPclpaNU1tdnl4QkFrZFNBZ1ZjWGhOYW5ZdDR3S3ZNLUVBd016WEFiWFFjY3VwY1g5TVRZVFd6eVo2YUo3RktnNkhhenhXR3JIV0VfVml3NlVEQ0JVT2JjSEJCOTZWdGtDaDVwMS1TX1dGazNOMlNtMHBCb3dEUS1SZVpFZTF4N3VPTHNCQm8tQ0xYMnJVZ2xfSkNqWDZZalN4QURsRXdrMVFLUGwzM2tQZFlLQjZwa1h1dU5LT2ttSzgyenlmMVJwWk5nZlg5Sm0zcFRyUk5uSERPcnJtSEhackpkaXFZR01mVTZDTjRzRS1KUFNXTy1tcE51SEk?oc=5",
+   "source": "Money Talks News",
+   "kind": "regulation",
+   "published": "2026-12-08",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "The food industry says the proposed UPF definition from HHS lacks a credible scientific basis.",
+   "why": "Industry pushback indicates the definition is contested; Puratos should align with trade associations on comments.",
+   "image": "",
+   "entities": [
+    "HHS"
+   ]
+  },
+  {
+   "id": "77fa94a9236c6240",
+   "title": "U.S. Officials Target Ultra-Processed Foods With New Nutrition And School Meal Proposals",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbkRwMjRtS0hjT0hpQ2pEUzBSbkh1QzNHYWxLd28yMFF2b1JBRjM3STl4M2FqMnZodFNxdEM4cXNSSlZ0MlpQUkZ3czFGUmJ2WUJiMVhiSlBqLXB4ZjJRdURZVnRoSDZETXdob0tYQWNQemRObUVpT3F0a1ZtM20yMGNSRkhIYmppYm1zeXhuU09vdUJk?oc=5",
+   "source": "Blavity News",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 5
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "US officials target ultra-processed foods with new nutrition and school meal proposals.",
+   "why": "Same UPF/school meal proposals; relevant for bakery and dessert customers serving US schools.",
+   "image": "",
+   "entities": [
+    "HHS",
+    "USDA"
+   ]
+  },
+  {
+   "id": "1c3b6b8c5595e00f",
+   "title": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcmRwRUw5cWNnTHkwRU5oNlotMEczSmFmWTlrbVFXejRQUGpsRU5uNlpqRWMxblh2MWxSd1dvdk5URk5wVHhxZVkwdVRHcy1UMkFRb1NrUDJ0SkU0UC1tV0RGaU5KclMtcklxbTNlLTdjTHU2SE41SnZVWnJ6UUVfdm1aeV9obXAwYTd0WU84aU42TUFrd0FYZWhNQ19qRExKMjFjRExxa2R1blJSTjlWVTBZNUVFUUQwRWZITnpUUTdBdEZZcFFTNA?oc=5",
+   "source": "CTV News",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 3,
+    "Patisserie": 6,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "long",
+   "category": "Health & Nutrition",
+   "region": "North America",
+   "summary": "A study reported in the media suggests some 'natural' food dyes may raise blood pressure and contribute to heart disease.",
+   "why": "As synthetic dyes are phased out, safety questions about natural colour replacements matter for Puratos's coloured glazes, icings and decorations.",
+   "image": "",
+   "entities": []
+  },
+  {
+   "id": "ed07d508c9897d7e",
+   "title": "Future Food Quick Bites: Oatly in the UAE, Seaweed Caviar & Cultivated Meat in Australia",
+   "url": "https://www.greenqueen.com.hk/future-food-quick-bites-oatly-in-the-uae-seaweed-caviar-la-vie-sales/",
+   "source": "greenqueen.com.hk",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Chocolate",
+   "scores": {
+    "Bakery": 1,
+    "Patisserie": 3,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "Global / Unknown",
+   "summary": "Green Queen's weekly round-up covers Oatly's coconut oat milk in the UAE, Foreverland's cocoa-free chocolates and Parima's cultivated meat in Australia.",
+   "why": "Another sign of cocoa-free chocolate momentum (Foreverland) for Belcolade to monitor.",
+   "image": "https://www.greenqueen.com.hk/wp-content/uploads/2026/12/future-food-quick-bites-0712-1.png",
+   "entities": [
+    "Oatly",
+    "Foreverland",
+    "Parima"
+   ]
+  },
+  {
+   "id": "58bfab74ea491505",
+   "title": "McCormick names hojicha its 2027 flavor of the year",
+   "url": "https://www.bakemag.com/articles/22319-mccormick-names-hojicha-its-2027-flavor-of-the-year",
+   "source": "bakemag.com",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Flavour, Texture & Sensory",
+   "region": "North America",
+   "summary": "McCormick named hojicha (roasted Japanese green tea) its 2027 flavour of the year, shown in cookies and blondies.",
+   "why": "A flavour trend Puratos can use in seasonal fillings, glazes and pastry concepts for 2027.",
+   "image": "https://www.bakemag.com/ext/resources/2026/12/09/Mc-Cormick-Flavor-of-2027.webp?t=1796836711",
+   "entities": [
+    "McCormick"
+   ]
+  },
+  {
+   "id": "bea0e9b416338ee2",
+   "title": "Regulatory Roundup: Mandatory GRAS Proposal, Federal Hemp Restrictions, Botanical Drugs & UPFs",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ19QOWxERUdaSUZleGY2b0JhQ0wyUVIzMno3RDRIWmpucFRVNVFpaFZCQk5Samc2UF9JbHlCQVQyLVplY1YxdmloRF8yZ2pNQ3hELUFGV09PNjZfT2M5Z25GNmVpOWlpOUl1eFJrcWoxT0ZtY252NWt6NjVCc0J5NXZZaDJ4TWU1QThrb0ZDREN3bUtkQWlXOWlyTW9HX2tVZ1dzU29EOTI5WjhaUG9vVzVHYVdwdWRIQnhPdHpVMzhZeHg1M0tVLUY3OVJDT3NxdmkyZTVmT2N5c0E?oc=5",
+   "source": "WholeFoods Magazine",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 6,
+    "Chocolate": 6
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "A regulatory roundup covering the mandatory GRAS proposal, federal hemp restrictions, botanical drugs and UPFs.",
+   "why": "Summarises the GRAS and UPF actions that matter for all Puratos units.",
+   "image": "",
+   "entities": [
+    "FDA"
+   ]
+  },
+  {
+   "id": "f8fc21e3b19068c1",
+   "title": "USDA proposes changes to school meals, food research standards",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWDhzQTBwa2d5NDAyd3JlWk5MT3NlR3VMSlZFTUxGSFhfZmduM3VpMFl2ZmFoeEhSeEpSMUxWMVhiTXVxUXUxMEZ0Z01Ick56NDVFd2UwNFY0WllDaWZTaVkyOHJkYU9odkFqYzBtZVFYSFZJZTh4Z1hKRXhHZWRqSURaeENIaEJfN3BITWV1ZUp1ZFVnMkFDU3lFNzRSeWYwZzEya05lMmdvaDluaHQyNkp5bFdSSXNiekRQWGlzX09DSEdrcVdVa2JhTDM1MHJGNXhxZUZFTGRCbFc0czdnVEJaNHNMSElHejRpUFJKR2dHZVlTbzlV?oc=5",
+   "source": "Madison Courier",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 6,
+    "Patisserie": 5,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "USDA proposed changes to school meals and to food research standards, including a UPF definition.",
+   "why": "School meal changes may require reformulated grains and desserts from bakery suppliers to US schools.",
+   "image": "",
+   "entities": [
+    "USDA"
+   ]
+  },
+  {
+   "id": "39ec4c7b963a89b7",
+   "title": "Mini treats, big flavors to shape 2027",
+   "url": "https://www.bakingbusiness.com/articles/67361-mini-treats-big-flavors-to-shape-2027",
+   "source": "bakingbusiness.com",
+   "kind": "news",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Patisserie",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 6,
+    "Chocolate": 3
+   },
+   "relevance": 6.0,
+   "horizon": "short",
+   "category": "Market & Competitors",
+   "region": "North America",
+   "summary": "Snacking, portion control and flavour innovation are expected to shape bakery in 2027.",
+   "why": "Mini formats and bold flavours suggest product ideas for Puratos's Bakery and Patisserie customers.",
+   "image": "https://www.bakingbusiness.com/ext/resources/2026/12/09/120926_Rise-Bakeries.webp?t=1796839028",
+   "entities": []
+  },
+  {
+   "id": "39baeb06cc10e762",
+   "title": "Kathy Kolasa: Ultra-processed foods to receive research definition",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYkM5c2hJZFd4RXFldTU0dXZjQzdFTjc2ZXJKOGtEa1lhNHYyY0JjMXhJd2NfSkJfOVBQamtJSlhfVXRZNmFVWlhzVGRrREdOc2RtclM5QVV0bzZBcWZxcDdmMC1FOGg5TTI4TXZSbkhxTGNSOXlZZlo3ZjRnREZEb09RcE15Z0tNWWRSblhFU3l6c2xUdnZWWVVhWjJrY1g5VmpBbnpYeWtfVk5wNEJ1VldYRE5wMlItcVVzTDM2WmdHN1VWb0VrYnlDcjZwZDQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "kind": "regulation",
+   "published": "2026-12-09",
+   "day": "2026-12-10",
+   "unit": "Bakery",
+   "scores": {
+    "Bakery": 5,
+    "Patisserie": 5,
+    "Chocolate": 4
+   },
+   "relevance": 5.0,
+   "horizon": "mid",
+   "category": "Regulatory & Policy",
+   "region": "North America",
+   "summary": "A columnist explains that ultra-processed foods will receive a federal research definition.",
+   "why": "",
+   "image": "",
+   "entities": []
+  }
+ ]
+}
